@@ -104,7 +104,7 @@ function buildScene(spec) {
     if (o && o.count > 0) {
       const n = o.count, gap = 0.36, z = 0.85;
       for (let i = 0; i < n; i++) {
-        const m = makeObject(o.kind, o.color); m.scale.setScalar(0.75); m.userData.k = 0.75;
+        const m = makeObject(o.kind, o.color); const k0 = n === 1 ? 1.15 : 0.75; m.scale.setScalar(k0); m.userData.k = k0;
         m.position.set((i - (n - 1) / 2) * gap, 0, z);
         scene.add(m); objs.push(m);
       }

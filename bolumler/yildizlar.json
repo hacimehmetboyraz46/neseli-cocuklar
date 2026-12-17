@@ -1,0 +1,11 @@
+{
+  "ad": "yildizlar",
+  "baslik": "Yıldızları Sayalım ⭐ Bir, İki, Üç | Pamuk ve Fıstık #shorts",
+  "stil": "neseli",
+  "gece": true,
+  "satirlar": [
+    {"metin": "Gökyüzüne bakın, çocuklar!", "kim": "ikisi", "hareket": "salla"},
+    {"metin": "Bir yıldız, iki yıldız...", "kim": "ikisi", "hareket": "dur", "nesne": {"tur": "yildiz", "sayi": 2}},
+    {"metin": "Üç yıldız! Ne güzel!", "kim": "ikisi", "hareket": "zipla", "nesne": {"tur": "yildiz", "sayi": 3}}
+  ]
+}

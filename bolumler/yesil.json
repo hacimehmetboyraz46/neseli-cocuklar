@@ -1,0 +1,10 @@
+{
+  "ad": "yesil",
+  "baslik": "Yeşil Renk 🎈 Renkleri Öğreniyoruz | Pamuk ve Fıstık #shorts",
+  "stil": "neseli",
+  "satirlar": [
+    {"metin": "Merhaba, çocuklar!", "kim": "ikisi", "hareket": "salla"},
+    {"metin": "Bu balon ne renk? Yeşil!", "kim": "ikisi", "hareket": "dur", "nesne": {"tur": "balon", "sayi": 1, "renk": "yesil"}},
+    {"metin": "Çimenler de yeşil!", "kim": "ikisi", "hareket": "zipla"}
+  ]
+}

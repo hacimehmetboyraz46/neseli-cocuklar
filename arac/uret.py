@@ -87,8 +87,11 @@ def seslendir(ep, d, yeni):
             fazla = [w for w in duyulan if w not in beklenen]
             log(f"{model}: {dur(wav):.1f} sn, duyulan: {yazi.strip()[:120]}")
             # talimatı okuduysa (İngilizce kelimeler) ya da metin tekrarlandıysa yeniden dene
-            if yazi and len(fazla) <= 2 and len(duyulan) <= len(beklenen) * 1.3:
+            if not yazi:  # yazıya dökme çalışmadıysa sesi kaybetme: kabul et, kullanıcı dinleyerek onaylar
+                log("UYARI: yazıya dökülemedi, ses kontrolsüz kabul edildi"); return wav
+            if len(fazla) <= 2 and len(duyulan) <= len(beklenen) * 1.3:
                 return wav
+            shutil.copy(wav, wav.replace(".wav", f"_hatali{deneme}{model[7:10]}.wav"))
             log("seslendirme hatalı (fazla kelimeler:", fazla[:6], "), yeniden deneniyor")
         time.sleep(5)
     sys.exit("Seslendirme yapılamadı: kota dolmuş olabilir (her gün 11.00'de yenilenir).")
@@ -126,12 +129,16 @@ def satir_zamanlari(wav, n):
 def altyazilar(ep, zaman):
     caps = []
     for s, (a, b) in zip(ep["satirlar"], zaman):
-        parca, cur = [], []
-        for w in s["metin"].split():
+        cumle, cur = [], []
+        for w in s["metin"].split():  # önce noktalama işaretinden böl
             cur.append(w)
-            if len(cur) == 3 or w[-1] in ".!?…":
-                parca.append(" ".join(cur)); cur = []
-        if cur: parca.append(" ".join(cur))
+            if w[-1] in ".!?…": cumle.append(cur); cur = []
+        if cur: cumle.append(cur)
+        parca = []
+        for c in cumle:  # 4 kelimeden uzunsa eşit parçalara böl
+            k = -(-len(c) // 4)
+            n = -(-len(c) // k)
+            parca += [" ".join(c[i:i + n]) for i in range(0, len(c), n)]
         toplam = sum(len(x) for x in parca)
         t = a
         for x in parca:

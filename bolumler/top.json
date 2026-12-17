@@ -1,0 +1,10 @@
+{
+  "ad": "top",
+  "baslik": "Birlikte Oynayalım ⚽ Mini Masal | Pamuk ve Fıstık #shorts",
+  "stil": "neseli",
+  "satirlar": [
+    {"metin": "Pamuk'un mavi bir topu var.", "kim": "pamuk", "hareket": "dur", "nesne": {"tur": "top", "sayi": 1, "renk": "mavi"}},
+    {"metin": "Fıstık da oynamak istiyor.", "kim": "fistik", "hareket": "salla"},
+    {"metin": "Birlikte oynamak çok eğlenceli!", "kim": "ikisi", "hareket": "zipla", "nesne": {"tur": "top", "sayi": 1, "renk": "mavi"}}
+  ]
+}
