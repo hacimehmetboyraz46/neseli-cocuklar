@@ -1,0 +1,10 @@
+{
+  "ad": "sayilar",
+  "baslik": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
+  "stil": "neseli",
+  "satirlar": [
+    {"metin": "Merhaba, çocuklar!", "kim": "ikisi", "hareket": "salla"},
+    {"metin": "Hadi sayalım! Bir, iki...", "kim": "ikisi", "hareket": "dur", "nesne": {"tur": "elma", "sayi": 2}},
+    {"metin": "Üç!", "kim": "ikisi", "hareket": "zipla", "nesne": {"tur": "elma", "sayi": 3}}
+  ]
+}

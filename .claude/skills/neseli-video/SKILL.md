@@ -1,0 +1,51 @@
+---
+name: neseli-video
+description: Neşeli Çocuklar kanalı için baştan sona video üretimi. Tek bölüm dosyasından Gemini Türkçe seslendirme, yazıya dökerek kontrol, kendi müziğimiz, Pamuk ve Fıstık ile 3D sahneler, altyazı ve birleştirme yapar; onaydan sonra GitHub ve YouTube (Windsor) yüklemesi. Kullanıcı yeni video, Shorts, bölüm, "video yap", "seslendir", "3D", "kanala yükle" dediğinde veya animasyon/Blender/explainer becerilerini birlikte kullanmak istediğinde kullan.
+---
+
+# Neşeli Video Fabrikası
+
+Kanal: "Neşeli Çocuklar" (2–5 yaş). Kahramanlar: **Pamuk** (beyaz yavru tavşan, kırmızı fular) ve **Fıstık** (turuncu sincap, yeşil sırt çantası). Her şey Türkçe; kullanıcı İngilizce bilmez.
+
+## Kurallar (değişmez)
+- Metinler TDK yazımına uygun: "Pamuk'un", "Fıstık'ın", virgüller ("Merhaba, çocuklar!").
+- Kendi özgün karakterlerimiz ve tarzımız. Var olan oyun, çizgi film ya da içerik üreticisi taklidi yok (animasyon kitindeki minecraft/roblox/sims/zach tarzlarını **görünüş olarak** kullanma).
+- Yükleme ve yayın yalnızca kullanıcı onayından sonra. made_for_kids = true, kategori 27 (Eğitim).
+- Her güncellemeyi bu repoya (hacimehmetboyraz46/neseli-cocuklar) push et.
+- Anahtar sohbete, dosyaya ya da değişkene yazılmaz: Gemini anahtarını ortamın ağ gizli anahtarı ekler (başlık `x-goog-api-key`).
+
+## Ana yol: `arac/uret.py`
+1. **Bölüm dosyası** yaz: `bolumler/<ad>.json`
+   ```json
+   {"ad": "sayilar", "baslik": "...", "stil": "neseli|hareketli|ninni", "gece": false,
+    "satirlar": [
+      {"metin": "Merhaba, çocuklar!", "kim": "ikisi", "hareket": "salla"},
+      {"metin": "Hadi sayalım! Bir, iki...", "kim": "ikisi", "hareket": "dur", "nesne": {"tur": "elma", "sayi": 2}},
+      {"metin": "Üç!", "kim": "ikisi", "hareket": "zipla", "nesne": {"tur": "elma", "sayi": 3}}]}
+   ```
+   - `kim`: `pamuk`, `fistik`, `ikisi`. `hareket`: `dur`, `zipla`, `salla` (el sallar), `esne`, `hop` (her hecede zıplar).
+   - `nesne.tur`: `elma`, `cicek`, `yildiz`, `balon`, `top`. `renk`: `kirmizi sari mavi yesil turuncu mor pembe beyaz`. Nesneler sahnede tek tek belirir (sayma için). Aynı türden önceki satırdaki nesneler hazır gelir.
+   - Her satır bir sahne. Satır başına 1 kısa cümle; 15 sn'lik Shorts için 3–5 satır.
+   - `gece: true` ay, yıldızlar ve gece çayırı (ninni bölümleri için `stil: "ninni"` ile).
+2. `python3 arac/uret.py bolumler/<ad>.json --kareler` → `~/nv-cikti/<ad>/onizleme.png`. Kareye bak (Read) ve kusurları düzelt.
+3. `python3 arac/uret.py bolumler/<ad>.json` → `~/nv-cikti/<ad>/<ad>.mp4` (1080×1920). Çizim yazılımsal WebGL ile kare başına ~0,75 sn.
+   - Seslendirme tek istekle yapılır, yazıya dökülüp kontrol edilir. Talimat okunduysa ya da metin tekrarlandıysa kendisi yeniden dener. `--yeni-ses` sesi baştan üretir.
+   - Ücretsiz kota: model başına günde 10 istek, her gün 11.00'de (İstanbul) yenilenir.
+4. Videoyu kullanıcıya gönder (SendUserFile), onay iste.
+5. Onaydan sonra: mp4'ü `videolar/` altına koy, `yukleme.json`'a başlık, açıklama ve etiket ekle, push et.
+   - Yükleme Windsor youtube hesabı 216485 `upload_video` ile yapılır; video adresi `https://raw.githubusercontent.com/hacimehmetboyraz46/neseli-cocuklar/main/videolar/<dosya>`.
+   - Ücretsiz Windsor planında günde 1 yükleme var. Fazlası gerekirse kullanıcı Studio'dan kendisi yükler; başlık ve açıklamayı ona hazır ver.
+
+## Oynatma listeleri
+Renkleri Öğreniyoruz `PLRa6n4NTlijU` · Hayvanları Tanıyoruz `PLYLNdY6W6kRk` · Mini Masallar `PLbQ6vpQOQZek` · Uyku Öncesi Ninniler `PLC0Dvu1AObh4` (Windsor `add_video_to_playlist`).
+
+## Diğer beceriler: ne zaman hangisi
+- **3D motor** (`arac/motor`, claude-animation-skills/zach-d-films motorundan, MIT): `src/characters.js` Pamuk ve Fıstık modelleri, `src/shots.js` sahne kurucu. Yeni hareket veya nesne gerekiyorsa buraya ekle.
+- **claude-animation-skills** (`~/claude-animation-skills`): `low-poly`, `stick-figure`, `map-route`, `graph` gibi özel bölüm formatları için. Kit yolu ve Chromium bağlantısı ortam betiğinde.
+- **explainer-video** (`~/explainer-video`, 132 şablon): uzun (16:9) derleme videolarının giriş ve bölüm geçişleri ile ebeveynlere yönelik bilgi videoları için.
+- **Blender skill'leri** (`~/blender-skills`): Blender programı bu bulut ortamında kurulu değil. Ancak Blender kurulursa daha kaliteli karakter modeli ve render için kullanılabilir.
+- **HyperFrames / Impeccable / Taste** (diğer oturumun ortamında kuruldu; betiği `arac/ortam/` altında): HTML tabanlı video ve tasarım kontrolü için.
+- **Canva** (create-video): AI video modeli. Aylık AI limiti var; kullanmadan önce kullanıcıya bildir.
+
+## Uzun video
+Günlük "1 uzun video" için Shorts'ları derle (ffmpeg concat, 16:9 kenar dolgulu ya da 9:16) ve araya kısa geçişler koy. Tekrarlayan içerik kuralı nedeniyle derlemeleri haftada 1–2 ile sınırla ve her birine yeni giriş/çıkış ekle.
