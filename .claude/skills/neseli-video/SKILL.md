@@ -47,7 +47,7 @@ Kanal: "Neşeli Çocuklar" (2–5 yaş). Kahramanlar: **Pamuk** (beyaz yavru tav
   - `kamera`: `genis` (ikisi birden) ya da `yakin` (konuşan karakter; anlatıcıda geniş olur).
   - `araba`: `oyna`, `kac` (koltuğun altına kaçar), `yok`, `bul` (koltuğun altından çıkar), `elde`.
   - `eylem`: `{"pamuk"|"fistik"|"ikisi": "dur|salla|zipla|sevin|uzgun|ara|egil"}`.
-- Sesler: anlatıcı B sesi; Pamuk perde ×1,22, Fıstık ×1,42 (rubberband, `arac/ses_yerel.py` içindeki SESLER).
+- Sesler: anlatıcı B sesi; Pamuk perde ×1,10 hız ×1,14, Fıstık perde ×1,22 hız ×1,18, karakterler virgülde durmaz (rubberband, `arac/ses_yerel.py` içindeki SESLER).
 - Ağız hareketi: konuşanın ses gücünden kare kare (`agiz_izleri`), `EP.mouth`.
 - 14 satırlık bölüm yaklaşık 1 dakika sürer. Yerel ses yaklaşık 8 dakika, çizim yaklaşık 25 dakika sürer. Arka planda uzun zaman sınırıyla çalıştır.
 - Yeni mekân ya da eşya gerekirse `oda.js`'e ekle. İnsan karakter yok: tutarlılık için yalnızca Pamuk ve Fıstık.
