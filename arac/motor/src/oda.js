@@ -194,8 +194,9 @@ function buildStory(spec) {
         if (kam === 'yakin') {
           const p = speaker.root.position, k = easeInOut(range(lt, 0, len));
           const side = speaker === P ? -1 : 1;
-          pos = [p.x + side * 0.3 + s[0], 1.0 + s[1], p.z + lerp(2.7, 2.4, k)];
-          look = [p.x + side * 0.15, speaker.height * 0.53, p.z];
+          const hop = ['zipla', 'sevin'].includes(ey(spec.kim)) ? 1 : 0;  // zıplayan karakter kadrajdan taşmasın
+          pos = [p.x + side * 0.3 + s[0], 1.0 + 0.12 * hop + s[1], p.z + lerp(2.7, 2.4, k) + 0.7 * hop];
+          look = [p.x + side * 0.15, speaker.height * 0.53 + 0.14 * hop, p.z];
         } else {
           const k = easeInOut(range(lt, 0, len));
           pos = [center[0] + 0.15 * Math.sin(seed) + s[0], 1.25 + s[1], center[2] + lerp(5.3, 4.8, k)];
