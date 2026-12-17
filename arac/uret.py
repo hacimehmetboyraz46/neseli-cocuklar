@@ -88,7 +88,9 @@ def yerel_seslendir(ep, d, wav):
     if not os.path.exists(YEREL_PY):
         sys.exit("Yerel ses kurulu değil: ~/tts/cb (bkz. arac/ortam/neseli-ortam-kurulum.sh)")
     js = os.path.join(d, "satirlar.json")
-    json.dump([s["metin"] for s in ep["satirlar"]], open(js, "w", encoding="utf-8"), ensure_ascii=False)
+    hikaye = ep.get("tur") == "hikaye"  # hikâyede "kim" konuşan karakterdir; diğerlerinde ekrandaki
+    json.dump([{"metin": s["metin"], "kim": s.get("kim", "anlatici") if hikaye else "anlatici"} for s in ep["satirlar"]],
+              open(js, "w", encoding="utf-8"), ensure_ascii=False)
     beklenen = norm(" ".join(s["metin"] for s in ep["satirlar"]))
     for deneme in range(3):
         log(f"yerel seslendirme (deneme {deneme + 1}, birkaç dakika sürer)")
@@ -206,6 +208,35 @@ def sahneler(ep, zaman, wav, toplam):
     return sc
 
 
+def hikaye_sahneleri(ep, zaman, toplam):
+    sc = []
+    for i, (s, (a, b)) in enumerate(zip(ep["satirlar"], zaman)):
+        bas = 0 if i == 0 else round((zaman[i - 1][1] + a) / 2 + OFF, 2)
+        son = toplam + 0.2 if i == len(zaman) - 1 else round((b + zaman[i + 1][0]) / 2 + OFF, 2)
+        sc.append({"start": bas, "end": son, "kim": s.get("kim", "anlatici"), "yer": s.get("yer", "orta"),
+                   "kamera": s.get("kamera", "genis"), "araba": s.get("araba", "yok"), "eylem": s.get("eylem", {})})
+    return sc
+
+
+def agiz_izleri(ep, zaman, wav, fps=30):
+    """Konuşan karakterin ağzı için kare başına ses gücü (0-1)."""
+    import array
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", wav, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    x = array.array("h", raw); n = 16000 // fps
+    rms = [(sum(v * v for v in x[i:i + n]) / n) ** 0.5 / 32768 for i in range(0, len(x) - n, n)]
+    tepe = sorted(rms)[int(len(rms) * 0.97)] or 1
+    iz = {"fps": fps, "off": OFF}
+    for kim in ("pamuk", "fistik"):
+        a = [0.0] * len(rms)
+        for s, (t0, t1) in zip(ep["satirlar"], zaman):
+            if s.get("kim") != kim: continue
+            for k in range(int(t0 * fps), min(len(rms), int(t1 * fps) + 2)):
+                a[k] = round(min(1, rms[k] / tepe), 2)
+        iz[kim] = a
+    return iz
+
+
 def proje_hazirla(d):
     p = os.path.join(d, "proje")
     if os.path.exists(p): shutil.rmtree(p)
@@ -226,6 +257,8 @@ def main():
     toplam = round(max(zaman[-1][1] + OFF + 1.8, ep.get("min_sure", 6)), 2)
     EP = {"duration": toplam, "night": bool(ep.get("gece")), "captions": altyazilar(ep, zaman),
           "fades": [[toplam - 0.5, toplam, toplam + 0.1, toplam + 0.15]], "scenes": sahneler(ep, zaman, wav, toplam)}
+    if ep.get("tur") == "hikaye":
+        EP.update(tur="hikaye", scenes=hikaye_sahneleri(ep, zaman, toplam), mouth=agiz_izleri(ep, zaman, wav))
     log("satır zamanları:", [[round(a, 2), round(b, 2)] for a, b in zaman], "toplam", toplam, "sn")
     p = proje_hazirla(d)
     open(os.path.join(p, "src", "episode.js"), "w", encoding="utf-8").write("export const EP = " + json.dumps(EP, ensure_ascii=False, indent=1) + ";\n")

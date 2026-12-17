@@ -38,6 +38,20 @@ Kanal: "Neşeli Çocuklar" (2–5 yaş). Kahramanlar: **Pamuk** (beyaz yavru tav
    - Yükleme Windsor youtube hesabı 216485 `upload_video` ile yapılır; video adresi `https://raw.githubusercontent.com/hacimehmetboyraz46/neseli-cocuklar/main/videolar/<dosya>`.
    - Ücretsiz Windsor planında günde 1 yükleme var. Fazlası gerekirse kullanıcı Studio'dan kendisi yükler; başlık ve açıklamayı ona hazır ver.
 
+## Hikâye bölümleri (1 dakikalık, diyaloglu): `"tur": "hikaye"`
+
+Örnek: `bolumler/kayip-araba.json`. Oda sahnesi (`arac/motor/src/oda.js`): halı, koltuk, oyuncak kutusu, kitaplık, pencere, oyuncak araba.
+- Her satır bir çekimdir (kesmeyle geçer). Alanlar:
+  - `kim`: konuşan (`anlatici`, `pamuk`, `fistik`). Hikâyede `kim` konuşanı belirtir; diğer bölümlerde ekranda kimin olduğunu.
+  - `yer`: `orta` (halı), `kutu` (oyuncak kutusu), `raf` (kitaplık), `koltuk`.
+  - `kamera`: `genis` (ikisi birden) ya da `yakin` (konuşan karakter; anlatıcıda geniş olur).
+  - `araba`: `oyna`, `kac` (koltuğun altına kaçar), `yok`, `bul` (koltuğun altından çıkar), `elde`.
+  - `eylem`: `{"pamuk"|"fistik"|"ikisi": "dur|salla|zipla|sevin|uzgun|ara|egil"}`.
+- Sesler: anlatıcı B sesi; Pamuk perde ×1,22, Fıstık ×1,42 (rubberband, `arac/ses_yerel.py` içindeki SESLER).
+- Ağız hareketi: konuşanın ses gücünden kare kare (`agiz_izleri`), `EP.mouth`.
+- 14 satırlık bölüm yaklaşık 1 dakika sürer. Yerel ses yaklaşık 8 dakika, çizim yaklaşık 25 dakika sürer. Arka planda uzun zaman sınırıyla çalıştır.
+- Yeni mekân ya da eşya gerekirse `oda.js`'e ekle. İnsan karakter yok: tutarlılık için yalnızca Pamuk ve Fıstık.
+
 ## Oynatma listeleri
 Renkleri Öğreniyoruz `PLRa6n4NTlijU` · Hayvanları Tanıyoruz `PLYLNdY6W6kRk` · Mini Masallar `PLbQ6vpQOQZek` · Uyku Öncesi Ninniler `PLC0Dvu1AObh4` (Windsor `add_video_to_playlist`).
 

@@ -1,0 +1,23 @@
+{
+  "ad": "kayip-araba",
+  "tur": "hikaye",
+  "baslik": "Kayıp Araba 🚗 Pamuk ve Fıstık Arıyor | Mini Masal",
+  "stil": "neseli",
+  "muzik_ses": 0.12,
+  "satirlar": [
+    {"kim": "anlatici", "metin": "Pamuk ile Fıstık odada oyun oynuyor.", "yer": "orta", "kamera": "genis", "araba": "oyna", "eylem": {"ikisi": "dur"}},
+    {"kim": "pamuk", "metin": "Benim kırmızı arabam çok hızlı gider!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"pamuk": "sevin"}},
+    {"kim": "fistik", "metin": "Vın vın! Bak, nasıl da kayıyor!", "yer": "orta", "kamera": "genis", "araba": "kac", "eylem": {"fistik": "zipla"}},
+    {"kim": "anlatici", "metin": "Ama araba birden kayboldu!", "yer": "orta", "kamera": "genis", "araba": "yok", "eylem": {"ikisi": "ara"}},
+    {"kim": "pamuk", "metin": "Arabam nerede? Hiç göremiyorum.", "yer": "orta", "kamera": "yakin", "araba": "yok", "eylem": {"pamuk": "uzgun"}},
+    {"kim": "fistik", "metin": "Üzülme, Pamuk! Birlikte arayalım.", "yer": "orta", "kamera": "yakin", "araba": "yok", "eylem": {"fistik": "salla"}},
+    {"kim": "anlatici", "metin": "Önce oyuncak kutusuna baktılar.", "yer": "kutu", "kamera": "genis", "araba": "yok", "eylem": {"ikisi": "egil"}},
+    {"kim": "fistik", "metin": "Burada yok! Sadece toplar var.", "yer": "kutu", "kamera": "yakin", "araba": "yok", "eylem": {"fistik": "dur"}},
+    {"kim": "anlatici", "metin": "Sonra kitaplığa baktılar.", "yer": "raf", "kamera": "genis", "araba": "yok", "eylem": {"ikisi": "ara"}},
+    {"kim": "pamuk", "metin": "Burada da yok. Sadece kitaplar var.", "yer": "raf", "kamera": "yakin", "araba": "yok", "eylem": {"pamuk": "uzgun"}},
+    {"kim": "anlatici", "metin": "Fıstık koltuğun altına baktı.", "yer": "koltuk", "kamera": "genis", "araba": "yok", "eylem": {"fistik": "egil"}},
+    {"kim": "fistik", "metin": "Buldum! Araba burada!", "yer": "koltuk", "kamera": "genis", "araba": "bul", "eylem": {"ikisi": "sevin"}},
+    {"kim": "pamuk", "metin": "Teşekkür ederim, Fıstık! Sen çok iyi bir arkadaşsın.", "yer": "orta", "kamera": "yakin", "araba": "elde", "eylem": {"pamuk": "sevin"}},
+    {"kim": "anlatici", "metin": "Birlikte aramak ne güzel! Hoşça kalın, çocuklar!", "yer": "orta", "kamera": "genis", "araba": "elde", "eylem": {"ikisi": "salla"}}
+  ]
+}

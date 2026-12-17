@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { makePamuk, makeFistik, hopAt, applyHop } from './characters.js';
 import { lerp, smooth, easeInOut, range, clamp, cam, place, shake } from './anim.js';
 import { EP } from './episode.js';
+import { storyShots } from './oda.js';
 
 // Neşeli Video Fabrikası: builds every shot from src/episode.js (written by arac/uret.py).
 // EP = { duration, captions: [[t, text, end?]], fades, night, scenes: [{start, end, who, action, objects}] }
@@ -153,4 +154,5 @@ function buildScene(spec) {
   };
 }
 
-export const SHOTS = EP.scenes.map(s => ({ start: s.start, end: s.end, build: buildScene(s) }));
+// hikâye bölümleri (oda, diyalog, araba) oda.js'te; diğerleri çayırda
+export const SHOTS = EP.tur === 'hikaye' ? storyShots(EP) : EP.scenes.map(s => ({ start: s.start, end: s.end, build: buildScene(s) }));
