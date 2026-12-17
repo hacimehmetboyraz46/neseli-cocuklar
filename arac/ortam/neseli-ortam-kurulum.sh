@@ -80,6 +80,13 @@ fi
 mkdir -p "$HOME/.claude/skills"
 ln -sfn "$E/skills/explainer-video" "$HOME/.claude/skills/explainer-video"
 ) || echo "uyari: explainer-video kurulumu tamamlanamadi"
+# Yerel sınırsız ses: Chatterbox Multilingual (ResembleAI, MIT), arac/ses_yerel.py kullanır
+(
+set -e
+V="$HOME/tts/cb"
+[ -x "$V/bin/python" ] || python3 -m venv "$V"
+"$V/bin/pip" install -q --disable-pip-version-check chatterbox-tts==0.1.7 "setuptools<81"
+) || echo "uyari: yerel ses (chatterbox) kurulamadi"
 # Becerileri Claude kendiliğinden de kullanabilsin
 sed -i '/^disable-model-invocation: true$/d' "$D"/*/SKILL.md 2>/dev/null
 true

@@ -1,6 +1,6 @@
 ---
 name: neseli-video
-description: Neşeli Çocuklar kanalı için baştan sona video üretimi. Tek bölüm dosyasından Gemini Türkçe seslendirme, yazıya dökerek kontrol, kendi müziğimiz, Pamuk ve Fıstık ile 3D sahneler, altyazı ve birleştirme yapar; onaydan sonra GitHub ve YouTube (Windsor) yüklemesi. Kullanıcı yeni video, Shorts, bölüm, "video yap", "seslendir", "3D", "kanala yükle" dediğinde veya animasyon/Blender/explainer becerilerini birlikte kullanmak istediğinde kullan.
+description: Neşeli Çocuklar kanalı için baştan sona video üretimi. Tek bölüm dosyasından Türkçe seslendirme (yerel Chatterbox, sınırsız; isteğe bağlı Gemini), yazıya dökerek kontrol, kendi müziğimiz, Pamuk ve Fıstık ile 3D sahneler, altyazı ve birleştirme yapar; onaydan sonra GitHub ve YouTube (Windsor) yüklemesi. Kullanıcı yeni video, Shorts, bölüm, "video yap", "seslendir", "3D", "kanala yükle" dediğinde veya animasyon/Blender/explainer becerilerini birlikte kullanmak istediğinde kullan.
 ---
 
 # Neşeli Video Fabrikası
@@ -29,8 +29,10 @@ Kanal: "Neşeli Çocuklar" (2–5 yaş). Kahramanlar: **Pamuk** (beyaz yavru tav
    - `gece: true` ay, yıldızlar ve gece çayırı (ninni bölümleri için `stil: "ninni"` ile).
 2. `python3 arac/uret.py bolumler/<ad>.json --kareler` → `~/nv-cikti/<ad>/onizleme.png`. Kareye bak (Read) ve kusurları düzelt.
 3. `python3 arac/uret.py bolumler/<ad>.json` → `~/nv-cikti/<ad>/<ad>.mp4` (1080×1920). Çizim yazılımsal WebGL ile kare başına ~0,75 sn.
-   - Seslendirme tek istekle yapılır, yazıya dökülüp kontrol edilir. Talimat okunduysa ya da metin tekrarlandıysa kendisi yeniden dener. `--yeni-ses` sesi baştan üretir.
-   - Ücretsiz kota: model başına günde 10 istek, her gün 11.00'de (İstanbul) yenilenir.
+   - Ses varsayılan olarak **yerel Chatterbox** (MIT, sınırsız, kotasız): `arac/ses_yerel.py`, ortam `~/tts/cb`. Kullanıcı 17.12.2026'da "B" ayarını seçti: örnek ses `arac/ses/ornek-ses.wav` (Sarı videosunun Leda sesi), cfg 0.3, abartı 0.4, sıcaklık 0.7. Her satır ayrı üretilir, arasına 0,7 sn boşluk konur. CPU'da satır başına ~30 sn.
+   - `--gemini` ile Gemini TTS (Leda) kullanılır; kota dolarsa kendiliğinden yerel sese düşer. Gemini ücretsiz kotası: model başına günde 10 istek, 11.00'de (İstanbul) yenilenir. Gemini 3.8 sesi `arac/temizle.py` ile tık/cızırtıdan temizlenir.
+   - Her ses yazıya dökülüp metinle karşılaştırılır (fazla/eksik kelime). Hatalıysa farklı tohumla yeniden dener. `--yeni-ses` sesi baştan üretir.
+   - Reddedilen sesler: Freya TTS (kullanıcı beğenmedi), Piper/XTTS/MMS (ticari kullanıma kapalı). Google Cloud TTS 1.500 TL ön ödeme istediği için şimdilik yok.
 4. Videoyu kullanıcıya gönder (SendUserFile), onay iste.
 5. Onaydan sonra: mp4'ü `videolar/` altına koy, `yukleme.json`'a başlık, açıklama ve etiket ekle, push et.
    - Yükleme Windsor youtube hesabı 216485 `upload_video` ile yapılır; video adresi `https://raw.githubusercontent.com/hacimehmetboyraz46/neseli-cocuklar/main/videolar/<dosya>`.

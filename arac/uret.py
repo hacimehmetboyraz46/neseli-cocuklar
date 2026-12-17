@@ -4,6 +4,10 @@
   python3 arac/uret.py bolumler/sayilar.json            # ses + müzik + 3D + altyazı + birleştirme
   python3 arac/uret.py bolumler/sayilar.json --kareler  # yalnız önizleme kareleri (hızlı kontrol)
   python3 arac/uret.py bolumler/sayilar.json --yeni-ses # seslendirmeyi baştan üret
+  python3 arac/uret.py bolumler/sayilar.json --gemini   # yerel ses yerine Gemini TTS (günde ~20 istek)
+
+Ses: varsayılan yerel Chatterbox (sınırsız, ~/tts/cb ortamı, arac/ses_yerel.py). --gemini ile Gemini;
+Gemini kotası dolarsa yerel sese düşer.
 
 Adımlar: Gemini TTS (tek istek, tüm satırlar) -> yazıya döküp kontrol -> satır zamanları ->
 altyazılar + sahneler (src/episode.js) -> three.js ile çizim (headless Chrome) -> müzik -> birleştirme.
@@ -62,10 +66,48 @@ def dur(path):
     return float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]).stdout)
 
 
+YEREL_PY = os.path.expanduser("~/tts/cb/bin/python")
+
+
+def kontrol(wav, beklenen, etiket):
+    """Sesi yazıya döküp metinle karşılaştırır. True: kabul."""
+    yazi = stt(wav) or ""
+    duyulan = norm(yazi)
+    fazla = [w for w in duyulan if w not in beklenen]
+    log(f"{etiket}: {dur(wav):.1f} sn, duyulan: {yazi.strip()[:120]}")
+    if not yazi:  # yazıya dökme çalışmadıysa sesi kaybetme: kabul et, kullanıcı dinleyerek onaylar
+        log("UYARI: yazıya dökülemedi, ses kontrolsüz kabul edildi"); return True
+    eksik = [w for w in beklenen if w not in duyulan]
+    if len(fazla) <= 2 and len(eksik) <= 2 and len(duyulan) <= len(beklenen) * 1.3:
+        return True
+    log("seslendirme hatalı (fazla:", fazla[:6], "eksik:", eksik[:6], ")")
+    return False
+
+
+def yerel_seslendir(ep, d, wav):
+    if not os.path.exists(YEREL_PY):
+        sys.exit("Yerel ses kurulu değil: ~/tts/cb (bkz. arac/ortam/neseli-ortam-kurulum.sh)")
+    js = os.path.join(d, "satirlar.json")
+    json.dump([s["metin"] for s in ep["satirlar"]], open(js, "w", encoding="utf-8"), ensure_ascii=False)
+    beklenen = norm(" ".join(s["metin"] for s in ep["satirlar"]))
+    for deneme in range(3):
+        log(f"yerel seslendirme (deneme {deneme + 1}, birkaç dakika sürer)")
+        r = subprocess.run([YEREL_PY, os.path.join(ARAC, "ses_yerel.py"), js, wav, str(1 + 100 * deneme)],
+                           capture_output=True, text=True)
+        if r.returncode:
+            sys.exit("Yerel seslendirme hatası:\n" + r.stderr[-1500:])
+        if kontrol(wav, beklenen, "yerel ses"):
+            return wav
+        shutil.copy(wav, wav.replace(".wav", f"_hatali_yerel{deneme}.wav"))
+    sys.exit("Yerel seslendirme 3 denemede de kontrolü geçemedi.")
+
+
 def seslendir(ep, d, yeni):
     wav = os.path.join(d, "ses.wav")
     if os.path.exists(wav) and not yeni:
         log("seslendirme hazır:", wav); return wav
+    if "--gemini" not in sys.argv and ep.get("motor") != "gemini":
+        return yerel_seslendir(ep, d, wav)
     metin = "\n\n".join(s["metin"] for s in ep["satirlar"])
     beklenen = norm(metin)
     for deneme in range(4):
@@ -84,19 +126,12 @@ def seslendir(ep, d, yeni):
             sh(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcm, wav])
             from temizle import temizle
             temizle(wav, wav)  # Gemini'nin baştaki tık ve sondaki cızırtısını kes
-            yazi = stt(wav) or ""
-            duyulan = norm(yazi)
-            fazla = [w for w in duyulan if w not in beklenen]
-            log(f"{model}: {dur(wav):.1f} sn, duyulan: {yazi.strip()[:120]}")
-            # talimatı okuduysa (İngilizce kelimeler) ya da metin tekrarlandıysa yeniden dene
-            if not yazi:  # yazıya dökme çalışmadıysa sesi kaybetme: kabul et, kullanıcı dinleyerek onaylar
-                log("UYARI: yazıya dökülemedi, ses kontrolsüz kabul edildi"); return wav
-            if len(fazla) <= 2 and len(duyulan) <= len(beklenen) * 1.3:
+            if kontrol(wav, beklenen, model):
                 return wav
             shutil.copy(wav, wav.replace(".wav", f"_hatali{deneme}{model[7:10]}.wav"))
-            log("seslendirme hatalı (fazla kelimeler:", fazla[:6], "), yeniden deneniyor")
         time.sleep(5)
-    sys.exit("Seslendirme yapılamadı: kota dolmuş olabilir (her gün 11.00'de yenilenir).")
+    log("Gemini ile seslendirilemedi (kota dolmuş olabilir), yerel sese geçiliyor")
+    return yerel_seslendir(ep, d, wav)
 
 
 def konusma_parcalari(wav, esik=-35, sure=0.12):
