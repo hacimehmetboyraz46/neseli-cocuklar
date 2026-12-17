@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Baloo 2"; font-weight: 800;
+        src: url("assets/fonts/baloo-2-latin-ext-800-normal.woff2") format("woff2");
+        unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: "Baloo 2"; font-weight: 800;
+        src: url("assets/fonts/baloo-2-latin-800-normal.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      :root { --mavi: #1e7bff; --mavi-koyu: #0b3f9e; --font: "Baloo 2", sans-serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #8fd3ff; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font); overflow: hidden; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img.bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .t {
+        position: absolute; left: 120px; width: 840px; top: 330px; text-align: center; z-index: 10;
+        font-weight: 800; color: #fff; font-size: 112px; line-height: 1.0;
+        -webkit-text-stroke: 14px var(--mavi-koyu); paint-order: stroke fill;
+        text-shadow: 0 10px 0 var(--mavi-koyu), 0 20px 34px rgba(0, 0, 0, 0.25);
+      }
+      .pill {
+        position: absolute; left: 330px; width: 420px; height: 140px; border-radius: 70px; z-index: 10;
+        background: var(--mavi); color: #fff; text-align: center; line-height: 150px;
+        font-weight: 800; font-size: 104px; box-shadow: 0 12px 0 var(--mavi-koyu), 0 24px 40px rgba(0,0,0,.25);
+        border: 8px solid #fff;
+      }
+      #s2-q { font-size: 92px; }
+      #s2-a { top: 560px; }
+      #s5 { background: radial-gradient(circle at 50% 45%, #ffffff 0%, #bfe8ff 50%, #5fb3ff 100%); }
+      #s5-t { top: 900px; }
+      #s5-renk { top: 1060px; width: 380px; left: 350px; height: 120px; line-height: 112px; font-size: 84px; }
+      #s5-av { position: absolute; left: 300px; top: 330px; width: 480px; height: 480px; border-radius: 50%;
+        border: 16px solid #fff; overflow: hidden; box-shadow: 0 30px 60px rgba(11, 63, 158, 0.35); }
+      #s5-av img { width: 100%; height: 100%; display: block; }
+      #uc-boyut { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 5; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+
+      <div id="s1" class="scene clip" data-start="0" data-duration="3.2" data-track-index="0">
+        <img id="s1-bg" class="bg" src="assets/s1.png" alt="Pamuk ve Fıstık el sallıyor" />
+        <div id="s1-t" class="t">Merhaba,<br />çocuklar!</div>
+      </div>
+
+      <div id="s2" class="scene clip" data-start="3.2" data-duration="4" data-track-index="0">
+        <img id="s2-bg" class="bg" src="assets/s2.png" alt="Mavi balon" />
+        <div id="s2-q" class="t">Bu balon ne renk?</div>
+        <div id="s2-a" class="pill">MAVİ!</div>
+      </div>
+
+      <div id="s3" class="scene clip" data-start="7.2" data-duration="3" data-track-index="0">
+        <img id="s3-bg" class="bg" src="assets/s3.png" alt="Mavi gökyüzü" />
+        <div id="s3-t" class="t">Gökyüzü<br />de mavi.</div>
+      </div>
+
+      <div id="s4" class="scene clip" data-start="10.2" data-duration="2.8" data-track-index="0">
+        <img id="s4-bg" class="bg" src="assets/s4.png" alt="Mavi deniz" />
+        <div id="s4-t" class="t">Deniz<br />de mavi!</div>
+      </div>
+
+      <div id="s5" class="scene clip" data-start="13" data-duration="2" data-track-index="0">
+        <div id="s5-av"><img src="assets/pamuk-fistik.png" alt="Pamuk ve Fıstık" /></div>
+        <div id="s5-t" class="t">Hoşça kalın!</div>
+        <div id="s5-renk" class="pill">MAVİ</div>
+      </div>
+
+      <canvas id="uc-boyut" class="clip" width="1080" height="1920" data-start="0" data-duration="15" data-track-index="3"></canvas>
+
+      <audio id="anlatim" class="clip" src="assets/anlatim.wav" data-start="0" data-duration="15" data-track-index="1"></audio>
+      <audio id="muzik" class="clip" src="assets/muzik.wav" data-start="0" data-duration="15" data-track-index="2" data-volume="0.16"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s1-bg", { scale: 1.0 }, { scale: 1.12, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#s1-t", { y: 60, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2.2)" }, 0.3);
+      tl.fromTo("#s2-bg", { scale: 1.15 }, { scale: 1.0, duration: 4, ease: "power1.out" }, 3.2);
+      tl.fromTo("#s2-q", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }, 3.3);
+      tl.fromTo("#s2-a", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(3)" }, 5.2);
+      tl.to("#s2-a", { scale: 1.08, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 3 }, 5.7);
+      tl.fromTo("#s3-bg", { scale: 1.1, y: 90 }, { scale: 1.1, y: -60, duration: 3, ease: "sine.inOut" }, 7.2);
+      tl.fromTo("#s3-t", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(2.4)" }, 7.4);
+      tl.fromTo("#s4-bg", { scale: 1.08, rotation: -1.2 }, { scale: 1.14, rotation: 1.2, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 10.2);
+      tl.fromTo("#s4-t", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }, 10.3);
+      tl.fromTo("#s5-av", { scale: 0.6 }, { scale: 1, duration: 0.5, ease: "back.out(2.4)" }, 13);
+      tl.fromTo("#s5-t", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 13.15);
+      tl.fromTo("#s5-renk", { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(3)" }, 13.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+
+    <script type="module">
+      import * as THREE from "./assets/lib/three.module.js";
+      // Gerçek 3D katman: parlak mavi balonlar. Her kare yalnızca zamandan çizilir.
+      const canvas = document.getElementById("uc-boyut");
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+      renderer.setSize(1080, 1920, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(40, 1080 / 1920, 0.1, 100);
+      camera.position.set(0, 0, 14);
+      scene.add(new THREE.HemisphereLight(0xffffff, 0x88aadd, 1.4));
+      const key = new THREE.DirectionalLight(0xfff2dd, 2.6); key.position.set(-4, 6, 8); scene.add(key);
+      const rim = new THREE.DirectionalLight(0x99ccff, 1.4); rim.position.set(5, -2, -4); scene.add(rim);
+
+      const rnd = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+      const tonlar = [0x1e7bff, 0x2f8cff, 0x0b5fe0, 0x4aa6ff, 0x1565e0];
+      function balon(renk) {
+        const g = new THREE.Group();
+        const mat = new THREE.MeshPhysicalMaterial({ color: renk, roughness: 0.2, clearcoat: 1, clearcoatRoughness: 0.08 });
+        const govde = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), mat);
+        govde.scale.set(1, 1.18, 1); g.add(govde);
+        const dugum = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.24, 16), mat);
+        dugum.position.y = -1.24; dugum.rotation.x = Math.PI; g.add(dugum);
+        const ip = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 2.6, 6), new THREE.MeshBasicMaterial({ color: 0x55667f }));
+        ip.position.y = -2.6; g.add(ip);
+        return g;
+      }
+      const suruler = [[0.2, 6], [12.6, 14]];
+      const balonlar = [];
+      suruler.forEach(([t0, n], s) => {
+        for (let i = 0; i < n; i++) {
+          const id = s * 100 + i;
+          const b = balon(tonlar[i % tonlar.length]);
+          b.scale.setScalar(0.55 + rnd(id, 1) * 0.6);
+          scene.add(b);
+          balonlar.push({ b, t0: t0 + rnd(id, 2) * (s ? 0.9 : 2.2), x: (rnd(id, 3) - 0.5) * 5.2, z: -rnd(id, 4) * 4,
+            hiz: 4.2 + rnd(id, 5) * 2.4, faz: rnd(id, 6) * 6.28, ilk: s === 0 });
+        }
+      });
+      function renderAt(t) {
+        for (const o of balonlar) {
+          const dt = t - o.t0;
+          const x = o.ilk ? (o.x < 0 ? -1 : 1) * (1.9 + Math.abs(o.x) * 0.25) : o.x;
+          o.b.visible = dt >= 0 && dt < 6;
+          o.b.position.set(x + Math.sin(dt * 1.6 + o.faz) * 0.35, -10 + dt * o.hiz, o.z);
+          o.b.rotation.z = Math.sin(dt * 1.3 + o.faz) * 0.18;
+          o.b.rotation.y = dt * 0.6 + o.faz;
+        }
+        renderer.render(scene, camera);
+      }
+      window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+      renderAt(0);
+    </script>
+  </body>
+</html>

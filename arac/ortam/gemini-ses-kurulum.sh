@@ -1,0 +1,40 @@
+# Kişisel Claude becerileri (incelenmiş sürümlere sabit)
+D="${HOME:-/root}/.claude/skills"; T=$(mktemp -d); mkdir -p "$D"
+get(){ git init -q "$T/$1" && git -C "$T/$1" fetch -q --depth 1 "https://github.com/$2" "$3" && git -C "$T/$1" checkout -q FETCH_HEAD; }
+get v vercel-labs/skills 71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862 && cp -r "$T/v/skills/find-skills" "$D/" || echo "find-skills kurulamadı"
+if get a anthropics/skills 6e83444ffacecd38b93d1be8381967de84a427f6; then
+  for s in frontend-design webapp-testing; do cp -r "$T/a/skills/$s" "$D/" || true; done
+fi
+if get f firebase/agent-skills c95b90106b8264b009bc7011eb5a407bd99c8d77; then
+  F="firebase-basics firebase-auth-basics firebase-firestore firebase-security-rules-auditor"
+  F="$F firestore-rules-creation firebase-crashlytics"
+  for s in $F; do cp -r "$T/f/skills/$s" "$D/" || true; done
+fi
+if get g google-gemini/gemini-skills 4f9ba8fd7796074d3818b8f4bd16891687e89c09; then
+  for s in gemini-api-dev gemini-live-api-dev; do cp -r "$T/g/skills/$s" "$D/" || true; done
+fi
+if get n android/skills 34c494c3338b336e14c8b7af7f64da7c119a7884; then
+  for s in security/android-permissions-security security/android-intent-security performance/anr-audit-and-fix camera/camerax testing/testing-setup; do cp -r "$T/n/$s" "$D/" || true; done
+fi
+if get m mattpocock/skills e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1; then
+  E="ask-matt grill-with-docs triage improve-codebase-architecture setup-matt-pocock-skills to-spec"
+  E="$E to-tickets wayfinder implement implement-spec pr retro"
+  for s in $E; do cp -r "$T/m/skills/engineering/$s" "$D/" || true; done
+  for s in grill-me handoff teach to-questionnaire wait-what; do cp -r "$T/m/skills/productivity/$s" "$D/" || true; done
+fi
+# Video ve tasarım becerileri
+if get h heygen-com/hyperframes dadf751cd31ec48ef477a0d7a86768c4710f3200; then
+  for s in hyperframes hyperframes-cli hyperframes-registry media-use slideshow style-sampling; do cp -r "$T/h/skills/$s" "$D/" || true; done
+else echo "hyperframes kurulamadı"; fi
+get i pbakaus/impeccable 476a2f7f355f3787f9239d553344305d546c070d && cp -r "$T/i/.claude/skills/impeccable" "$D/" || echo "impeccable kurulamadı"
+get t Leonxlnx/taste-skill 952435f63acece7d2fcb4b4d3c1786c1c43603e0 && rm -rf "$D/design-taste-frontend" && cp -r "$T/t/skills/taste-skill" "$D/design-taste-frontend" || echo "taste kurulamadı"
+K="${HOME:-/root}/.claude/animation-skills"
+if get z artemnovitckii/claude-animation-skills e225238a715e5533c0c8f1579eb159a2b849760a; then
+  rm -rf "$K" && cp -r "$T/z" "$K" && rm -rf "$K/.git"
+  (cd "$K/kit" && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --silent --no-audit --no-fund) || echo "animasyon kiti kurulamadı"
+  for d in "$K"/skills/*/; do n=$(basename "$d"); [ -e "$D/$n" ] || ln -s "${d%/}" "$D/$n"; done
+else echo "animasyon becerileri kurulamadı"; fi
+rm -rf "$T"
+# Becerileri Claude kendiliğinden de kullanabilsin (elle çağırma şartı kalksın)
+sed -i '/^disable-model-invocation: true$/d' "$D"/*/SKILL.md 2>/dev/null
+true
