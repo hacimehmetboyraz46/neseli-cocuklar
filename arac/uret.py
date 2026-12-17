@@ -82,6 +82,8 @@ def seslendir(ep, d, yeni):
             pcm = os.path.join(d, "ses.pcm")
             open(pcm, "wb").write(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
             sh(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcm, wav])
+            from temizle import temizle
+            temizle(wav, wav)  # Gemini'nin baştaki tık ve sondaki cızırtısını kes
             yazi = stt(wav) or ""
             duyulan = norm(yazi)
             fazla = [w for w in duyulan if w not in beklenen]
@@ -207,7 +209,7 @@ def main():
     ms = int(OFF * 1000)
     sh(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", os.path.join(p, "sessiz.mp4"), "-i", wav, "-i", muzik, "-filter_complex",
         f"[1:a]aresample=44100,loudnorm=I=-16:TP=-1.5,adelay={ms}|{ms}[v];[2:a]volume={ep.get('muzik_ses', 0.18)}[m];"
-        f"[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{toplam},afade=t=out:st={toplam - 1.0}:d=1.0[a]",
+        f"[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{toplam},afade=t=out:st={toplam - 1.0}:d=1.0,alimiter=limit=0.89:level=false[a]",
         "-map", "0:v", "-map", "[a]", "-vf", "scale=1080:1920:flags=lanczos", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-shortest", son])
     log("HAZIR:", son, f"({dur(son):.1f} sn)")
