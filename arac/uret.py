@@ -210,11 +210,12 @@ def sahneler(ep, zaman, wav, toplam):
 
 def hikaye_sahneleri(ep, zaman, toplam):
     sc = []
+    araba_var = any("araba" in s for s in ep["satirlar"])  # hikâyede araba yoksa hiç görünmesin
     for i, (s, (a, b)) in enumerate(zip(ep["satirlar"], zaman)):
         bas = 0 if i == 0 else round((zaman[i - 1][1] + a) / 2 + OFF, 2)
         son = toplam + 0.2 if i == len(zaman) - 1 else round((b + zaman[i + 1][0]) / 2 + OFF, 2)
         sc.append({"start": bas, "end": son, "kim": s.get("kim", "anlatici"), "yer": s.get("yer", "orta"),
-                   "kamera": s.get("kamera", "genis"), "araba": s.get("araba", "yok"), "eylem": s.get("eylem", {})})
+                   "kamera": s.get("kamera", "genis"), "araba": s.get("araba", "yok" if araba_var else "gizli"), "eylem": s.get("eylem", {}), **({"kup": s["kup"]} if s.get("kup") else {})})
     return sc
 
 

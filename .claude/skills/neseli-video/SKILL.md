@@ -45,7 +45,8 @@ Kanal: "Neşeli Çocuklar" (2–5 yaş). Kahramanlar: **Pamuk** (beyaz yavru tav
   - `kim`: konuşan (`anlatici`, `pamuk`, `fistik`). Hikâyede `kim` konuşanı belirtir; diğer bölümlerde ekranda kimin olduğunu.
   - `yer`: `orta` (halı), `kutu` (oyuncak kutusu), `raf` (kitaplık), `koltuk`.
   - `kamera`: `genis` (ikisi birden) ya da `yakin` (konuşan karakter; anlatıcıda geniş olur).
-  - `araba`: `oyna`, `kac` (koltuğun altına kaçar), `yok`, `bul` (koltuğun altından çıkar), `elde`.
+  - `araba`: `oyna`, `kac` (koltuğun altına kaçar), `yok`, `bul` (koltuğun altından çıkar), `elde`; hiçbir satırda yoksa araba gizlenir.
+  - `kup`: `daginik` (6 renkli küp yerde), `topla` (tek tek uçup oyuncak kutusuna girer), `toplu`. Örnek: `bolumler/oda-toplama.json`.
   - `eylem`: `{"pamuk"|"fistik"|"ikisi": "dur|salla|zipla|sevin|uzgun|ara|egil"}`.
 - Sesler: anlatıcı B sesi; Pamuk perde ×1,10 hız ×1,14, Fıstık perde ×1,22 hız ×1,18, karakterler virgülde durmaz (rubberband, `arac/ses_yerel.py` içindeki SESLER).
 - Ağız hareketi: konuşanın ses gücünden kare kare (`agiz_izleri`), `EP.mouth`.

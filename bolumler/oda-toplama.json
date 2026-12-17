@@ -1,0 +1,22 @@
+{
+  "ad": "oda-toplama",
+  "tur": "hikaye",
+  "baslik": "Odayı Toplayalım 🧸 Pamuk ve Fıstık | Mini Masal",
+  "stil": "neseli",
+  "muzik_ses": 0.12,
+  "satirlar": [
+    {"kim": "anlatici", "metin": "Pamuk ile Fıstık bütün gün oyun oynadı.", "yer": "orta", "kamera": "genis", "kup": "daginik", "eylem": {"ikisi": "dur"}},
+    {"kim": "anlatici", "metin": "Oda çok dağınık oldu!", "yer": "orta", "kamera": "genis", "kup": "daginik", "eylem": {"ikisi": "ara"}},
+    {"kim": "pamuk", "metin": "Eyvah! Küpler her yerde.", "yer": "orta", "kamera": "yakin", "kup": "daginik", "eylem": {"pamuk": "uzgun"}},
+    {"kim": "fistik", "metin": "Hadi, birlikte toplayalım, Pamuk!", "yer": "orta", "kamera": "yakin", "kup": "daginik", "eylem": {"fistik": "salla"}},
+    {"kim": "anlatici", "metin": "Küpleri tek tek kutuya koydular.", "yer": "kutu", "kamera": "genis", "kup": "topla", "eylem": {"ikisi": "egil"}},
+    {"kim": "pamuk", "metin": "Kırmızı küp de kutuya girdi!", "yer": "kutu", "kamera": "yakin", "kup": "toplu", "eylem": {"pamuk": "sevin"}},
+    {"kim": "fistik", "metin": "Ben de yeşil küpü koydum!", "yer": "kutu", "kamera": "yakin", "kup": "toplu", "eylem": {"fistik": "zipla"}},
+    {"kim": "anlatici", "metin": "Sonra kitapları rafa dizdiler.", "yer": "raf", "kamera": "genis", "kup": "toplu", "eylem": {"ikisi": "ara"}},
+    {"kim": "pamuk", "metin": "Kitaplar da yerinde.", "yer": "raf", "kamera": "yakin", "kup": "toplu", "eylem": {"pamuk": "dur"}},
+    {"kim": "anlatici", "metin": "Oda tertemiz oldu!", "yer": "orta", "kamera": "genis", "kup": "toplu", "eylem": {"ikisi": "sevin"}},
+    {"kim": "fistik", "metin": "Birlikte toplamak çok kolaymış!", "yer": "orta", "kamera": "yakin", "kup": "toplu", "eylem": {"fistik": "sevin"}},
+    {"kim": "pamuk", "metin": "Hem de çok eğlenceli!", "yer": "orta", "kamera": "yakin", "kup": "toplu", "eylem": {"pamuk": "zipla"}},
+    {"kim": "anlatici", "metin": "Siz de odanızı toplar mısınız? Hoşça kalın, çocuklar!", "yer": "orta", "kamera": "genis", "kup": "toplu", "eylem": {"ikisi": "salla"}}
+  ]
+}

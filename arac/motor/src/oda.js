@@ -15,7 +15,7 @@ const RB = (w, h, d, r = 0.04) => new RoundedBoxGeometry(w, h, d, 4, r);
 
 // ---------- oda ----------
 const BOX = [-1.9, 0, -0.8], SHELF = [2.1, 0, -1.75], SOFA = [0.1, 0, -2.05];
-function room(makeStage) {
+function room(makeStage, opts = {}) {
   const scene = makeStage({ shadowSize: 4.5, sunDir: [-2, 7, 6], sun: 2.2 });
   scene.children.filter(o => o.material && o.material.isShadowMaterial).forEach(o => o.visible = false);
   scene.environmentIntensity = 0.8;
@@ -69,8 +69,8 @@ function room(makeStage) {
     for (let i = 0; x < 0.4; i++) { const w = 0.07 + (i % 3) * 0.02, h = 0.28 + ((i * 7) % 5) * 0.03; add(shelf, new THREE.BoxGeometry(w, h, 0.26), std(books[(i + y * 10) % books.length | 0], 0.7), [x + w / 2, y + 0.02 + h / 2, 0.02]); x += w + 0.01; }
   }
   add(shelf, new THREE.BoxGeometry(1.0, 0.04, 0.36), white, [0, 1.48, 0]);
-  // yerde küpler
-  [[0xe63a3a, -1.0, 1.2, 0.3], [0x46b04a, -0.78, 1.32, -0.2], [0x3a7de6, -0.9, 1.15, 0.6]].forEach(([c, x, z, r], i) => add(scene, RB(0.16, 0.16, 0.16, 0.025), std(c, 0.5), [x, 0.08 + (i === 2 ? 0.16 : 0), z], [1, 1, 1], [0, r, 0]));
+  // yerde küpler (küp hikâyesinde buildStory kendisi koyar)
+  if (!opts.kup) [[0xe63a3a, -1.0, 1.2, 0.3], [0x46b04a, -0.78, 1.32, -0.2], [0x3a7de6, -0.9, 1.15, 0.6]].forEach(([c, x, z, r], i) => add(scene, RB(0.16, 0.16, 0.16, 0.025), std(c, 0.5), [x, 0.08 + (i === 2 ? 0.16 : 0), z], [1, 1, 1], [0, r, 0]));
   // tavan lambası ışığı (sıcak)
   const warm = new THREE.PointLight(0xffd9a0, 6, 9, 1.6); warm.position.set(0, 3.2, 0.5); scene.add(warm);
   return scene;
@@ -119,7 +119,7 @@ export function storyShots(EP) {
 
 function buildStory(spec) {
   return ({ makeStage }) => {
-    const scene = room(makeStage);
+    const scene = room(makeStage, { kup: !!spec.kup });
     const yer = ST[spec.yer] || ST.orta;
     const P = makePamuk(), F = makeFistik();
     const chars = { pamuk: P, fistik: F };
@@ -135,7 +135,15 @@ function buildStory(spec) {
       ch.open = add(g, new THREE.SphereGeometry(0.04, 20, 14), std(0x6b1f2e, 0.6), [0, 0, 0], [1, 0.05, 0.3]);
       add(ch.open, new THREE.SphereGeometry(0.02, 12, 8), std(0xff7d8f, 0.7), [0, -0.012, 0.004], [1.2, 0.6, 0.8]);
     }
-    const car = makeCar(); scene.add(car.root);
+    const car = makeCar(); scene.add(car.root); car.root.visible = spec.araba !== 'gizli';
+    // küpler: daginik (yerde), topla (tek tek uçup kutuya girer), toplu (kutuda)
+    const KUP = [[0xe63a3a, -0.6, 1.25], [0x46b04a, 0.55, 1.15], [0x3a7de6, -0.22, 1.55], [0xffd23a, 0.3, 1.6], [0x9a5ae0, 0.75, 0.75], [0xff8a2a, -0.78, 0.8]];
+    const kupler = spec.kup ? KUP.map(([c, x, z], i) => {
+      const m = add(scene, RB(0.17, 0.17, 0.17, 0.028), std(c, 0.5), [x, 0.085, z], [1, 1, 1], [0, i * 0.7, 0]);
+      const a = 0.35 + 0.6 * i;  // kutunun içindeki yeri (kutu döndürülmüş)
+      m.userData = { from: [x, 0.085, z], to: [BOX[0] - 0.22 + (i % 3) * 0.2 + 0.06 * Math.sin(a), 0.42 + Math.floor(i / 3) * 0.08, BOX[2] - 0.06 + Math.floor(i / 3) * 0.12], r0: i * 0.7 };
+      return m;
+    }) : [];
     const mt = { pamuk: mouthTrack('pamuk'), fistik: mouthTrack('fistik') };
     const eylem = spec.eylem || {};
     const ey = n => eylem[n] || eylem.ikisi || 'dur';
@@ -170,6 +178,13 @@ function buildStory(spec) {
       update(lt, t) {
         const cp = carPos(lt);
         car.root.position.set(...cp.p); car.root.rotation.y = cp.dir;
+        kupler.forEach((m, i) => {
+          const u = m.userData;
+          let k = spec.kup === 'toplu' ? 1 : 0;
+          if (spec.kup === 'topla') { const span = (len - 1.2) / kupler.length; k = easeInOut(range(lt, 0.3 + i * span, 0.3 + i * span + 0.8)); }
+          m.position.set(lerp(u.from[0], u.to[0], k), lerp(u.from[1], u.to[1], k) + Math.sin(Math.PI * k) * 0.7, lerp(u.from[2], u.to[2], k));
+          m.rotation.set(Math.PI * 2 * k, u.r0 + Math.PI * k, 0);
+        });
         car.wheels.forEach(w => w.rotation.z = -cp.spin);
         car.body.position.y = 0.006 * Math.sin(t * 30) * (spec.araba === 'oyna' || spec.araba === 'kac' ? 1 : 0);
         for (const n of ['pamuk', 'fistik']) {
