@@ -44,7 +44,9 @@ Renkleri Öğreniyoruz `PLRa6n4NTlijU` · Hayvanları Tanıyoruz `PLYLNdY6W6kRk`
 - **claude-animation-skills** (`~/claude-animation-skills`): `low-poly`, `stick-figure`, `map-route`, `graph` gibi özel bölüm formatları için. Kit yolu ve Chromium bağlantısı ortam betiğinde.
 - **explainer-video** (`~/explainer-video`, 132 şablon): uzun (16:9) derleme videolarının giriş ve bölüm geçişleri ile ebeveynlere yönelik bilgi videoları için.
 - **Blender skill'leri** (`~/blender-skills`): Blender programı bu bulut ortamında kurulu değil. Ancak Blender kurulursa daha kaliteli karakter modeli ve render için kullanılabilir.
-- **HyperFrames / Impeccable / Taste** (diğer oturumun ortamında kuruldu; betiği `arac/ortam/` altında): HTML tabanlı video ve tasarım kontrolü için.
+- **HyperFrames** (`hyperframes`, `hyperframes-registry` ~450 hazır blok, `media-use`, `style-sampling`): HTML tabanlı video, kayan yazı, geçiş ve başlık kartları. Örnek: 3D "Mavi Renk" (`arac/mavi-renk/`, `videolar/8-Mavi-Renk-3D.mp4`); Canva'dan alınmış 3D sahne resimleri + three.js balonlar. Çizim: `node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs render`.
+- **Impeccable / Taste**: kapak, küçük resim ve web tasarımı kontrolü.
+- Tüm beceriler "Neşeli Çocuklar (Gemini ses)" ortamının başlangıç betiğiyle her yeni oturumda sabit sürümlerle kurulur.
 - **Canva** (create-video): AI video modeli. Aylık AI limiti var; kullanmadan önce kullanıcıya bildir.
 
 ## Uzun video
