@@ -1,94 +1,121 @@
 [
- {
-  "file": "1-Inek-Ne-Der.mp4",
-  "publish_at": "2026-12-18T18:00:00+03:00",
-  "title": "İnek Ne Der? 🐄 Hayvan Seslerini Öğreniyoruz | Pamuk ve Fıstık #shorts",
-  "description": "Merhaba, çocuklar! 🐄 Bu kim? Bu bir inek! İnek ne der? Möö! Pamuk ve Fıstık ile hayvan seslerini öğreniyoruz.",
-  "tags": [
-   "inek",
-   "hayvan sesleri",
-   "hayvanları öğreniyoruz",
-   "çiftlik hayvanları"
-  ]
- },
- {
-  "file": "2-Paylasmak-Guzeldir.mp4",
-  "publish_at": "2026-12-19T18:00:00+03:00",
-  "title": "Paylaşmak Güzeldir 🍓 Pamuk ve Fıstık Mini Masal #shorts",
-  "description": "Fıstık üç çilek buldu, Pamuk'un hiç çileği yok. Fıstık ne yaptı dersiniz? 🍓 Paylaşmanın güzelliğini anlatan mini bir masal.",
-  "tags": [
-   "paylaşmak",
-   "mini masal",
-   "çocuk masalları",
-   "değerler eğitimi",
-   "iyi davranışlar"
-  ]
- },
- {
-  "file": "3-Iyi-Geceler.mp4",
-  "publish_at": "2026-12-20T18:00:00+03:00",
-  "title": "İyi Geceler, Çocuklar! 🌙 Uyku Öncesi Ninni | Pamuk ve Fıstık #shorts",
-  "description": "Ay doğdu, yıldızlar parladı. 🌙 Pamuk ve Fıstık uykuya hazırlanıyor. Küçükler için sakin, tatlı bir uyku öncesi videosu.",
-  "tags": [
-   "ninni",
-   "iyi geceler",
-   "uyku öncesi",
-   "bebek ninnisi",
-   "uyku videosu"
-  ]
- },
- {
-  "file": "4-Sari-Renk.mp4",
-  "publish_at": "2026-12-21T18:00:00+03:00",
-  "title": "Sarı Renk 🌻 Renkleri Öğreniyoruz | Pamuk ve Fıstık #shorts",
-  "description": "Merhaba, çocuklar! 🌻 Bu çiçek ne renk? Sarı! Güneş de sarı! Pamuk ve Fıstık ile sarı rengi öğreniyoruz.",
-  "tags": [
-   "sarı renk",
-   "renkleri öğreniyoruz",
-   "renkler",
-   "ayçiçeği"
-  ]
- },
- {
-  "file": "5-Bir-Iki-Uc.mp4",
-  "publish_at": "2026-12-22T18:00:00+03:00",
-  "playlist": null,
-  "title": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
-  "description": "Merhaba, çocuklar! 🍎 Hadi sayalım! Bir, iki... Üç! Pamuk ve Fıstık ile elmaları sayıyor, sayıları öğreniyoruz.",
-  "tags": [
-   "sayılar",
-   "sayı sayma",
-   "1 2 3",
-   "sayıları öğreniyoruz",
-   "matematik okul öncesi"
-  ]
- },
- {
-  "file": "6-Yardimlasmak.mp4",
-  "publish_at": "2026-12-23T18:00:00+03:00",
-  "playlist": "PLbQ6vpQOQZek",
-  "title": "Yardımlaşmak Güzeldir 🤝 Mini Masal | Pamuk ve Fıstık #shorts",
-  "description": "Fıstık'ın çantası çok ağır. 🎒 Pamuk yardım etti. Yardımlaşmak güzeldir! Çocuklar için kısa bir değerler masalı.",
-  "tags": [
-   "yardımlaşma",
-   "değerler eğitimi",
-   "mini masal",
-   "kısa masal",
-   "arkadaşlık"
-  ]
- },
- {
-  "file": "7-Zipla-Zipla.mp4",
-  "publish_at": "2026-12-24T18:00:00+03:00",
-  "playlist": null,
-  "title": "Zıpla, Zıpla! 🐰 Hareketli Tekerleme | Pamuk ve Fıstık #shorts",
-  "description": "Zıpla, zıpla, tavşan Pamuk! 🐰 Zıpla, zıpla, sincap Fıstık! 🐿️ Hop, hop, hop! Çocuklar için neşeli, hareketli bir tekerleme.",
-  "tags": [
-   "tekerleme",
-   "hareket şarkısı",
-   "zıpla zıpla",
-   "tavşan",
-   "sincap"
-  ]
- }
+  {
+    "file": "1-Inek-Ne-Der.mp4",
+    "publish_at": "2026-12-18T18:00:00+03:00",
+    "title": "İnek Ne Der? 🐄 Hayvan Seslerini Öğreniyoruz | Pamuk ve Fıstık #shorts",
+    "description": "Merhaba, çocuklar! 🐄 Bu kim? Bu bir inek! İnek ne der? Möö! Pamuk ve Fıstık ile hayvan seslerini öğreniyoruz.",
+    "tags": [
+      "inek",
+      "hayvan sesleri",
+      "hayvanları öğreniyoruz",
+      "çiftlik hayvanları"
+    ]
+  },
+  {
+    "file": "2-Paylasmak-Guzeldir.mp4",
+    "publish_at": "2026-12-19T18:00:00+03:00",
+    "title": "Paylaşmak Güzeldir 🍓 Pamuk ve Fıstık Mini Masal #shorts",
+    "description": "Fıstık üç çilek buldu, Pamuk'un hiç çileği yok. Fıstık ne yaptı dersiniz? 🍓 Paylaşmanın güzelliğini anlatan mini bir masal.",
+    "tags": [
+      "paylaşmak",
+      "mini masal",
+      "çocuk masalları",
+      "değerler eğitimi",
+      "iyi davranışlar"
+    ]
+  },
+  {
+    "file": "3-Iyi-Geceler.mp4",
+    "publish_at": "2026-12-20T18:00:00+03:00",
+    "title": "İyi Geceler, Çocuklar! 🌙 Uyku Öncesi Ninni | Pamuk ve Fıstık #shorts",
+    "description": "Ay doğdu, yıldızlar parladı. 🌙 Pamuk ve Fıstık uykuya hazırlanıyor. Küçükler için sakin, tatlı bir uyku öncesi videosu.",
+    "tags": [
+      "ninni",
+      "iyi geceler",
+      "uyku öncesi",
+      "bebek ninnisi",
+      "uyku videosu"
+    ]
+  },
+  {
+    "file": "4-Sari-Renk.mp4",
+    "publish_at": "2026-12-21T18:00:00+03:00",
+    "title": "Sarı Renk 🌻 Renkleri Öğreniyoruz | Pamuk ve Fıstık #shorts",
+    "description": "Merhaba, çocuklar! 🌻 Bu çiçek ne renk? Sarı! Güneş de sarı! Pamuk ve Fıstık ile sarı rengi öğreniyoruz.",
+    "tags": [
+      "sarı renk",
+      "renkleri öğreniyoruz",
+      "renkler",
+      "ayçiçeği"
+    ]
+  },
+  {
+    "file": "5-Bir-Iki-Uc.mp4",
+    "publish_at": "2026-12-22T18:00:00+03:00",
+    "playlist": null,
+    "title": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
+    "description": "Merhaba, çocuklar! 🍎 Hadi sayalım! Bir, iki... Üç! Pamuk ve Fıstık ile elmaları sayıyor, sayıları öğreniyoruz.",
+    "tags": [
+      "sayılar",
+      "sayı sayma",
+      "1 2 3",
+      "sayıları öğreniyoruz",
+      "matematik okul öncesi"
+    ]
+  },
+  {
+    "file": "6-Yardimlasmak.mp4",
+    "publish_at": "2026-12-23T18:00:00+03:00",
+    "playlist": "PLbQ6vpQOQZek",
+    "title": "Yardımlaşmak Güzeldir 🤝 Mini Masal | Pamuk ve Fıstık #shorts",
+    "description": "Fıstık'ın çantası çok ağır. 🎒 Pamuk yardım etti. Yardımlaşmak güzeldir! Çocuklar için kısa bir değerler masalı.",
+    "tags": [
+      "yardımlaşma",
+      "değerler eğitimi",
+      "mini masal",
+      "kısa masal",
+      "arkadaşlık"
+    ]
+  },
+  {
+    "file": "7-Zipla-Zipla.mp4",
+    "publish_at": "2026-12-24T18:00:00+03:00",
+    "playlist": null,
+    "title": "Zıpla, Zıpla! 🐰 Hareketli Tekerleme | Pamuk ve Fıstık #shorts",
+    "description": "Zıpla, zıpla, tavşan Pamuk! 🐰 Zıpla, zıpla, sincap Fıstık! 🐿️ Hop, hop, hop! Çocuklar için neşeli, hareketli bir tekerleme.",
+    "tags": [
+      "tekerleme",
+      "hareket şarkısı",
+      "zıpla zıpla",
+      "tavşan",
+      "sincap"
+    ]
+  },
+  {
+    "file": "9-Yildizlar-3D.mp4",
+    "title": "Yıldızları Sayalım ⭐ Bir, İki, Üç | Pamuk ve Fıstık #shorts",
+    "description": "Gökyüzüne bakın, çocuklar! ⭐ Pamuk ile Fıstık gece gökyüzündeki yıldızları sayıyor: bir, iki, üç! Küçükler için eğlenceli bir sayma oyunu.",
+    "tags": [
+      "sayıları öğreniyoruz",
+      "yıldızlar",
+      "sayma",
+      "bir iki üç",
+      "okul öncesi"
+    ],
+    "publish_at": "2026-12-25T18:00:00+03:00"
+  },
+  {
+    "file": "10-Mavi-Top-3D.mp4",
+    "title": "Pamuk'un Mavi Topu ⚽ Birlikte Oynamak | Pamuk ve Fıstık #shorts",
+    "description": "Pamuk'un mavi bir topu var. Fıstık da oynamak istiyor. 💙 Birlikte oynamak çok eğlenceli! Paylaşmayı ve arkadaşlığı anlatan kısa bir mini masal.",
+    "tags": [
+      "paylaşmak",
+      "birlikte oynamak",
+      "mini masal",
+      "arkadaşlık",
+      "değerler eğitimi"
+    ],
+    "publish_at": "2026-12-26T18:00:00+03:00",
+    "playlist": "PLbQ6vpQOQZek"
+  }
 ]
