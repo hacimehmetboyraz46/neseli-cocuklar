@@ -106,6 +106,7 @@ def seslendir(ep, d, yeni):
     wav = os.path.join(d, "ses.wav")
     if os.path.exists(wav) and not yeni:
         log("seslendirme hazır:", wav); return wav
+    if os.path.exists(wav + ".json"): os.remove(wav + ".json")
     if "--gemini" not in sys.argv and ep.get("motor") != "gemini":
         return yerel_seslendir(ep, d, wav)
     metin = "\n\n".join(s["metin"] for s in ep["satirlar"])
@@ -150,6 +151,9 @@ def konusma_parcalari(wav, esik=-35, sure=0.12):
 
 
 def satir_zamanlari(wav, n):
+    if os.path.exists(wav + ".json"):  # yerel ses satır sınırlarını kendisi yazar
+        z = json.load(open(wav + ".json"))
+        if len(z) == n: return z
     p = konusma_parcalari(wav)
     if len(p) < n:  # çok az parça: süreyi metin uzunluğuna göre böl
         a, b = p[0][0], p[-1][1]
