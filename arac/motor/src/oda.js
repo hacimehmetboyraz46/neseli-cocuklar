@@ -126,9 +126,14 @@ function buildStory(spec) {
     P.root.position.set(...yer.p); F.root.position.set(...yer.f);
     scene.add(P.root, F.root);
     // ağız: konuşurken açılan koyu ağız içi
-    for (const ch of [P, F]) {
-      const o = add(ch.head, new THREE.SphereGeometry(0.045, 20, 14), std(0x5a1f2a, 0.6), [0, ch.mouth.position.y - 0.012, ch.mouth.position.z - 0.012], [1, 0.05, 0.45]);
-      ch.open = o;
+    // ağız, burun-ağız çıkıntısının yüzeyine oturur (eski gülüş çizgisi çıkıntının içinde kalıyordu)
+    for (const [ch, y, z] of [[P, -0.122, 0.272], [F, -0.128, 0.247]]) {
+      ch.mouth.visible = false;
+      const g = new THREE.Group(); g.position.set(0, y, z); g.rotation.x = 0.45; ch.head.add(g);
+      const lip = std(0x4a2228, 0.5);
+      ch.smile = add(g, new THREE.TorusGeometry(0.032, 0.008, 8, 24, Math.PI), lip, [0, 0.012, 0], [1, 0.75, 1], [0, 0, Math.PI]);
+      ch.open = add(g, new THREE.SphereGeometry(0.04, 20, 14), std(0x6b1f2e, 0.6), [0, 0, 0], [1, 0.05, 0.3]);
+      add(ch.open, new THREE.SphereGeometry(0.02, 12, 8), std(0xff7d8f, 0.7), [0, -0.012, 0.004], [1.2, 0.6, 0.8]);
     }
     const car = makeCar(); scene.add(car.root);
     const mt = { pamuk: mouthTrack('pamuk'), fistik: mouthTrack('fistik') };
@@ -185,8 +190,8 @@ function buildStory(spec) {
           if (e === 'egil') { ch.body.rotation.x = 0.42 * easeInOut(range(lt, 0.2, 0.9)); ch.head.rotation.x = 0.2 * w; }
           // konuşma: ağız sesin gücüyle açılır, baş hafifçe sallanır
           const amp = clamp(mt[n](t) * 1.2);
-          ch.open.scale.set(1, 0.05 + amp * 0.85, 0.45);
-          ch.mouth.scale.set(1 + amp * 0.25, 0.8, 1);
+          ch.open.scale.set(1 + amp * 0.2, 0.05 + amp * 1.0, 0.3);
+          ch.smile.visible = amp < 0.12;
           if (amp > 0.05) { ch.head.rotation.x += 0.05 * Math.sin(t * 11); ch.head.rotation.z += 0.03 * Math.sin(t * 7); }
         }
         const s = shake(t, 0.5, seed);
