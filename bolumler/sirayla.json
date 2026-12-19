@@ -1,0 +1,23 @@
+{
+  "ad": "sirayla",
+  "tur": "hikaye",
+  "baslik": "Sırayla Oynayalım 🚗 Pamuk ve Fıstık | Mini Masal",
+  "stil": "neseli",
+  "muzik_ses": 0.12,
+  "satirlar": [
+    {"kim": "anlatici", "metin": "Pamuk kırmızı arabasıyla oynuyordu.", "yer": "orta", "kamera": "genis", "araba": "oyna", "eylem": {"pamuk": "sevin"}},
+    {"kim": "pamuk", "metin": "Vın vın! Arabam çok hızlı!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"pamuk": "zipla"}},
+    {"kim": "fistik", "metin": "Ben de oynamak istiyorum, Pamuk!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"fistik": "salla"}},
+    {"kim": "pamuk", "metin": "Hayır! Bu araba benim.", "yer": "orta", "kamera": "yakin", "araba": "elde", "eylem": {"pamuk": "dur"}},
+    {"kim": "anlatici", "metin": "Fıstık çok üzüldü.", "yer": "orta", "kamera": "genis", "araba": "elde", "eylem": {"fistik": "uzgun"}},
+    {"kim": "fistik", "metin": "Ama ben de çok istiyorum.", "yer": "orta", "kamera": "yakin", "araba": "elde", "eylem": {"fistik": "uzgun"}},
+    {"kim": "anlatici", "metin": "Pamuk biraz düşündü.", "yer": "orta", "kamera": "genis", "araba": "elde", "eylem": {"pamuk": "ara"}},
+    {"kim": "pamuk", "metin": "Haydi, sırayla oynayalım! Önce sen.", "yer": "orta", "kamera": "yakin", "araba": "elde", "eylem": {"pamuk": "salla"}},
+    {"kim": "fistik", "metin": "Yaşasın! Teşekkür ederim, Pamuk!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"fistik": "zipla"}},
+    {"kim": "anlatici", "metin": "Önce Fıstık oynadı, sonra Pamuk.", "yer": "orta", "kamera": "genis", "araba": "oyna", "eylem": {"ikisi": "sevin"}},
+    {"kim": "fistik", "metin": "Şimdi sıra sende!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"fistik": "salla"}},
+    {"kim": "pamuk", "metin": "Sırayla oynamak çok eğlenceli!", "yer": "orta", "kamera": "yakin", "araba": "oyna", "eylem": {"pamuk": "sevin"}},
+    {"kim": "anlatici", "metin": "Sırayla oynayınca herkes mutlu olur.", "yer": "orta", "kamera": "genis", "araba": "oyna", "eylem": {"ikisi": "sevin"}},
+    {"kim": "anlatici", "metin": "Siz de oyuncaklarınızla sırayla oynar mısınız? Hoşça kalın, çocuklar!", "yer": "orta", "kamera": "genis", "araba": "oyna", "eylem": {"ikisi": "salla"}}
+  ]
+}
