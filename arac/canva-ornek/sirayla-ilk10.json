@@ -1,0 +1,7 @@
+{"fontlar": ["fonts/b-latin.ttf", "fonts/b-latin-ext.ttf"],
+ "ses": "/root/nv-cikti/sirayla/sirayla.mp4", "ses_bas": 0,
+ "sahneler": [
+  {"resim": "sahne/s1.png", "bitis": 4.7, "zoom": [1.0, 1.12], "merkez": [[0.5, 0.5], [0.42, 0.62]]},
+  {"resim": "sahne/s2.png", "bitis": 7.6, "zoom": [1.05, 1.16], "merkez": [[0.5, 0.5], [0.52, 0.42]]},
+  {"resim": "sahne/s3.png", "bitis": 10.6, "zoom": [1.05, 1.15], "merkez": [[0.5, 0.5], [0.55, 0.42]]}],
+ "altyazi": [[0.85, 4.5, "Pamuk kırmızı arabasıyla oynuyordu."], [5.0, 7.5, "Vın vın! Arabam çok hızlı!"], [7.9, 10.6, "Ben de oynamak istiyorum, Pamuk!"]]}

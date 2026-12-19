@@ -68,3 +68,11 @@ Renkleri Öğreniyoruz `PLRa6n4NTlijU` · Hayvanları Tanıyoruz `PLYLNdY6W6kRk`
 
 ## Uzun video
 Günlük "1 uzun video" için Shorts'ları derle (ffmpeg concat, 16:9 kenar dolgulu ya da 9:16) ve araya kısa geçişler koy. Tekrarlayan içerik kuralı nedeniyle derlemeleri haftada 1–2 ile sınırla ve her birine yeni giriş/çıkış ekle.
+
+## Yeni görünüm (19 Aralık'tan itibaren varsayılan): Canva çizgi film sahneleri
+Kullanıcı kodla çizilen 3D görüntüyü "dandik" buldu; Canva tarzını seçti ve günlük üretim/yükleme için tam yetki verdi.
+1. Hikâyeyi `bolumler/x.json`'a yaz, `python3 arac/uret.py bolumler/x.json` ile sesi (ve yedek 3D videoyu) üret.
+2. Her satır için bir sahne: Canva `generate-image` (PORTRAIT_9_16), referans olarak Pamuk/Fıstık resimleri (`MAHeLJcFSh8` geniş, `MAHeLA7J5pI` Pamuk, `MAHeLBfe29o` Fıstık). İsteme "Same characters, same style and same playroom as the reference images" + Pixar-quality 3D + "No text" yaz. Aynı resim art arda iki satırda kullanılabilir.
+3. Tam boyut: resimleri `create-design` (format "Your Story", references sırayla, "full-bleed, no text") ile tek tasarıma koy, `export-design` png pro → 1080x1920.
+4. `arac/canva-ornek/ayarla.py bolum.json ses.wav.json <sesli mp4> <süre> s1,s2,... > ayar.json` ve `python3 arac/canva-ornek/yap.py ayar.json cikti.mp4` (yavaş yakınlaşma, Baloo altyazı, ~2 dk).
+Örnek: `arac/canva-ornek/sirayla.json`, `videolar/13-Sirayla-Oynayalim.mp4`. Günlük görev: "Neşeli Çocuklar: günlük bölüm üret ve yükle" (13.07 İstanbul).

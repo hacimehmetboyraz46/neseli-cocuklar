@@ -1,0 +1,384 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/sirayla/sirayla.mp4",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "sahne/s1.png",
+   "bitis": 4.67,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s2.png",
+   "bitis": 7.5,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s3.png",
+   "bitis": 10.52,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s4.png",
+   "bitis": 14.16,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s5.png",
+   "bitis": 16.74,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s5.png",
+   "bitis": 20.64,
+   "zoom": [
+    1.12,
+    1.2000000000000002
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s6.png",
+   "bitis": 23.45,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s7.png",
+   "bitis": 27.21,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s8.png",
+   "bitis": 30.17,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s9.png",
+   "bitis": 35.75,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s10.png",
+   "bitis": 38.09,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s2.png",
+   "bitis": 41.48,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s11.png",
+   "bitis": 45.47,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "sahne/s12.png",
+   "bitis": 57.33,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.86,
+   5.02,
+   "Pamuk kırmızı arabasıyla oynuyordu."
+  ],
+  [
+   5.02,
+   5.63,
+   "Vın vın!"
+  ],
+  [
+   5.63,
+   7.99,
+   "Arabam çok hızlı!"
+  ],
+  [
+   7.99,
+   8.84,
+   "Ben de oynamak"
+  ],
+  [
+   8.84,
+   11.06,
+   "istiyorum, Pamuk!"
+  ],
+  [
+   11.06,
+   11.82,
+   "Hayır!"
+  ],
+  [
+   11.82,
+   14.5,
+   "Bu araba benim."
+  ],
+  [
+   14.5,
+   17.24,
+   "Fıstık çok üzüldü."
+  ],
+  [
+   17.24,
+   18.43,
+   "Ama ben de"
+  ],
+  [
+   18.43,
+   21.08,
+   "çok istiyorum."
+  ],
+  [
+   21.08,
+   24.3,
+   "Pamuk biraz düşündü."
+  ],
+  [
+   24.3,
+   25.98,
+   "Haydi, sırayla oynayalım!"
+  ],
+  [
+   25.98,
+   27.72,
+   "Önce sen."
+  ],
+  [
+   27.72,
+   28.2,
+   "Yaşasın!"
+  ],
+  [
+   28.2,
+   30.68,
+   "Teşekkür ederim, Pamuk!"
+  ],
+  [
+   30.68,
+   33.46,
+   "Önce Fıstık oynadı,"
+  ],
+  [
+   33.46,
+   36.19,
+   "sonra Pamuk."
+  ],
+  [
+   36.19,
+   38.88,
+   "Şimdi sıra sende!"
+  ],
+  [
+   38.88,
+   42.05,
+   "Sırayla oynamak çok eğlenceli!"
+  ],
+  [
+   42.05,
+   43.99,
+   "Sırayla oynayınca herkes"
+  ],
+  [
+   43.99,
+   45.95,
+   "mutlu olur."
+  ],
+  [
+   45.95,
+   49.23,
+   "Siz de oyuncaklarınızla"
+  ],
+  [
+   49.23,
+   52.36,
+   "sırayla oynar mısınız?"
+  ],
+  [
+   52.36,
+   56.54,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}
