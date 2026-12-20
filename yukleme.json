@@ -9,7 +9,8 @@
       "hayvan sesleri",
       "hayvanları öğreniyoruz",
       "çiftlik hayvanları"
-    ]
+    ],
+    "video_id": "bOkv4Yxf2hQ"
   },
   {
     "file": "2-Paylasmak-Guzeldir.mp4",
@@ -22,7 +23,8 @@
       "çocuk masalları",
       "değerler eğitimi",
       "iyi davranışlar"
-    ]
+    ],
+    "video_id": "Va7upbM5naU"
   },
   {
     "file": "3-Iyi-Geceler.mp4",
@@ -35,7 +37,8 @@
       "uyku öncesi",
       "bebek ninnisi",
       "uyku videosu"
-    ]
+    ],
+    "video_id": "10QFl8k5wnQ"
   },
   {
     "file": "4-Sari-Renk.mp4",
@@ -47,49 +50,8 @@
       "renkleri öğreniyoruz",
       "renkler",
       "ayçiçeği"
-    ]
-  },
-  {
-    "file": "5-Bir-Iki-Uc.mp4",
-    "publish_at": "2026-12-22T18:00:00+03:00",
-    "playlist": null,
-    "title": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
-    "description": "Merhaba, çocuklar! 🍎 Hadi sayalım! Bir, iki... Üç! Pamuk ve Fıstık ile elmaları sayıyor, sayıları öğreniyoruz.",
-    "tags": [
-      "sayılar",
-      "sayı sayma",
-      "1 2 3",
-      "sayıları öğreniyoruz",
-      "matematik okul öncesi"
-    ]
-  },
-  {
-    "file": "6-Yardimlasmak.mp4",
-    "publish_at": "2026-12-23T18:00:00+03:00",
-    "playlist": "PLbQ6vpQOQZek",
-    "title": "Yardımlaşmak Güzeldir 🤝 Mini Masal | Pamuk ve Fıstık #shorts",
-    "description": "Fıstık'ın çantası çok ağır. 🎒 Pamuk yardım etti. Yardımlaşmak güzeldir! Çocuklar için kısa bir değerler masalı.",
-    "tags": [
-      "yardımlaşma",
-      "değerler eğitimi",
-      "mini masal",
-      "kısa masal",
-      "arkadaşlık"
-    ]
-  },
-  {
-    "file": "7-Zipla-Zipla.mp4",
-    "publish_at": "2026-12-24T18:00:00+03:00",
-    "playlist": null,
-    "title": "Zıpla, Zıpla! 🐰 Hareketli Tekerleme | Pamuk ve Fıstık #shorts",
-    "description": "Zıpla, zıpla, tavşan Pamuk! 🐰 Zıpla, zıpla, sincap Fıstık! 🐿️ Hop, hop, hop! Çocuklar için neşeli, hareketli bir tekerleme.",
-    "tags": [
-      "tekerleme",
-      "hareket şarkısı",
-      "zıpla zıpla",
-      "tavşan",
-      "sincap"
-    ]
+    ],
+    "video_id": "mtWlI8CaHK4"
   },
   {
     "file": "9-Yildizlar-3D.mp4",
@@ -102,7 +64,7 @@
       "bir iki üç",
       "okul öncesi"
     ],
-    "publish_at": "2026-12-25T18:00:00+03:00"
+    "publish_at": "2026-12-22T18:00:00+03:00"
   },
   {
     "file": "10-Mavi-Top-3D.mp4",
@@ -115,7 +77,7 @@
       "arkadaşlık",
       "değerler eğitimi"
     ],
-    "publish_at": "2026-12-26T18:00:00+03:00",
+    "publish_at": "2026-12-23T18:00:00+03:00",
     "playlist": "PLbQ6vpQOQZek"
   },
   {
@@ -129,7 +91,7 @@
       "yardımlaşma",
       "çocuk hikâyesi"
     ],
-    "publish_at": "2026-12-27T18:00:00+03:00",
+    "publish_at": "2026-12-24T18:00:00+03:00",
     "playlist": "PLbQ6vpQOQZek"
   },
   {
@@ -143,7 +105,7 @@
       "yardımlaşma",
       "çocuk hikâyesi"
     ],
-    "publish_at": "2026-12-28T18:00:00+03:00",
+    "publish_at": "2026-12-25T18:00:00+03:00",
     "playlist": "PLbQ6vpQOQZek"
   },
   {
@@ -157,7 +119,49 @@
       "oyuncak araba",
       "çocuk hikâyesi"
     ],
-    "publish_at": "2026-12-29T18:00:00+03:00",
+    "publish_at": "2026-12-26T18:00:00+03:00",
     "playlist": "PLbQ6vpQOQZek"
+  },
+  {
+    "file": "5-Bir-Iki-Uc.mp4",
+    "publish_at": "2026-12-27T18:00:00+03:00",
+    "playlist": null,
+    "title": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
+    "description": "Merhaba, çocuklar! 🍎 Hadi sayalım! Bir, iki... Üç! Pamuk ve Fıstık ile elmaları sayıyor, sayıları öğreniyoruz.",
+    "tags": [
+      "sayılar",
+      "sayı sayma",
+      "1 2 3",
+      "sayıları öğreniyoruz",
+      "matematik okul öncesi"
+    ]
+  },
+  {
+    "file": "6-Yardimlasmak.mp4",
+    "publish_at": "2026-12-28T18:00:00+03:00",
+    "playlist": "PLbQ6vpQOQZek",
+    "title": "Yardımlaşmak Güzeldir 🤝 Mini Masal | Pamuk ve Fıstık #shorts",
+    "description": "Fıstık'ın çantası çok ağır. 🎒 Pamuk yardım etti. Yardımlaşmak güzeldir! Çocuklar için kısa bir değerler masalı.",
+    "tags": [
+      "yardımlaşma",
+      "değerler eğitimi",
+      "mini masal",
+      "kısa masal",
+      "arkadaşlık"
+    ]
+  },
+  {
+    "file": "7-Zipla-Zipla.mp4",
+    "publish_at": "2026-12-29T18:00:00+03:00",
+    "playlist": null,
+    "title": "Zıpla, Zıpla! 🐰 Hareketli Tekerleme | Pamuk ve Fıstık #shorts",
+    "description": "Zıpla, zıpla, tavşan Pamuk! 🐰 Zıpla, zıpla, sincap Fıstık! 🐿️ Hop, hop, hop! Çocuklar için neşeli, hareketli bir tekerleme.",
+    "tags": [
+      "tekerleme",
+      "hareket şarkısı",
+      "zıpla zıpla",
+      "tavşan",
+      "sincap"
+    ]
   }
 ]
