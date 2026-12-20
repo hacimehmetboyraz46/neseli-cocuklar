@@ -1,0 +1,23 @@
+{
+  "ad": "el-yikama",
+  "tur": "hikaye",
+  "baslik": "Ellerimizi Yıkayalım 🧼 Pamuk ve Fıstık | Mini Masal",
+  "stil": "neseli",
+  "muzik_ses": 0.12,
+  "satirlar": [
+    {"kim": "anlatici", "metin": "Pamuk ile Fıstık bahçede oynuyordu.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "sevin"}},
+    {"kim": "fistik", "metin": "Bak, toprakta kocaman bir kale yaptım!", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "zipla"}},
+    {"kim": "anlatici", "metin": "Sonra karınları acıktı.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "dur"}},
+    {"kim": "pamuk", "metin": "Yemek zamanı! Ama bir dakika.", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "salla"}},
+    {"kim": "pamuk", "metin": "Ellerimiz çok kirli, Fıstık!", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "ara"}},
+    {"kim": "fistik", "metin": "Haydi, ellerimizi yıkayalım!", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "sevin"}},
+    {"kim": "anlatici", "metin": "Önce ellerini ıslattılar.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "egil"}},
+    {"kim": "anlatici", "metin": "Sonra bol bol sabunladılar.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "salla"}},
+    {"kim": "fistik", "metin": "Köpükler ne kadar çok!", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "zipla"}},
+    {"kim": "anlatici", "metin": "Parmak aralarını da ovaladılar.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "dur"}},
+    {"kim": "anlatici", "metin": "Suyla durulayıp havluyla kuruladılar.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "dur"}},
+    {"kim": "pamuk", "metin": "Ellerimiz tertemiz oldu!", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "sevin"}},
+    {"kim": "fistik", "metin": "Şimdi afiyetle yemek yiyebiliriz!", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "sevin"}},
+    {"kim": "anlatici", "metin": "Siz de yemekten önce ellerinizi yıkar mısınız? Hoşça kalın, çocuklar!", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "salla"}}
+  ]
+}

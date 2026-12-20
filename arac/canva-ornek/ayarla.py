@@ -12,7 +12,7 @@ for i, (s, (a, b)) in enumerate(zip(ep["satirlar"], zaman)):
     ayni = i and res[i] == res[i - 1]
     z, m = HAREKET[i % 4]
     if ayni: z, m = [sahneler[-1]["zoom"][1], sahneler[-1]["zoom"][1] + 0.08], [sahneler[-1]["merkez"][1]] * 2
-    sahneler.append({"resim": "sahne/" + res[i] + ".png", "bitis": round(son, 2), "zoom": z, "merkez": m})
+    sahneler.append({"resim": res[i] + ".png", "bitis": round(son, 2), "zoom": z, "merkez": m})
     # altyazı: uret.py ile aynı bölme (noktalamada böl, 4 kelimeden uzunsa eşit parçala)
     cumle, cur = [], []
     for w in s["metin"].split():

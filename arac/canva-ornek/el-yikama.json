@@ -1,0 +1,359 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/el-yikama/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "el-yikama/e1.png",
+   "bitis": 4.09,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e2.png",
+   "bitis": 9.06,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e3.png",
+   "bitis": 13.16,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e4.png",
+   "bitis": 18.98,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e5.png",
+   "bitis": 22.16,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e6.png",
+   "bitis": 27.11,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e7.png",
+   "bitis": 30.85,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e8.png",
+   "bitis": 34.1,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e9.png",
+   "bitis": 36.79,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e8.png",
+   "bitis": 41.89,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e10.png",
+   "bitis": 46.68,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e11.png",
+   "bitis": 49.46,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e12.png",
+   "bitis": 53.81,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "el-yikama/e13.png",
+   "bitis": 59.3,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.86,
+   2.11,
+   "Pamuk ile Fıstık"
+  ],
+  [
+   2.11,
+   4.58,
+   "bahçede oynuyordu."
+  ],
+  [
+   4.58,
+   6.83,
+   "Bak, toprakta kocaman"
+  ],
+  [
+   6.83,
+   9.47,
+   "bir kale yaptım!"
+  ],
+  [
+   9.47,
+   13.58,
+   "Sonra karınları acıktı."
+  ],
+  [
+   13.58,
+   15.88,
+   "Yemek zamanı!"
+  ],
+  [
+   15.88,
+   19.33,
+   "Ama bir dakika."
+  ],
+  [
+   19.33,
+   23.16,
+   "Ellerimiz çok kirli, Fıstık!"
+  ],
+  [
+   23.16,
+   27.47,
+   "Haydi, ellerimizi yıkayalım!"
+  ],
+  [
+   27.47,
+   31.22,
+   "Önce ellerini ıslattılar."
+  ],
+  [
+   31.22,
+   34.6,
+   "Sonra bol bol sabunladılar."
+  ],
+  [
+   34.6,
+   37.43,
+   "Köpükler ne kadar çok!"
+  ],
+  [
+   37.43,
+   42.25,
+   "Parmak aralarını da ovaladılar."
+  ],
+  [
+   42.25,
+   47.13,
+   "Suyla durulayıp havluyla kuruladılar."
+  ],
+  [
+   47.13,
+   50.24,
+   "Ellerimiz tertemiz oldu!"
+  ],
+  [
+   50.24,
+   54.16,
+   "Şimdi afiyetle yemek yiyebiliriz!"
+  ],
+  [
+   54.16,
+   55.42,
+   "Siz de yemekten önce"
+  ],
+  [
+   55.42,
+   57.01,
+   "ellerinizi yıkar mısınız?"
+  ],
+  [
+   57.01,
+   59.3,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}
