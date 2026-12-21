@@ -76,3 +76,9 @@ Kullanıcı kodla çizilen 3D görüntüyü "dandik" buldu; Canva tarzını seç
 3. Tam boyut: resimleri `create-design` (format "Your Story", references sırayla, "full-bleed, no text") ile tek tasarıma koy, `export-design` png pro → 1080x1920.
 4. `arac/canva-ornek/ayarla.py bolum.json ses.wav.json <sesli mp4> <süre> s1,s2,... > ayar.json` ve `python3 arac/canva-ornek/yap.py ayar.json cikti.mp4` (yavaş yakınlaşma, Baloo altyazı, ~2 dk).
 Örnek: `arac/canva-ornek/sirayla.json`, `videolar/13-Sirayla-Oynayalim.mp4`. Günlük görev: "Neşeli Çocuklar: günlük bölüm üret ve yükle" (13.07 İstanbul).
+
+### Canva sınırları ve kredisiz indirme (21 Aralık)
+- generate-image aynı anda en fazla ~6 iş; fazlası "jobId" şema hatası verir. Aynı hata AI kredisi bittiğinde de gelir.
+- create-design AI kredisi harcar; kredi bitince `quota_exceeded` döner.
+- Kredisiz tam boy PNG: hazır bir Story tasarımını `copy-design` ile kopyala (ör. DAHeWsBQTr8), `read-design open_transaction:true`, her sayfadaki tam sayfa dikdörtgene `update_fill({locator_id, asset_type:"image", asset_id:<MAH...>})`, commit, `export-design` png pro. 7 sayfa var; fazlası için tekrar düzenle ve tek sayfa dışa aktar.
+- ayarla.py artık sahneyi sonraki satırın altyazısıyla aynı anda değiştirir.
