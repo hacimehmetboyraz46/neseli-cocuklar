@@ -8,7 +8,7 @@
  "sahneler": [
   {
    "resim": "sahne/s1.png",
-   "bitis": 4.67,
+   "bitis": 5.02,
    "zoom": [
     1.0,
     1.12
@@ -26,7 +26,7 @@
   },
   {
    "resim": "sahne/s2.png",
-   "bitis": 7.5,
+   "bitis": 7.99,
    "zoom": [
     1.05,
     1.16
@@ -44,7 +44,7 @@
   },
   {
    "resim": "sahne/s3.png",
-   "bitis": 10.52,
+   "bitis": 11.06,
    "zoom": [
     1.14,
     1.02
@@ -62,7 +62,7 @@
   },
   {
    "resim": "sahne/s4.png",
-   "bitis": 14.16,
+   "bitis": 14.5,
    "zoom": [
     1.04,
     1.15
@@ -80,7 +80,7 @@
   },
   {
    "resim": "sahne/s5.png",
-   "bitis": 16.74,
+   "bitis": 17.24,
    "zoom": [
     1.0,
     1.12
@@ -98,7 +98,7 @@
   },
   {
    "resim": "sahne/s5.png",
-   "bitis": 20.64,
+   "bitis": 21.08,
    "zoom": [
     1.12,
     1.2000000000000002
@@ -116,7 +116,7 @@
   },
   {
    "resim": "sahne/s6.png",
-   "bitis": 23.45,
+   "bitis": 24.3,
    "zoom": [
     1.14,
     1.02
@@ -134,7 +134,7 @@
   },
   {
    "resim": "sahne/s7.png",
-   "bitis": 27.21,
+   "bitis": 27.72,
    "zoom": [
     1.04,
     1.15
@@ -152,7 +152,7 @@
   },
   {
    "resim": "sahne/s8.png",
-   "bitis": 30.17,
+   "bitis": 30.68,
    "zoom": [
     1.0,
     1.12
@@ -170,7 +170,7 @@
   },
   {
    "resim": "sahne/s9.png",
-   "bitis": 35.75,
+   "bitis": 36.19,
    "zoom": [
     1.05,
     1.16
@@ -188,7 +188,7 @@
   },
   {
    "resim": "sahne/s10.png",
-   "bitis": 38.09,
+   "bitis": 38.88,
    "zoom": [
     1.14,
     1.02
@@ -206,7 +206,7 @@
   },
   {
    "resim": "sahne/s2.png",
-   "bitis": 41.48,
+   "bitis": 42.05,
    "zoom": [
     1.04,
     1.15
@@ -224,7 +224,7 @@
   },
   {
    "resim": "sahne/s11.png",
-   "bitis": 45.47,
+   "bitis": 45.95,
    "zoom": [
     1.0,
     1.12

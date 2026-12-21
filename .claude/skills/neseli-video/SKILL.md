@@ -82,3 +82,12 @@ Kullanıcı kodla çizilen 3D görüntüyü "dandik" buldu; Canva tarzını seç
 - create-design AI kredisi harcar; kredi bitince `quota_exceeded` döner.
 - Kredisiz tam boy PNG: hazır bir Story tasarımını `copy-design` ile kopyala (ör. DAHeWsBQTr8), `read-design open_transaction:true`, her sayfadaki tam sayfa dikdörtgene `update_fill({locator_id, asset_type:"image", asset_id:<MAH...>})`, commit, `export-design` png pro. 7 sayfa var; fazlası için tekrar düzenle ve tek sayfa dışa aktar.
 - ayarla.py artık sahneyi sonraki satırın altyazısıyla aynı anda değiştirir.
+
+### Hareketli karakterler (22 Aralık'tan itibaren varsayılan)
+Sahne PNG'leri hazır olunca: `ayarla.py` -> ayar.json; sonra `<ad>-hareket.json` yaz (örnek: turuncu-, sirayla-, el-yikama-hareket.json).
+- Koordinatlar 450x800 birimde: her karakterin ayak, boy, goz [x,y,rx,ry], agiz, don (el/kuyruk/kulak dönmesi), iki karakter varsa bolge (sınır çokgeni). Izgaralı önizlemeden ölç.
+- `katman.py x-hareket.json` karakterleri keser ve arkayı doldurur (BiRefNet_lite: hf onnx-community/BiRefNet_lite-ONNX onnx/model.onnx -> bir.onnx; LaMa: hf Carve/LaMa-ONNX lama_fp32.onnx -> lama.onnx; MODEL klasöründe, varsayılan ~/oyun). Venv: onnxruntime opencv-python-headless pillow numpy fonttools.
+- `canli.py ayar.json hareket.json bolum.json ses.wav cikti.mp4 [saniyeler]` son argümanla sadece önizleme; tam bölüm ~2,5 dk.
+- Kontrol: bir karakterin katmanında ötekinin parçası (ikinci göz!) kalmasın; masa/lavabo/kum kalesi gibi öndeki nesneleri bolge ile dışarıda bırak; kapalı mekânda "ic":1.
+- Resim hakkı yoksa: bu katmanlar (karakter PNG + boş arka plan) yeni hikâyelerde yeniden kullanılabilir; eski 3D motor görünümünü kullanıcı beğenmiyor.
+- Tema müziği arac/acilis.py; uzun yatay video arac/uzun/uzun.py.
