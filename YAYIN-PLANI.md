@@ -1,0 +1,17 @@
+# Neşeli Çocuklar yayın planı
+
+Her gün 18.00'de bir video. Ocak ayından itibaren her günün bir dizisi var:
+
+| Gün | Dizi | Sıradaki konular (Ocak 2027) |
+|---|---|---|
+| Pazartesi | Renk günü | Yeşil, Mor, Pembe, Kahverengi |
+| Salı | Hayvan günü | Kedi, Köpek, Ördek, Kuzu |
+| Çarşamba | Sayı ve şekil günü | Dörde Kadar Say, Beşe Kadar Say, Daire, Kare |
+| Perşembe | İyi alışkanlık günü | Dişlerimizi Fırçalayalım, Teşekkür Ederim, Çöpü Kutuya Atalım, Sebze Yiyelim |
+| Cuma | Mini masal | Küçük Kar Tanesi, Kayıp Eldiven, Yağmurlu Gün, Yeni Arkadaş |
+| Cumartesi | Hareket ve oyun | Dans Edelim, Saklambaç, Kardan Adam, Top Oynayalım |
+| Pazar | Ninni ve uyku | Ay Dede, Uykucu Fıstık, Yumuşacık Battaniye, Sessiz Orman |
+
+- Renk bölümlerinin kendi melodisi var: `arac/ses/renkler/`. Kanalın teması: `arac/ses/tema/tema.mp3`.
+- Konular pazartesi günkü izlenme bakışına göre değişebilir.
+- 23-31 Aralık ve 1 Ocak sırası `yukleme.json` dosyasında.

@@ -90,4 +90,4 @@ Sahne PNG'leri hazır olunca: `ayarla.py` -> ayar.json; sonra `<ad>-hareket.json
 - `canli.py ayar.json hareket.json bolum.json ses.wav cikti.mp4 [saniyeler]` son argümanla sadece önizleme; tam bölüm ~2,5 dk.
 - Kontrol: bir karakterin katmanında ötekinin parçası (ikinci göz!) kalmasın; masa/lavabo/kum kalesi gibi öndeki nesneleri bolge ile dışarıda bırak; kapalı mekânda "ic":1.
 - Resim hakkı yoksa: bu katmanlar (karakter PNG + boş arka plan) yeni hikâyelerde yeniden kullanılabilir; eski 3D motor görünümünü kullanıcı beğenmiyor.
-- Tema müziği arac/acilis.py; uzun yatay video arac/uzun/uzun.py.
+- Tema: arac/ses/tema/tema.mp3 (arac/acilis.py), renk melodileri: arac/ses/renkler/ (renk bölümünde muzik.py yerine kullan). Uzun yatay video arac/uzun/uzun.py. Konu sırası YAYIN-PLANI.md.

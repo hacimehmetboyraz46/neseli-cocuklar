@@ -55,20 +55,27 @@ def bolum(p):
     q.wait()
 def yaz(kareler, ses_arg, ad, fc):
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *ses_arg, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-shortest", ad], stdin=subprocess.PIPE)
-    for f in kareler: ff.stdin.write(f.tobytes())
-    ff.stdin.close(); assert ff.wait() == 0, ad
+    try:
+        for f in kareler: ff.stdin.write(f.tobytes())
+        ff.stdin.close()
+    except BrokenPipeError: pass       # ses bitince ffmpeg kapanır
+    assert ff.wait() == 0, ad
 if __name__ == "__main__":
     tur = sys.argv[1]; os.makedirs(O + "/uz", exist_ok=True); Z = json.load(open(O + "/sarki/s.wav.json")); S = O + "/sarki/s.wav"; TM = O + "/sarki/tema.wav"
     LN = "loudnorm=I=-16:TP=-1.5:LRA=9"
     def kartyap(ad, bas, alt, arka, satirlar, gec=.7):
         d = sum(Z[k][1] - Z[k][0] + .35 for k in satirlar) + gec + .5; d = max(3.4, d); fc = []; g = []; t = gec
         for j, k in enumerate(satirlar): fc.append(f"[1:a]atrim={max(0,Z[k][0]-.05)}:{Z[k][1]+.15},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,adelay={int(t*1000)}:all=1[v{j}]"); g.append(f"[v{j}]"); t += Z[k][1] - Z[k][0] + .35
-        fc = ";".join(fc) + f";[2:a]volume=.32,atrim=0:{d}[m];" + "".join(g) + f"[m]amix=inputs={len(g)+1}:duration=longest:normalize=0,atrim=0:{d},afade=t=out:st={d-.5}:d=.5,{LN}[a]"
+        fc = ";".join(fc) + f";[2:a]volume=.32,atrim=0:{d}[m];" + "".join(g) + f"[m]amix=inputs={len(g)+1}:duration=longest:normalize=0,atrim=0:{d},afade=t=out:st={d-.5}:d=0.5,{LN}[a]"
         yaz(kart(bas, alt, arka, int(d * FPS)), ["-i", S, "-i", TM], O + f"/uz/{ad}.mp4", fc)
     if tur == "kartlar":
-        kartyap("00", "Neşeli Çocuklar", "Pamuk ve Fıstık ile", "turuncu/t1", [0, 1, 2, 3, 4], .9)
-        for i, (b, _, a) in enumerate(L): kartyap(f"{i+1:02d}a", b, f"{i+1}. bölüm", a, [[5], [6], [7]][i % 3] if i else [3])
-        kartyap("99", "Hoşça kalın!", "Yarın yine görüşelim", "turuncu/sunset", [8])
+        from multiprocessing import Process
+        P = lambda *a: isler.append(Process(target=kartyap, args=a)); isler = []
+        P("00", "Neşeli Çocuklar", "Pamuk ve Fıstık ile", "turuncu/t1", [0, 1, 2, 3, 4], .9)
+        for i, (b, _, a) in enumerate(L): P(f"{i+1:02d}a", b, f"{i+1}. bölüm", a, [[5], [6], [7]][i % 3] if i else [3])
+        P("99", "Hoşça kalın!", "Yarın yine görüşelim", "turuncu/sunset", [8])
+        for g in range(0, len(isler), 4): [p.start() for p in isler[g:g+4]]; [p.join() for p in isler[g:g+4]]
+        assert all(p.exitcode == 0 for p in isler)
     elif tur == "onizle":
         cv2.imwrite(O + "/kart.png", np.hstack([cv2.resize(list(kart("Ellerimizi Yıkayalım", "4. bölüm", "el-yikama/e8", 70))[42], (960, 540)), cv2.resize(next(f for i, f in enumerate(bolum(O + "/turuncu.mp4")) if i == 330), (960, 540))]))
     else:
