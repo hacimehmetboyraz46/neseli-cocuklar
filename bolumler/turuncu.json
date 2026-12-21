@@ -1,0 +1,22 @@
+{
+  "ad": "turuncu",
+  "tur": "hikaye",
+  "baslik": "Turuncu Renk 🍊 Renkleri Öğreniyoruz | Pamuk ve Fıstık",
+  "stil": "neseli",
+  "muzik_ses": 0.12,
+  "satirlar": [
+    {"kim": "anlatici", "metin": "Merhaba, çocuklar! Bugün bir renk öğreniyoruz.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "salla"}},
+    {"kim": "fistik", "metin": "Benim tüylerim ne renk, biliyor musunuz?", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "sevin"}},
+    {"kim": "pamuk", "metin": "Turuncu! Fıstık turuncu bir sincap.", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "zipla"}},
+    {"kim": "anlatici", "metin": "Haydi, başka turuncu şeyler arayalım!", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "ara"}},
+    {"kim": "pamuk", "metin": "Bakın, bir havuç buldum! Havuç turuncu.", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "sevin"}},
+    {"kim": "fistik", "metin": "Portakal da turuncu! Hem de çok sulu.", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "sevin"}},
+    {"kim": "anlatici", "metin": "Bahçede kocaman bir balkabağı var.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "dur"}},
+    {"kim": "pamuk", "metin": "Balkabağı da turuncu!", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "zipla"}},
+    {"kim": "anlatici", "metin": "Gökyüzüne bakın. Güneş batıyor.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "dur"}},
+    {"kim": "fistik", "metin": "Gökyüzü de turuncu oldu!", "yer": "orta", "kamera": "yakin", "eylem": {"fistik": "sevin"}},
+    {"kim": "anlatici", "metin": "Havuç, portakal, balkabağı ve Fıstık.", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "sevin"}},
+    {"kim": "pamuk", "metin": "Hepsi turuncu!", "yer": "orta", "kamera": "yakin", "eylem": {"pamuk": "sevin"}},
+    {"kim": "anlatici", "metin": "Sizin evinizde turuncu ne var? Hoşça kalın, çocuklar!", "yer": "orta", "kamera": "genis", "eylem": {"ikisi": "salla"}}
+  ]
+}

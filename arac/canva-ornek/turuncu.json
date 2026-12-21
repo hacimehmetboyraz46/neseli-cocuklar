@@ -1,0 +1,366 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/turuncu/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "turuncu/t1.png",
+   "bitis": 5.94,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t2.png",
+   "bitis": 9.11,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t3.png",
+   "bitis": 12.79,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t4.png",
+   "bitis": 16.62,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t5.png",
+   "bitis": 20.36,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t6.png",
+   "bitis": 23.93,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/pk.png",
+   "bitis": 28.13,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/pk.png",
+   "bitis": 31.27,
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/sunset.png",
+   "bitis": 34.59,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/sunset.png",
+   "bitis": 37.39,
+   "zoom": [
+    1.12,
+    1.2000000000000002
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/pk.png",
+   "bitis": 42.54,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t3.png",
+   "bitis": 45.44,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "turuncu/t1.png",
+   "bitis": 51.4,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.87,
+   2.54,
+   "Merhaba, çocuklar!"
+  ],
+  [
+   2.54,
+   5.94,
+   "Bugün bir renk öğreniyoruz."
+  ],
+  [
+   5.94,
+   6.88,
+   "Benim tüylerim ne"
+  ],
+  [
+   6.88,
+   9.11,
+   "renk, biliyor musunuz?"
+  ],
+  [
+   9.11,
+   9.73,
+   "Turuncu!"
+  ],
+  [
+   9.73,
+   12.79,
+   "Fıstık turuncu bir sincap."
+  ],
+  [
+   12.79,
+   14.32,
+   "Haydi, başka turuncu"
+  ],
+  [
+   14.32,
+   16.62,
+   "şeyler arayalım!"
+  ],
+  [
+   16.62,
+   18.29,
+   "Bakın, bir havuç buldum!"
+  ],
+  [
+   18.29,
+   20.36,
+   "Havuç turuncu."
+  ],
+  [
+   20.36,
+   21.75,
+   "Portakal da turuncu!"
+  ],
+  [
+   21.75,
+   23.93,
+   "Hem de çok sulu."
+  ],
+  [
+   23.93,
+   25.68,
+   "Bahçede kocaman bir"
+  ],
+  [
+   25.68,
+   28.13,
+   "balkabağı var."
+  ],
+  [
+   28.13,
+   31.27,
+   "Balkabağı da turuncu!"
+  ],
+  [
+   31.27,
+   32.43,
+   "Gökyüzüne bakın."
+  ],
+  [
+   32.43,
+   34.59,
+   "Güneş batıyor."
+  ],
+  [
+   34.59,
+   37.39,
+   "Gökyüzü de turuncu oldu!"
+  ],
+  [
+   37.39,
+   40.46,
+   "Havuç, portakal, balkabağı"
+  ],
+  [
+   40.46,
+   42.54,
+   "ve Fıstık."
+  ],
+  [
+   42.54,
+   45.44,
+   "Hepsi turuncu!"
+  ],
+  [
+   45.44,
+   47.57,
+   "Sizin evinizde turuncu"
+  ],
+  [
+   47.57,
+   48.25,
+   "ne var?"
+  ],
+  [
+   48.25,
+   51.4,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}

@@ -8,7 +8,7 @@ HAREKET = [([1.0, 1.12], [[0.5, 0.5], [0.45, 0.6]]), ([1.05, 1.16], [[0.5, 0.5],
            ([1.14, 1.02], [[0.55, 0.45], [0.5, 0.5]]), ([1.04, 1.15], [[0.45, 0.5], [0.55, 0.45]])]
 sahneler, caps = [], []
 for i, (s, (a, b)) in enumerate(zip(ep["satirlar"], zaman)):
-    son = toplam if i == len(zaman) - 1 else OFF + (b + zaman[i + 1][0]) / 2
+    son = toplam if i == len(zaman) - 1 else OFF - 0.05 + zaman[i + 1][0]  # sahne, sonraki altyazıyla aynı anda değişir
     ayni = i and res[i] == res[i - 1]
     z, m = HAREKET[i % 4]
     if ayni: z, m = [sahneler[-1]["zoom"][1], sahneler[-1]["zoom"][1] + 0.08], [sahneler[-1]["merkez"][1]] * 2
