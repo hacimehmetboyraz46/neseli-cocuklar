@@ -83,7 +83,7 @@ def kare(i):
             b = kirp(t, faz * 1.3 + (gi // 2) * 1.1)
             if b < 1: p = sikistir(q, p, g, b)
         ag = c.get("agizlar", {}).get(kim[n]) or c.get("agiz")
-        if ag and konus: p = sikistir(q, p, ag, 1 + .9 * m if c.get("kapali") else .5 + .6 * min(1, m * 1.15))
+        for ag in (c["agizlar"].values() if kim[n] == "ikisi" and "agizlar" in c else [ag] if ag and konus else []): p = sikistir(q, p, ag, 1 + .9 * m if c.get("kapali") else .5 + .6 * min(1, m * 1.15))
         k = cv2.remap(kt, cv2.resize(q.astype(np.float32), (W, H)) * K, cv2.resize(p.astype(np.float32), (W, H)) * K, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE if sh.get("kenar") else cv2.BORDER_REFLECT_101).astype(np.float32)
         f = f * (1 - k[..., 3:] / 255) + k[..., :3]
     if on is not None:                   # karakterlerin önündeki nesne (balkabağı gibi)
@@ -103,6 +103,14 @@ def ustune(f, t, n, sh):
             if yb > ya and xb > xa:
                 gy, gx = np.mgrid[ya:yb, xa:xb]; g = np.exp(-((gx-X)**2 + (gy-Y)**2) / (R*R))[..., None] * a
                 f[ya:yb, xa:xb] = (f[ya:yb, xa:xb] * (1-g) + np.float32([150, 225, 255]) * g).astype(np.uint8)
+    for j in range(sh.get("baloncuk", 0)):   # yükselen sabun baloncukları
+        a, b, c, e = r.rand(4); u = (t * (.09 + .07 * a) + b) % 1.3 - .15; X, Y, R = int((c + .04 * math.sin(t * 1.3 + a * 9)) * W), int((1 - u) * H), int(22 + 48 * e * e)
+        x0, y0, x1, y1 = max(0, X-R-6), max(0, Y-R-6), min(W, X+R+6), min(H, Y+R+6)
+        if x1 - x0 < 8 or y1 - y0 < 8: continue
+        gy, gx = np.mgrid[y0:y1, x0:x1].astype(np.float32); dx, dy = (gx-X) / R, (gy-Y) / R; d = np.sqrt(dx*dx + dy*dy); ic = np.clip((1 - d) * R / 2, 0, 1)
+        hu = np.arctan2(dy, dx) + t * .6 + a * 6; renk = np.stack([235 + 20 * np.sin(hu), 215 + 40 * np.sin(hu * 2 + 2), 225 + 30 * np.sin(hu + 4)], -1)
+        al = ic * (.06 + .62 * np.clip(d, 0, 1) ** 7); al = np.maximum(al, .9 * np.exp(-(((dx + .42) / .2)**2 + ((dy + .45) / .13)**2)) * ic)[..., None]
+        f[y0:y1, x0:x1] = (f[y0:y1, x0:x1] * (1 - al) + np.clip(renk, 0, 255) * al).astype(np.uint8)
 def arkada(f, t, n, sh):                 # karakterlerin arkasında: kuş, yaprak, kelebek
     r = np.random.RandomState(70 + n)
     if "gunes" in sh:                             # uzakta kuşlar
