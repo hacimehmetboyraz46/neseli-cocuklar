@@ -14,4 +14,5 @@ Her gün 18.00'de bir video. Ocak ayından itibaren her günün bir dizisi var:
 
 - Renk bölümlerinin kendi melodisi var: `arac/ses/renkler/`. Kanalın teması: `arac/ses/tema/tema.mp3`.
 - Konular pazartesi günkü izlenme bakışına göre değişebilir.
-- 23-31 Aralık ve 1 Ocak sırası `yukleme.json` dosyasında.
+- 23 Aralık - 3 Ocak sırası `yukleme.json` dosyasında (26 Aralık: ilk şarkı, 3 Ocak: Mavi Top). Yeni bölümler 4 Ocak'tan başlar.
+- Şarkı tutarsa cumartesi günleri şarkı günü olabilir (`arac/sarki/OKU.md`).
