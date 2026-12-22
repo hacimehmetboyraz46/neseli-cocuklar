@@ -113,8 +113,22 @@
   "playlist": "PLbQ6vpQOQZek"
  },
  {
-  "file": "5-Bir-Iki-Uc.mp4",
+  "file": "18-Zipla-Pamuk-Zipla.mp4",
+  "title": "Zıpla Pamuk, Zıpla 🎵 Çocuk Şarkısı | Dans Et, El Çırp | Pamuk ve Fıstık #shorts",
+  "description": "Zıpla Pamuk, zıpla, hop hop hop! 🎵 Pamuk ile Fıstık'ın ilk şarkısı! Birlikte zıplıyor, dans ediyor ve el çırpıyoruz. Haydi, siz de yapın!\n\nZıpla Pamuk, zıpla, hop hop hop!\nDans et Fıstık, dans et, hop hop hop!\nEllerini çırp, şap şap şap!\nBizimle dans et, sen de yap!",
+  "tags": [
+   "çocuk şarkısı",
+   "çocuk şarkıları",
+   "dans şarkısı",
+   "zıpla şarkısı",
+   "el çırpma şarkısı"
+  ],
   "publish_at": "2026-12-26T18:00:00+03:00",
+  "playlist": "PLbQ6vpQOQZek"
+ },
+ {
+  "file": "5-Bir-Iki-Uc.mp4",
+  "publish_at": "2026-12-27T18:00:00+03:00",
   "playlist": null,
   "title": "Bir, İki, Üç! 🍎 Sayıları Öğreniyoruz | Pamuk ve Fıstık #shorts",
   "description": "Merhaba, çocuklar! 🍎 Hadi sayalım! Bir, iki... Üç! Pamuk ve Fıstık ile elmaları sayıyor, sayıları öğreniyoruz.",
@@ -128,7 +142,7 @@
  },
  {
   "file": "6-Yardimlasmak.mp4",
-  "publish_at": "2026-12-27T18:00:00+03:00",
+  "publish_at": "2026-12-28T18:00:00+03:00",
   "playlist": "PLbQ6vpQOQZek",
   "title": "Yardımlaşmak Güzeldir 🤝 Mini Masal | Pamuk ve Fıstık #shorts",
   "description": "Fıstık'ın çantası çok ağır. 🎒 Pamuk yardım etti. Yardımlaşmak güzeldir! Çocuklar için kısa bir değerler masalı.",
@@ -142,7 +156,7 @@
  },
  {
   "file": "7-Zipla-Zipla.mp4",
-  "publish_at": "2026-12-28T18:00:00+03:00",
+  "publish_at": "2026-12-29T18:00:00+03:00",
   "playlist": null,
   "title": "Zıpla, Zıpla! 🐰 Hareketli Tekerleme | Pamuk ve Fıstık #shorts",
   "description": "Zıpla, zıpla, tavşan Pamuk! 🐰 Zıpla, zıpla, sincap Fıstık! 🐿️ Hop, hop, hop! Çocuklar için neşeli, hareketli bir tekerleme.",
@@ -153,20 +167,6 @@
    "tavşan",
    "sincap"
   ]
- },
- {
-  "file": "10-Mavi-Top-3D.mp4",
-  "title": "Pamuk'un Mavi Topu ⚽ Birlikte Oynamak | Pamuk ve Fıstık #shorts",
-  "description": "Pamuk'un mavi bir topu var. Fıstık da oynamak istiyor. 💙 Birlikte oynamak çok eğlenceli! Paylaşmayı ve arkadaşlığı anlatan kısa bir mini masal.",
-  "tags": [
-   "paylaşmak",
-   "birlikte oynamak",
-   "mini masal",
-   "arkadaşlık",
-   "değerler eğitimi"
-  ],
-  "publish_at": "2026-12-29T18:00:00+03:00",
-  "playlist": "PLbQ6vpQOQZek"
  },
  {
   "file": "11-Kayip-Araba.mp4",
@@ -223,6 +223,20 @@
    "çocuk hikâyesi"
   ],
   "publish_at": "2027-01-02T18:00:00+03:00",
+  "playlist": "PLbQ6vpQOQZek"
+ },
+ {
+  "file": "10-Mavi-Top-3D.mp4",
+  "title": "Pamuk'un Mavi Topu ⚽ Birlikte Oynamak | Pamuk ve Fıstık #shorts",
+  "description": "Pamuk'un mavi bir topu var. Fıstık da oynamak istiyor. 💙 Birlikte oynamak çok eğlenceli! Paylaşmayı ve arkadaşlığı anlatan kısa bir mini masal.",
+  "tags": [
+   "paylaşmak",
+   "birlikte oynamak",
+   "mini masal",
+   "arkadaşlık",
+   "değerler eğitimi"
+  ],
+  "publish_at": "2027-01-03T18:00:00+03:00",
   "playlist": "PLbQ6vpQOQZek"
  }
 ]

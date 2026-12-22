@@ -1,0 +1,315 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/zipla/ses.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "zipla/p.png",
+   "bitis": 5.255,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.55
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/f.png",
+   "bitis": 9.395,
+   "zoom": [
+    1.14,
+    1.17
+   ],
+   "merkez": [
+    [
+     0.44,
+     0.5
+    ],
+    [
+     0.43,
+     0.52
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/z.png",
+   "bitis": 13.535,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.55
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/d.png",
+   "bitis": 17.675,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/c.png",
+   "bitis": 21.297,
+   "zoom": [
+    1.12,
+    1.14
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.53
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/s.png",
+   "bitis": 25.437,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/i.png",
+   "bitis": 29.06,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.55
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/b.png",
+   "bitis": 33.2,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/k.png",
+   "bitis": 37.857,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.55
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/c.png",
+   "bitis": 39.927,
+   "zoom": [
+    1.12,
+    1.14
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.53
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "zipla/i.png",
+   "bitis": 44.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.48,
+     0.55
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.1,
+   2.94,
+   "Pamuk geldi"
+  ],
+  [
+   2.94,
+   5.04,
+   "zıplaya zıplaya,"
+  ],
+  [
+   5.04,
+   6.7,
+   "Fıstık geldi"
+  ],
+  [
+   6.7,
+   9.22,
+   "oynaya oynaya."
+  ],
+  [
+   9.22,
+   12.16,
+   "Zıpla Pamuk, zıpla,"
+  ],
+  [
+   12.16,
+   13.48,
+   "hop hop hop!"
+  ],
+  [
+   13.48,
+   16.58,
+   "Dans et Fıstık, dans et,"
+  ],
+  [
+   16.58,
+   17.6,
+   "hop hop hop!"
+  ],
+  [
+   17.6,
+   19.7,
+   "Ellerini çırp,"
+  ],
+  [
+   19.7,
+   21.26,
+   "şap şap şap!"
+  ],
+  [
+   21.26,
+   23.36,
+   "Ellerini çırp,"
+  ],
+  [
+   23.36,
+   25.26,
+   "şap şap şap!"
+  ],
+  [
+   25.26,
+   27.32,
+   "Bizimle dans et,"
+  ],
+  [
+   27.32,
+   29.16,
+   "sen de yap!"
+  ],
+  [
+   29.16,
+   32.5,
+   "Zıpla Pamuk, zıpla,"
+  ],
+  [
+   32.5,
+   33.34,
+   "hop hop hop!"
+  ],
+  [
+   33.34,
+   36.82,
+   "Dans et Fıstık, dans et,"
+  ],
+  [
+   36.82,
+   37.78,
+   "hop hop hop!"
+  ],
+  [
+   37.78,
+   40.0,
+   "Ellerini çırp, şap!"
+  ],
+  [
+   40.0,
+   41.28,
+   "Bizimle dans et,"
+  ],
+  [
+   41.28,
+   43.2,
+   "sen de yap!"
+  ]
+ ]
+}

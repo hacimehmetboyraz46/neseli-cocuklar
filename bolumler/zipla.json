@@ -1,0 +1,51 @@
+{
+ "ad": "zipla",
+ "tur": "sarki",
+ "baslik": "Zıpla Pamuk, Zıpla",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Pamuk geldi zıplaya zıplaya,"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Fıstık geldi oynaya oynaya."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Zıpla Pamuk, zıpla, hop hop hop!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Dans et Fıstık, dans et, hop hop hop!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Ellerini çırp, şap şap şap!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Ellerini çırp, şap şap şap!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Bizimle dans et, sen de yap!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Zıpla Pamuk, zıpla, hop hop hop!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Dans et Fıstık, dans et, hop hop hop!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Ellerini çırp, şap!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Bizimle dans et, sen de yap!"
+  }
+ ]
+}

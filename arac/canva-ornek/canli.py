@@ -64,7 +64,7 @@ def kare(i):
         f += (cv2.resize(g, (W, H))[..., None] * np.float32([70, 170, 255]))
     f = np.clip(f, 0, 255).astype(np.uint8); arkada(f, t, n, sh); f = f.astype(np.float32)
     for c, kt in zip(sh["karakter"], ks):
-        konus = kim[n] == c["ad"] or kim[n] in c.get("agizlar", {}); m = ENV[i] if konus else 0; faz = c.get("faz", 0); fx, fy = c["ayak"]; boy = c["boy"]
+        konus = kim[n] in (c["ad"], "ikisi") or kim[n] in c.get("agizlar", {}); m = ENV[i] if konus else 0; faz = c.get("faz", 0); fx, fy = c["ayak"]; boy = c["boy"]
         zip_ = ey.get("zipla", {}).get(c["ad"], 0); sonme = 1 - yum(min(1, max(0, (tl - ey.get("bit", 99)) / .4)))
         yk, ez = hop(max(0, tl - c.get("gecik", 0)), c, zip_ * sonme) if zip_ else (0, 0)
         yk = yk * c.get("yukseklik", 34) + m * c.get("ses", 3); ez += .011 * math.sin(t * 3.6 + faz) - m * .012

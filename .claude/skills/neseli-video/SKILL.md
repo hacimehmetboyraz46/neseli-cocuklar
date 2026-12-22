@@ -93,3 +93,4 @@ Sahne PNG'leri hazır olunca: `ayarla.py` -> ayar.json; sonra `<ad>-hareket.json
 - Tema: arac/ses/tema/tema.mp3 (arac/acilis.py), renk melodileri: arac/ses/renkler/ (renk bölümünde muzik.py yerine kullan). Uzun yatay video arac/uzun/uzun.py. Konu sırası YAYIN-PLANI.md.
 - Resim hakkı olmadan yeni sahne: `kur.py x-kur.json x-hareket.json` hazır karakterleri başka arka plana koyar (olcek, dx, dy, ayna, sil, goz_kapali; "on" = karakterin önündeki nesne, örn. saklambac/onu.png balkabağı). Örnek: saklambac-kur.json. Üretilen katmanlar depoya girmez, yeniden kurulur. Satır eylemi "cik": saklandığı yerden çıkma. Ayrı kullanılınca temiz kesilmiş olanlar: sahne/s3, turuncu/t2, turuncu/t3, el-yikama/e4, el-yikama/e13 k0 (yan yana çizilmiş ikililerin kenarında ötekinin artığı kalabilir).
 - STT bir satırı yanlış yazarsa o satırı kesip tek başına birkaç kez yazdır; çoğunlukla ses doğrudur.
+- Şarkılı bölüm: arac/sarki/OKU.md (kullanıcı çocuk korosu tarzını seçti).
