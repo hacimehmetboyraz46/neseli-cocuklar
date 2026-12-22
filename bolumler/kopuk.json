@@ -1,0 +1,55 @@
+{
+ "ad": "kopuk",
+ "tur": "sarki",
+ "baslik": "Köpük Köpük",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Ellerimiz çamur oldu,"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Haydi, suya koşalım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Köpük köpük, yıka yıka,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Ellerini yıka yıka!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Sular akar şırıl şırıl,"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Eller olur pırıl pırıl!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Havluyla kurulayalım,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Şimdi yemek yiyelim!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Köpük köpük, yıka yıka,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Ellerini yıka yıka!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Sular akar şırıl şırıl,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Eller olur pırıl pırıl!"
+  }
+ ]
+}

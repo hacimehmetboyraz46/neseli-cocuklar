@@ -1,0 +1,288 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/kopuk/ses.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "kopuk/a.png",
+   "bitis": 4.076,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/b.png",
+   "bitis": 8.092,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/c.png",
+   "bitis": 12.108,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/d.png",
+   "bitis": 15.622,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/e.png",
+   "bitis": 19.638,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/f.png",
+   "bitis": 23.654,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/g.png",
+   "bitis": 27.168,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/h.png",
+   "bitis": 31.184,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/c.png",
+   "bitis": 34.698,
+   "zoom": [
+    1.3,
+    1.42
+   ],
+   "merkez": [
+    [
+     0.44,
+     0.45
+    ],
+    [
+     0.44,
+     0.44
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/d.png",
+   "bitis": 39.216,
+   "zoom": [
+    1.32,
+    1.4
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.56
+    ],
+    [
+     0.5,
+     0.58
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/e.png",
+   "bitis": 43.734,
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.4
+    ],
+    [
+     0.45,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kopuk/i.png",
+   "bitis": 49.4,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.1,
+   4.0,
+   "Ellerimiz çamur oldu,"
+  ],
+  [
+   4.0,
+   8.0,
+   "Haydi, suya koşalım!"
+  ],
+  [
+   8.0,
+   11.95,
+   "Köpük köpük, yıka yıka,"
+  ],
+  [
+   11.95,
+   15.5,
+   "Ellerini yıka yıka!"
+  ],
+  [
+   15.5,
+   19.6,
+   "Sular akar şırıl şırıl,"
+  ],
+  [
+   19.6,
+   23.88,
+   "Eller olur pırıl pırıl!"
+  ],
+  [
+   23.88,
+   27.38,
+   "Havluyla kurulayalım,"
+  ],
+  [
+   27.38,
+   31.1,
+   "Şimdi yemek yiyelim!"
+  ],
+  [
+   31.1,
+   34.8,
+   "Köpük köpük, yıka yıka,"
+  ],
+  [
+   34.8,
+   39.0,
+   "Ellerini yıka yıka!"
+  ],
+  [
+   39.0,
+   43.88,
+   "Sular akar şırıl şırıl,"
+  ],
+  [
+   43.88,
+   47.8,
+   "Eller olur pırıl pırıl!"
+  ]
+ ]
+}

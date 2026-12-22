@@ -5,3 +5,5 @@
 - Durum: kullanıcı 22 Aralık'ta çocuk korolu 2. örneği seçti (caption zipla2.json'da). Baş kısmı bozuktu; repaint ile (0-22 sn) düzeltildi, tohum 14.
 - Az söz = temiz söz: 45 sn'ye 2 satır kıta + 2 nakarat sığıyor. Birkaç tohum üret, `zaman.py x.wav` (faster-whisper, kelime zamanları) ile sözleri tam olanı seç.
 - Klip: arac/canva-ornek/zipla-yap.py (vuruşa oturan zıplama, kelimeye göre altyazı ve ağız) -> kur.py -> canli.py.
+
+- 2. şarkı "Köpük Köpük": kopuk.json ile 6 tohum -> `dokum.py klasor` hepsini yazıya döker -> en iyisi (4) seçildi, bozuk tek dize kopuk2.json (repaint 7-11,4 sn, tohum 24) ile yeniden söyletildi. Klip: arac/canva-ornek/kopuk-yap.py.
