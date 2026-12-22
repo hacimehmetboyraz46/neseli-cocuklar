@@ -35,7 +35,9 @@ def yukle(ad):
         s = hrk["sahneler"][ad.replace(".png", "")]; b = ad.replace(".png", ""); ks = []
         for i, c in enumerate(s["karakter"]):
             k = cv2.imread(f"{b}_k{i}.png", -1).astype(np.float32); k[..., :3] *= k[..., 3:] / 255; ks.append(k.astype(np.uint8))
-        G.clear(); G[ad] = (s, cv2.imread(b + "_arka.jpg"), ks)
+        on = None
+        if s.get("on"): on = cv2.imread(b + "_on.png", -1).astype(np.float32); on[..., :3] *= on[..., 3:] / 255; on = on.astype(np.uint8)
+        G.clear(); G[ad] = (s, cv2.imread(b + "_arka.jpg"), ks, on)
     return G[ad]
 YY, XX = np.mgrid[0:H//2, 0:W//2].astype(np.float32); XX = XX * 2 / K; YY = YY * 2 / K      # 450x800 birim
 def sikistir(q, p, e, s):      # göz/ağız: merkeze doğru dikey sıkıştır, çevredeki tüy üstüne gelsin
@@ -52,7 +54,7 @@ def hop(t, c, e):              # zıplama: yükseklik 0..1 ve ezilme
     v = (u - .22) / .78; return 4 * v * (1 - v) * e, -.035 * e * math.sin(v * math.pi)
 def kare(i):
     t = i / FPS; n = next(j for j, s in enumerate(SC) if t < s["bitis"]); s = SC[n]; bas = SC[n-1]["bitis"] if n else 0
-    sh, arka, ks = yukle(s["resim"]); e = .5 - .5 * math.cos(math.pi * (t - bas) / (s["bitis"] - bas)); ey = eyl.get(str(n), {})
+    sh, arka, ks, on = yukle(s["resim"]); e = .5 - .5 * math.cos(math.pi * (t - bas) / (s["bitis"] - bas)); ey = eyl.get(str(n), {})
     z = max(sh.get("enaz", 1.03), s["zoom"][0] + (s["zoom"][1] - s["zoom"][0]) * e); mx, my = (s["merkez"][0][j] + (s["merkez"][1][j] - s["merkez"][0][j]) * e for j in (0, 1))
     x0 = min(max(mx - .5 / z, 0), 1 - 1 / z) * 450; y0 = min(max(my - .5 / z, 0), 1 - 1 / z) * 800
     f = cv2.warpAffine(arka, np.float32([[z, 0, -x0 * K * z], [0, z, -y0 * K * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
@@ -66,6 +68,8 @@ def kare(i):
         zip_ = ey.get("zipla", {}).get(c["ad"], 0); sonme = 1 - yum(min(1, max(0, (tl - ey.get("bit", 99)) / .4)))
         yk, ez = hop(max(0, tl - c.get("gecik", 0)), c, zip_ * sonme) if zip_ else (0, 0)
         yk = yk * c.get("yukseklik", 34) + m * c.get("ses", 3); ez += .011 * math.sin(t * 3.6 + faz) - m * .012
+        if c["ad"] in ey.get("cik", {}):      # saklandığı yerden çıkma/inme: [başlangıç, son, saniye]
+            c0, c1, cs = ey["cik"][c["ad"]]; u = min(1, max(0, tl / cs)); yk += c0 + (c1 - c0) * (u * u * (3 - 2 * u) + .12 * math.sin(u * math.pi))
         eg = (c.get("salla", .035) * math.sin(t * ey.get("tempo", 2.6) + faz)) * (1.5 if konus else 1)
         if "golge" in c:
             a = np.exp(-(((qx0 - fx) / c["golge"])**2 + ((qy0 - fy + 2) / (c["golge"] * .16))**2) * 1.3) * .42 * (1 - min(.7, yk / 60))
@@ -82,6 +86,8 @@ def kare(i):
         if ag and konus: p = sikistir(q, p, ag, 1 + .9 * m if c.get("kapali") else .5 + .6 * min(1, m * 1.15))
         k = cv2.remap(kt, cv2.resize(q.astype(np.float32), (W, H)) * K, cv2.resize(p.astype(np.float32), (W, H)) * K, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE if sh.get("kenar") else cv2.BORDER_REFLECT_101).astype(np.float32)
         f = f * (1 - k[..., 3:] / 255) + k[..., :3]
+    if on is not None:                   # karakterlerin önündeki nesne (balkabağı gibi)
+        k = cv2.warpAffine(on, np.float32([[z, 0, -x0 * K * z], [0, z, -y0 * K * z]]), (W, H), flags=cv2.INTER_CUBIC).astype(np.float32); f = f * (1 - k[..., 3:] / 255) + k[..., :3]
     f = np.clip(f, 0, 255).astype(np.uint8); ustune(f, t, n, sh)
     for a, b, ya, yb, im in CAP:
         if a <= t < b: al = im[..., 3:].astype(np.float32) / 255; f[ya:yb] = (f[ya:yb] * (1 - al) + im[..., 2::-1] * al).astype(np.uint8)

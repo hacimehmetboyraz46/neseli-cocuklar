@@ -1,0 +1,61 @@
+{
+ "ad": "saklambac",
+ "tur": "hikaye",
+ "baslik": "Saklambaç Oynayalım 🙈 Fıstık Nereye Saklandı? | Pamuk ve Fıstık",
+ "stil": "neseli",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Merhaba, çocuklar! Bugün saklambaç oynuyoruz."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Ben saklanacağım, sen beni bul!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Gözlerimi kapattım. Bir, iki, üç!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Fıstık hemen bir yere saklandı."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Fıstık, neredesin?"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Domateslerin arkasında mı? Hayır, yok!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Portakal ağacının arkasında mı? Burada da yok!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Balkabağının arkasında turuncu bir kuyruk var!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Buldum seni, Fıstık!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Kuyruğum görünüyormuş!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Sonra Fıstık saydı, Pamuk saklandı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Uzun kulakların görünüyor, Pamuk!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "İkisi de çok güldü. Siz de saklambaç oynar mısınız? Hoşça kalın, çocuklar!"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "satir": {
+  "0": {
+   "zipla": {
+    "pamuk": 1,
+    "fistik": 1
+   },
+   "bit": 2
+  },
+  "1": {
+   "zipla": {
+    "fistik": 0.6
+   }
+  },
+  "2": {},
+  "3": {
+   "cik": {
+    "fistik": [
+     150,
+     0,
+     1.3
+    ]
+   }
+  },
+  "4": {
+   "tempo": 3.2
+  },
+  "5": {
+   "zipla": {
+    "pamuk": 0.7
+   },
+   "bit": 1.8
+  },
+  "6": {},
+  "7": {
+   "tempo": 4.5
+  },
+  "8": {
+   "zipla": {
+    "pamuk": 1
+   },
+   "cik": {
+    "fistik": [
+     0,
+     150,
+     0.7
+    ]
+   }
+  },
+  "9": {
+   "tempo": 4
+  },
+  "10": {
+   "cik": {
+    "pamuk": [
+     150,
+     0,
+     1.6
+    ]
+   }
+  },
+  "11": {
+   "zipla": {
+    "fistik": 0.8
+   },
+   "tempo": 3.6
+  },
+  "12": {
+   "zipla": {
+    "pamuk": 0.9,
+    "fistik": 0.9
+   },
+   "bit": 3
+  }
+ },
+ "sahneler": {
+  "saklambac/bahce": {
+   "arka": "turuncu/t1",
+   "kelebek": [
+    0.6,
+    0.16
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t1",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/t1",
+     "i": 1
+    }
+   ]
+  },
+  "saklambac/soz": {
+   "arka": "turuncu/t2",
+   "enaz": 1.06,
+   "kelebek": [
+    0.3,
+    0.07
+   ],
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "faz": 0.4
+    }
+   ]
+  },
+  "saklambac/say": {
+   "arka": "el-yikama/e4",
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e4",
+     "goz_kapali": 1
+    }
+   ]
+  },
+  "saklambac/sakli": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "ayna": 1,
+     "dx": 205,
+     "golge": null,
+     "salla": 0.05,
+     "dy": -60
+    }
+   ],
+   "kenar": 1
+  },
+  "saklambac/ara": {
+   "arka": "turuncu/t4",
+   "kelebek": [
+    0.35,
+    0.14
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t4",
+     "i": 1,
+     "sil": [
+      [
+       246,
+       0,
+       450,
+       475
+      ]
+     ]
+    }
+   ]
+  },
+  "saklambac/domates": {
+   "arka": "turuncu/t3",
+   "kelebek": [
+    0.72,
+    0.12
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3"
+    }
+   ]
+  },
+  "saklambac/portakal": {
+   "arka": "turuncu/t6",
+   "enaz": 1.08,
+   "kelebek": [
+    0.7,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e4",
+     "dx": 12
+    }
+   ]
+  },
+  "saklambac/buldum": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "ayna": 1,
+     "dx": 205,
+     "golge": null,
+     "dy": -60
+    },
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.5,
+     "dx": -5,
+     "dy": 255
+    }
+   ],
+   "kenar": 1
+  },
+  "saklambac/kuyruk": {
+   "arka": "turuncu/t2",
+   "enaz": 1.06,
+   "kelebek": [
+    0.55,
+    0.07
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t2"
+    }
+   ]
+  },
+  "saklambac/kulak": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.55,
+     "dx": 225,
+     "dy": 170,
+     "golge": null,
+     "salla": 0.03
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "ayna": 1,
+     "olcek": 0.85,
+     "dy": 70
+    }
+   ],
+   "kenar": 1
+  },
+  "saklambac/son": {
+   "arka": "el-yikama/e1",
+   "kelebek": [
+    0.6,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ]
+  },
+  "saklambac/kulak2": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.55,
+     "dx": 225,
+     "dy": 170,
+     "golge": null,
+     "salla": 0.03
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "ayna": 1,
+     "olcek": 0.85,
+     "dy": 70,
+     "goz_kapali": 1
+    }
+   ],
+   "kenar": 1
+  }
+ }
+}

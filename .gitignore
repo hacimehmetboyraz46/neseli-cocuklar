@@ -1,3 +1,6 @@
 node_modules/
 __pycache__/
 *.pcm
+arac/canva-ornek/saklambac/*_k*.png
+arac/canva-ornek/saklambac/*_arka.jpg
+arac/canva-ornek/saklambac/*_on.png
