@@ -42,7 +42,7 @@ for i, s in enumerate(satirlar):
     ses = (w.abs() > 0.02).nonzero()[:, 1]  # satırın gerçekten konuşulan kısmı
     a, b = (int(ses[0]), int(ses[-1])) if len(ses) else (0, w.shape[1])
     zaman.append([round((t + a) / m.sr, 3), round((t + b) / m.sr, 3)])
-    bosluk = torch.zeros(1, int(m.sr * 0.7))
+    bosluk = torch.zeros(1, int(m.sr * s.get("bosluk", 0.7)))
     parcalar += [w, bosluk]
     t += w.shape[1] + bosluk.shape[1]
     print(f"satır {i + 1}/{len(satirlar)} ({s.get('kim')})", flush=True)

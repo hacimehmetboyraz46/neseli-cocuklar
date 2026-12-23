@@ -1,0 +1,195 @@
+{
+ "satir": {
+  "0": {
+   "zipla": {
+    "pamuk": 1,
+    "fistik": 1
+   },
+   "bit": 2
+  },
+  "1": {
+   "tempo": 3.4
+  },
+  "2": {
+   "cik": {
+    "pamuk": [
+     0,
+     150,
+     0.6
+    ]
+   }
+  },
+  "3": {},
+  "4": {
+   "zipla": {
+    "pamuk": 1
+   }
+  },
+  "5": {
+   "zipla": {
+    "pamuk": 0.6,
+    "fistik": 0.6
+   },
+   "bit": 1.6
+  },
+  "6": {
+   "tempo": 4.2
+  },
+  "7": {
+   "cik": {
+    "fistik": [
+     0,
+     150,
+     0.6
+    ]
+   }
+  },
+  "8": {
+   "tempo": 4
+  },
+  "9": {},
+  "10": {},
+  "11": {
+   "zipla": {
+    "pamuk": 0.9,
+    "fistik": 0.9
+   },
+   "bit": 2.4
+  }
+ },
+ "sahneler": {
+  "bilmece/son": {
+   "arka": "el-yikama/e1",
+   "kelebek": [
+    0.6,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ]
+  },
+  "bilmece/kulak": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kenar": 1,
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.55,
+     "dx": 225,
+     "dy": 170,
+     "golge": null,
+     "salla": 0.03
+    }
+   ]
+  },
+  "bilmece/havuc": {
+   "arka": "turuncu/t5",
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.08
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t5"
+    }
+   ]
+  },
+  "bilmece/hop": {
+   "arka": "el-yikama/e1",
+   "kelebek": [
+    0.6,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.78,
+     "dx": 48,
+     "dy": 70,
+     "yukseklik": 60
+    }
+   ]
+  },
+  "bilmece/bahce": {
+   "arka": "turuncu/t1",
+   "kelebek": [
+    0.6,
+    0.16
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t1",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/t1",
+     "i": 1
+    }
+   ]
+  },
+  "bilmece/kuyruk": {
+   "arka": "turuncu/pk",
+   "on": "saklambac/onu.png",
+   "kenar": 1,
+   "kelebek": [
+    0.35,
+    0.2
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "ayna": 1,
+     "dx": 205,
+     "dy": -60,
+     "golge": null,
+     "salla": 0.05
+    }
+   ]
+  },
+  "bilmece/yumusak": {
+   "arka": "turuncu/t2",
+   "enaz": 1.06,
+   "kelebek": [
+    0.55,
+    0.07
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t2"
+    }
+   ]
+  },
+  "bilmece/ceviz": {
+   "arka": "el-yikama/e12",
+   "ic": 1,
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e12"
+    }
+   ]
+  },
+  "bilmece/saril": {
+   "arka": "sahne/s11",
+   "ic": 1,
+   "karakter": [
+    {
+     "kaynak": "sahne/s11"
+    }
+   ]
+  }
+ }
+}

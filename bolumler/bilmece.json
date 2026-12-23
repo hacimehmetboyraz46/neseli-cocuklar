@@ -1,0 +1,59 @@
+{
+ "ad": "bilmece",
+ "tur": "hikaye",
+ "baslik": "Tavşan mı, Sincap mı?",
+ "stil": "neseli",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Merhaba, çocuklar! Bilmece zamanı!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Uzun kulakları var, havucu çok sever. Kim bu?",
+   "bosluk": 1.7
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Benim! Ben bir tavşanım!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Havuç çok güzel! Kıtır kıtır!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Bak, hop hop zıplarım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şimdi yeni bir bilmece."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kabarık bir kuyruğu var, ceviz yemeyi sever. Kim bu?",
+   "bosluk": 1.7
+  },
+  {
+   "kim": "fistik",
+   "metin": "Benim! Ben bir sincabım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Kuyruğum yumuşacık!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Fıstık cevizleri afiyetle yedi."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Tavşan ile sincap çok iyi arkadaş."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Siz en çok hangi hayvanı seviyorsunuz? Hoşça kalın, çocuklar!"
+  }
+ ]
+}
