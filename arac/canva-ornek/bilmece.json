@@ -1,0 +1,343 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/bilmece/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "bilmece/son.png",
+   "bitis": 6.12,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/kulak.png",
+   "bitis": 11.67,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/kulak.png",
+   "bitis": 14.37,
+   "zoom": [
+    1.16,
+    1.24
+   ],
+   "merkez": [
+    [
+     0.52,
+     0.42
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/havuc.png",
+   "bitis": 17.5,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/hop.png",
+   "bitis": 20.39,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/bahce.png",
+   "bitis": 24.5,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/kuyruk.png",
+   "bitis": 31.41,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/kuyruk.png",
+   "bitis": 34.92,
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/yumusak.png",
+   "bitis": 37.2,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/ceviz.png",
+   "bitis": 41.19,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/saril.png",
+   "bitis": 45.0,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "bilmece/son.png",
+   "bitis": 51.1,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.86,
+   3.19,
+   "Merhaba, çocuklar!"
+  ],
+  [
+   3.19,
+   6.12,
+   "Bilmece zamanı!"
+  ],
+  [
+   6.12,
+   7.63,
+   "Uzun kulakları var,"
+  ],
+  [
+   7.63,
+   8.98,
+   "havucu çok sever."
+  ],
+  [
+   8.98,
+   11.67,
+   "Kim bu?"
+  ],
+  [
+   11.67,
+   12.1,
+   "Benim!"
+  ],
+  [
+   12.1,
+   14.37,
+   "Ben bir tavşanım!"
+  ],
+  [
+   14.37,
+   15.62,
+   "Havuç çok güzel!"
+  ],
+  [
+   15.62,
+   17.5,
+   "Kıtır kıtır!"
+  ],
+  [
+   17.5,
+   20.39,
+   "Bak, hop hop zıplarım!"
+  ],
+  [
+   20.39,
+   24.5,
+   "Şimdi yeni bir bilmece."
+  ],
+  [
+   24.5,
+   26.82,
+   "Kabarık bir kuyruğu var,"
+  ],
+  [
+   26.82,
+   28.66,
+   "ceviz yemeyi sever."
+  ],
+  [
+   28.66,
+   31.41,
+   "Kim bu?"
+  ],
+  [
+   31.41,
+   31.78,
+   "Benim!"
+  ],
+  [
+   31.78,
+   34.92,
+   "Ben bir sincabım!"
+  ],
+  [
+   34.92,
+   37.2,
+   "Kuyruğum yumuşacık!"
+  ],
+  [
+   37.2,
+   41.19,
+   "Fıstık cevizleri afiyetle yedi."
+  ],
+  [
+   41.19,
+   42.59,
+   "Tavşan ile sincap"
+  ],
+  [
+   42.59,
+   45.0,
+   "çok iyi arkadaş."
+  ],
+  [
+   45.0,
+   45.76,
+   "Siz en çok"
+  ],
+  [
+   45.76,
+   47.83,
+   "hangi hayvanı seviyorsunuz?"
+  ],
+  [
+   47.83,
+   50.57,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}
