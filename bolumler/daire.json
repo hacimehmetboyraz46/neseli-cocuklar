@@ -1,0 +1,50 @@
+{
+ "ad": "daire",
+ "tur": "hikaye",
+ "baslik": "Daire Nerede?",
+ "stil": "neseli",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Merhaba, çocuklar! Bugün daire arıyoruz."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Daire yuvarlaktır. Hiç köşesi yok!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Bakın, büyütecim yuvarlak!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Portakal da yuvarlak!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Arabanın tekerlekleri de yuvarlak!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Baloncuklar da yuvarlak!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Akşam olunca kocaman güneş de yuvarlak."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Haydi, parmağınızla havada bir daire çizin!",
+   "bosluk": 2.6
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Aferin size!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Sizin evinizde yuvarlak ne var? Hoşça kalın, çocuklar!"
+  }
+ ]
+}
