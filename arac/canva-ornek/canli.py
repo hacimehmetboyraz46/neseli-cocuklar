@@ -89,6 +89,16 @@ def kare(i):
     if on is not None:                   # karakterlerin önündeki nesne (balkabağı gibi)
         k = cv2.warpAffine(on, np.float32([[z, 0, -x0 * K * z], [0, z, -y0 * K * z]]), (W, H), flags=cv2.INTER_CUBIC).astype(np.float32); f = f * (1 - k[..., 3:] / 255) + k[..., :3]
     f = np.clip(f, 0, 255).astype(np.uint8); ustune(f, t, n, sh)
+    for x, y, r, b0, sr_, renk, dolu in ey.get("halka", []):      # nesnenin çevresine çizilen parlak daire: x, y, yarıçap, başlangıç, çizim süresi, [b,g,r], dolu
+        u = (tl - b0) / sr_
+        if u <= 0: continue
+        c0 = (int((x - x0) * z * K), int((y - y0) * z * K)); R = r * z * K * (1 + (.03 * math.sin((tl - b0 - sr_) * 5) if u > 1 else 0)); a = min(1, u); a = a * a * (3 - 2 * a)
+        pt = np.int32([[c0[0] + R * math.sin(v), c0[1] - R * math.cos(v)] for v in np.linspace(0, 2 * math.pi * a, 90)]); kapali = u >= 1
+        if dolu and kapali:
+            q = f.copy(); cv2.circle(q, c0, int(R), renk, -1, cv2.LINE_AA); cv2.ellipse(q, (int(c0[0] - R * .38), int(c0[1] - R * .45)), (int(R * .26), int(R * .15)), -35, 0, 360, (255, 255, 255), -1, cv2.LINE_AA)
+            f = cv2.addWeighted(q, min(1, (u - 1) * sr_ / .4) * .95, f, 1 - min(1, (u - 1) * sr_ / .4) * .95, 0)
+        cv2.polylines(f, [pt], kapali, (255, 255, 255), 24, cv2.LINE_AA); cv2.polylines(f, [pt], kapali, renk, 13, cv2.LINE_AA)
+        if not kapali: cv2.circle(f, tuple(int(v) for v in pt[-1]), 20, (255, 255, 255), -1, cv2.LINE_AA)
     for a, b, ya, yb, im in CAP:
         if a <= t < b: al = im[..., 3:].astype(np.float32) / 255; f[ya:yb] = (f[ya:yb] * (1 - al) + im[..., 2::-1] * al).astype(np.uint8)
     if t < .25: f = (f * (t / .25)).astype(np.uint8)

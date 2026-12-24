@@ -1,0 +1,302 @@
+{
+ "satir": {
+  "0": {
+   "zipla": {
+    "pamuk": 1,
+    "fistik": 1
+   },
+   "bit": 2
+  },
+  "1": {
+   "halka": [
+    [
+     325,
+     215,
+     88,
+     0.2,
+     1.1,
+     [
+      235,
+      150,
+      40
+     ],
+     1
+    ]
+   ],
+   "zipla": {
+    "pamuk": 0.35
+   }
+  },
+  "2": {
+   "halka": [
+    [
+     108,
+     452,
+     50,
+     0.5,
+     0.7,
+     [
+      150,
+      90,
+      255
+     ],
+     0
+    ]
+   ]
+  },
+  "3": {
+   "halka": [
+    [
+     86,
+     416,
+     84,
+     0.3,
+     0.8,
+     [
+      150,
+      90,
+      255
+     ],
+     0
+    ]
+   ]
+  },
+  "4": {
+   "halka": [
+    [
+     330,
+     512,
+     31,
+     0.4,
+     0.6,
+     [
+      40,
+      200,
+      255
+     ],
+     0
+    ],
+    [
+     393,
+     502,
+     23,
+     0.9,
+     0.6,
+     [
+      40,
+      200,
+      255
+     ],
+     0
+    ]
+   ]
+  },
+  "5": {
+   "halka": [
+    [
+     115,
+     98,
+     58,
+     0.4,
+     0.7,
+     [
+      150,
+      90,
+      255
+     ],
+     0
+    ]
+   ]
+  },
+  "6": {
+   "halka": [
+    [
+     307,
+     302,
+     52,
+     1.6,
+     0.9,
+     [
+      150,
+      90,
+      255
+     ],
+     0
+    ]
+   ]
+  },
+  "7": {
+   "halka": [
+    [
+     225,
+     128,
+     92,
+     1.2,
+     2.2,
+     [
+      235,
+      150,
+      40
+     ],
+     0
+    ]
+   ]
+  },
+  "8": {
+   "halka": [
+    [
+     225,
+     128,
+     92,
+     -3,
+     0.5,
+     [
+      235,
+      150,
+      40
+     ],
+     1
+    ]
+   ],
+   "zipla": {
+    "pamuk": 1,
+    "fistik": 1
+   }
+  },
+  "9": {
+   "zipla": {
+    "pamuk": 0.9,
+    "fistik": 0.9
+   },
+   "bit": 2.2
+  }
+ },
+ "sahneler": {
+  "daire/son": {
+   "arka": "turuncu/t1",
+   "kelebek": [
+    0.6,
+    0.16
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t1",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/t1",
+     "i": 1
+    }
+   ]
+  },
+  "daire/anlat": {
+   "arka": "el-yikama/e1",
+   "kelebek": [
+    0.2,
+    0.1
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "olcek": 0.66,
+     "dx": -45,
+     "dy": 150
+    }
+   ]
+  },
+  "daire/lens": {
+   "arka": "turuncu/t4",
+   "kelebek": [
+    0.35,
+    0.14
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t4",
+     "i": 0,
+     "salla": 0.03
+    },
+    {
+     "kaynak": "turuncu/t4",
+     "i": 1,
+     "salla": 0.008,
+     "don": [],
+     "ses": 0
+    }
+   ]
+  },
+  "daire/portakal": {
+   "arka": "turuncu/t6",
+   "enaz": 1.06,
+   "kelebek": [
+    0.3,
+    0.24
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/t6",
+     "salla": 0.008,
+     "ses": 0
+    }
+   ]
+  },
+  "daire/araba": {
+   "arka": "sahne/s2",
+   "ic": 1,
+   "karakter": [
+    {
+     "kaynak": "sahne/s2",
+     "salla": 0.006,
+     "ses": 0,
+     "don": []
+    }
+   ]
+  },
+  "daire/balon": {
+   "arka": "el-yikama/e9",
+   "enaz": 1.0,
+   "ic": 1,
+   "baloncuk": 14,
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e9"
+    }
+   ]
+  },
+  "daire/gunes": {
+   "arka": "turuncu/sunset",
+   "gunes": [
+    307,
+    300,
+    75
+   ],
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1
+    }
+   ]
+  },
+  "daire/ciz": {
+   "arka": "el-yikama/e1",
+   "kelebek": [
+    0.2,
+    0.3
+   ],
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ]
+  }
+ }
+}

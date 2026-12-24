@@ -1,0 +1,272 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/daire/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "daire/son.png",
+   "bitis": 5.48,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "daire/anlat.png",
+   "bitis": 9.28,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "daire/lens.png",
+   "bitis": 12.23,
+   "zoom": [
+    1.25,
+    1.5
+   ],
+   "merkez": [
+    [
+     0.36,
+     0.55
+    ],
+    [
+     0.36,
+     0.55
+    ]
+   ]
+  },
+  {
+   "resim": "daire/portakal.png",
+   "bitis": 15.86,
+   "zoom": [
+    1.06,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "daire/araba.png",
+   "bitis": 18.88,
+   "zoom": [
+    1.05,
+    1.35
+   ],
+   "merkez": [
+    [
+     0.62,
+     0.58
+    ],
+    [
+     0.62,
+     0.58
+    ]
+   ]
+  },
+  {
+   "resim": "daire/balon.png",
+   "bitis": 22.05,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "daire/gunes.png",
+   "bitis": 26.41,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "daire/ciz.png",
+   "bitis": 33.31,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "daire/ciz.png",
+   "bitis": 35.33,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "daire/son.png",
+   "bitis": 41.5,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   2.48,
+   "Merhaba, çocuklar!"
+  ],
+  [
+   2.48,
+   5.48,
+   "Bugün daire arıyoruz."
+  ],
+  [
+   5.48,
+   6.95,
+   "Daire yuvarlaktır."
+  ],
+  [
+   6.95,
+   9.28,
+   "Hiç köşesi yok!"
+  ],
+  [
+   9.28,
+   12.23,
+   "Bakın, büyütecim yuvarlak!"
+  ],
+  [
+   12.23,
+   15.86,
+   "Portakal da yuvarlak!"
+  ],
+  [
+   15.86,
+   18.88,
+   "Arabanın tekerlekleri de yuvarlak!"
+  ],
+  [
+   18.88,
+   22.05,
+   "Baloncuklar da yuvarlak!"
+  ],
+  [
+   22.05,
+   23.77,
+   "Akşam olunca kocaman"
+  ],
+  [
+   23.77,
+   26.41,
+   "güneş de yuvarlak."
+  ],
+  [
+   26.41,
+   28.83,
+   "Haydi, parmağınızla havada"
+  ],
+  [
+   28.83,
+   33.31,
+   "bir daire çizin!"
+  ],
+  [
+   33.31,
+   35.33,
+   "Aferin size!"
+  ],
+  [
+   35.33,
+   37.42,
+   "Sizin evinizde yuvarlak"
+  ],
+  [
+   37.42,
+   38.06,
+   "ne var?"
+  ],
+  [
+   38.06,
+   41.12,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}
