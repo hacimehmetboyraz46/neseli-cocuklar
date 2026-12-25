@@ -1,0 +1,53 @@
+{
+ "ad": "tohum",
+ "tur": "hikaye",
+ "baslik": "Pamuk Bir Tohum Ekti",
+ "stil": "neseli",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Merhaba, çocuklar! Pamuk ile Fıstık bahçede çalışıyor."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Toprağa bir havuç tohumu ektim!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Ben de her gün su vereceğim!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Ama havuç neden çıkmıyor?"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Sabırlı olalım, Fıstık. Tohumlar yavaş yavaş büyür."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Güneş battı, sonra yeniden doğdu. Günler geçti."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir sabah bahçede yeşil yapraklar gördüler!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Bak, kocaman bir havuç!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Yaşasın! Beklediğimize değdi!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Havucu yıkadılar, birlikte afiyetle yediler."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Beklemek bazen zordur ama sonu çok güzeldir. Hoşça kalın, çocuklar!"
+  }
+ ]
+}

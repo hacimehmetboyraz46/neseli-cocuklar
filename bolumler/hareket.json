@@ -1,0 +1,56 @@
+{
+ "ad": "hareket",
+ "tur": "hikaye",
+ "baslik": "Haydi, Hareket Edelim!",
+ "stil": "neseli",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Merhaba, çocuklar! Haydi, ayağa kalkın! Hareket ediyoruz!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Benim gibi zıplayın! Hop, hop, hop!",
+   "bosluk": 1.8
+  },
+  {
+   "kim": "fistik",
+   "metin": "Şimdi sallanalım! Bir sağa, bir sola!",
+   "bosluk": 1.8
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Ellerimizi çırpalım! Şap, şap, şap!",
+   "bosluk": 1.8
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şimdi küçücük olalım! Yere çömelin!",
+   "bosluk": 1.2
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şimdi de kocaman olalım! Kollar yukarı!",
+   "bosluk": 1.2
+  },
+  {
+   "kim": "fistik",
+   "metin": "Hep birlikte el sallayalım!",
+   "bosluk": 1.5
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şimdi donalım! Kimse kımıldamasın!",
+   "bosluk": 2.2
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Aferin size! Çok güzel hareket ettiniz."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Yarın yine oynayalım. Hoşça kalın, çocuklar!"
+  }
+ ]
+}
