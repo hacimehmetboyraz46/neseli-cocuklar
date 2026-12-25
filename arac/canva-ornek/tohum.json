@@ -1,0 +1,325 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/tohum/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "tohum/kaz.png",
+   "bitis": 7.04,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/kaz.png",
+   "bitis": 10.13,
+   "zoom": [
+    1.12,
+    1.2000000000000002
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/su.png",
+   "bitis": 14.4,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/uzgun.png",
+   "bitis": 17.99,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/sabir.png",
+   "bitis": 23.23,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/gunes.png",
+   "bitis": 29.27,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/yaprak.png",
+   "bitis": 33.39,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/havuc.png",
+   "bitis": 36.97,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/yasasin.png",
+   "bitis": 39.68,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/ye.png",
+   "bitis": 45.7,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "tohum/son.png",
+   "bitis": 54.0,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   2.61,
+   "Merhaba, çocuklar!"
+  ],
+  [
+   2.61,
+   4.18,
+   "Pamuk ile Fıstık"
+  ],
+  [
+   4.18,
+   7.04,
+   "bahçede çalışıyor."
+  ],
+  [
+   7.04,
+   8.17,
+   "Toprağa bir havuç"
+  ],
+  [
+   8.17,
+   10.13,
+   "tohumu ektim!"
+  ],
+  [
+   10.13,
+   11.3,
+   "Ben de her"
+  ],
+  [
+   11.3,
+   14.4,
+   "gün su vereceğim!"
+  ],
+  [
+   14.4,
+   17.99,
+   "Ama havuç neden çıkmıyor?"
+  ],
+  [
+   17.99,
+   19.9,
+   "Sabırlı olalım, Fıstık."
+  ],
+  [
+   19.9,
+   23.23,
+   "Tohumlar yavaş yavaş büyür."
+  ],
+  [
+   23.23,
+   25.21,
+   "Güneş battı, sonra"
+  ],
+  [
+   25.21,
+   26.75,
+   "yeniden doğdu."
+  ],
+  [
+   26.75,
+   29.27,
+   "Günler geçti."
+  ],
+  [
+   29.27,
+   30.5,
+   "Bir sabah bahçede"
+  ],
+  [
+   30.5,
+   33.39,
+   "yeşil yapraklar gördüler!"
+  ],
+  [
+   33.39,
+   36.97,
+   "Bak, kocaman bir havuç!"
+  ],
+  [
+   36.97,
+   37.43,
+   "Yaşasın!"
+  ],
+  [
+   37.43,
+   39.68,
+   "Beklediğimize değdi!"
+  ],
+  [
+   39.68,
+   42.65,
+   "Havucu yıkadılar, birlikte"
+  ],
+  [
+   42.65,
+   45.7,
+   "afiyetle yediler."
+  ],
+  [
+   45.7,
+   48.4,
+   "Beklemek bazen zordur ama"
+  ],
+  [
+   48.4,
+   50.35,
+   "sonu çok güzeldir."
+  ],
+  [
+   50.35,
+   53.78,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}

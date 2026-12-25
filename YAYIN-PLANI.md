@@ -16,3 +16,9 @@ Her gün 18.00'de bir video. Ocak ayından itibaren her günün bir dizisi var:
 - Konular pazartesi günkü izlenme bakışına göre değişebilir.
 - 23 Aralık - 3 Ocak sırası `yukleme.json` dosyasında (26 Aralık: ilk şarkı, 3 Ocak: Mavi Top). 4 Ocak: Köpük Köpük şarkısı. 5 Ocak: Tavşan mı, Sincap mı bilmecesi. 6 Ocak: Daire Nerede.
 - Şarkı tutarsa cumartesi günleri şarkı günü olabilir (`arac/sarki/OKU.md`).
+
+## Öğle kuşağı (27 Aralık 2026'dan itibaren, saat 12.00)
+
+- Sıra `yukleme-2.json` dosyasında; bu videoları kanal sahibi YouTube Studio'dan yükler. Yükleme sayfası: `python3 arac/yukleme-sayfasi.py cikti/index.html`.
+- Konu ağırlığı: mini masal, hayvan ve şarkı. 1 Ocak: Pamuk Bir Tohum Ekti. Akşam 2 Ocak: Haydi, Hareket Edelim.
+- Yeni bölüm sırası: `bolumler/x.json` -> `ses_yerel.py` -> `ses_denetle.py` -> `x-kur.json` + `kur.py` -> `bitir.sh`.

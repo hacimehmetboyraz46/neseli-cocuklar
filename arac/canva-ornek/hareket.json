@@ -1,0 +1,292 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/hareket/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "hareket/bas.png",
+   "bitis": 6.62,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/hop.png",
+   "bitis": 10.7,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/salla.png",
+   "bitis": 15.28,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/cirp.png",
+   "bitis": 20.19,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/kucuk.png",
+   "bitis": 24.74,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/buyuk.png",
+   "bitis": 29.88,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/el.png",
+   "bitis": 33.27,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/don.png",
+   "bitis": 38.43,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/aferin.png",
+   "bitis": 43.19,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "hareket/son.png",
+   "bitis": 48.79,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.86,
+   2.41,
+   "Merhaba, çocuklar!"
+  ],
+  [
+   2.41,
+   4.13,
+   "Haydi, ayağa kalkın!"
+  ],
+  [
+   4.13,
+   6.62,
+   "Hareket ediyoruz!"
+  ],
+  [
+   6.62,
+   7.88,
+   "Benim gibi zıplayın!"
+  ],
+  [
+   7.88,
+   10.7,
+   "Hop, hop, hop!"
+  ],
+  [
+   10.7,
+   11.83,
+   "Şimdi sallanalım!"
+  ],
+  [
+   11.83,
+   15.28,
+   "Bir sağa, bir sola!"
+  ],
+  [
+   15.28,
+   17.02,
+   "Ellerimizi çırpalım!"
+  ],
+  [
+   17.02,
+   20.19,
+   "Şap, şap, şap!"
+  ],
+  [
+   20.19,
+   21.99,
+   "Şimdi küçücük olalım!"
+  ],
+  [
+   21.99,
+   24.74,
+   "Yere çömelin!"
+  ],
+  [
+   24.74,
+   27.08,
+   "Şimdi de kocaman olalım!"
+  ],
+  [
+   27.08,
+   29.88,
+   "Kollar yukarı!"
+  ],
+  [
+   29.88,
+   33.27,
+   "Hep birlikte el sallayalım!"
+  ],
+  [
+   33.27,
+   34.38,
+   "Şimdi donalım!"
+  ],
+  [
+   34.38,
+   38.43,
+   "Kimse kımıldamasın!"
+  ],
+  [
+   38.43,
+   39.63,
+   "Aferin size!"
+  ],
+  [
+   39.63,
+   43.19,
+   "Çok güzel hareket ettiniz."
+  ],
+  [
+   43.19,
+   45.14,
+   "Yarın yine oynayalım."
+  ],
+  [
+   45.14,
+   48.24,
+   "Hoşça kalın, çocuklar!"
+  ]
+ ]
+}
