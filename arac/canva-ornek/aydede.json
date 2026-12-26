@@ -1,0 +1,262 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/aydede/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "aydede/tepe.png",
+   "bitis": 7.58,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/tepe.png",
+   "bitis": 10.39,
+   "zoom": [
+    1.12,
+    1.2000000000000002
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/cicek.png",
+   "bitis": 13.57,
+   "zoom": [
+    1.35,
+    1.2
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.75
+    ],
+    [
+     0.5,
+     0.62
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/cicek.png",
+   "bitis": 17.07,
+   "zoom": [
+    1.25,
+    2.1
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.4
+    ],
+    [
+     0.86,
+     0.16
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/sus.png",
+   "bitis": 19.92,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/uyku.png",
+   "bitis": 23.68,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/nefes.png",
+   "bitis": 29.41,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/nefes.png",
+   "bitis": 36.52,
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/saril.png",
+   "bitis": 41.38,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "aydede/son.png",
+   "bitis": 47.77,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   3.48,
+   "Gökyüzü karardı."
+  ],
+  [
+   3.48,
+   7.58,
+   "Ay Dede gülümsüyor."
+  ],
+  [
+   7.58,
+   10.39,
+   "İyi geceler, Ay Dede!"
+  ],
+  [
+   10.39,
+   13.57,
+   "Bahçedeki çiçekler uyudu."
+  ],
+  [
+   13.57,
+   17.07,
+   "Kuşlar yuvasında uyudu."
+  ],
+  [
+   17.07,
+   19.92,
+   "Artık sessiz olalım."
+  ],
+  [
+   19.92,
+   23.68,
+   "Benim de uykum geldi."
+  ],
+  [
+   23.68,
+   29.41,
+   "Haydi, gözlerimizi kapatalım."
+  ],
+  [
+   29.41,
+   32.22,
+   "Derin bir nefes alalım."
+  ],
+  [
+   32.22,
+   36.52,
+   "Yavaşça verelim."
+  ],
+  [
+   36.52,
+   38.3,
+   "Pamuk ile Fıstık sarıldı,"
+  ],
+  [
+   38.3,
+   41.38,
+   "tatlı bir uykuya daldı."
+  ],
+  [
+   41.38,
+   44.5,
+   "İyi geceler, çocuklar."
+  ],
+  [
+   44.5,
+   47.54,
+   "Tatlı rüyalar."
+  ]
+ ]
+}
