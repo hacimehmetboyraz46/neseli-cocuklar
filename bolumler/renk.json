@@ -1,0 +1,39 @@
+{
+ "ad": "renk",
+ "tur": "sarki",
+ "baslik": "Renkler Şarkısı",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Kırmızı, kırmızı, kırmızı araba!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Turuncu, turuncu, turuncu portakal!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Renkler, renkler, güzel renkler,"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, birlikte söyleyelim!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Mavi, mavi, masmavi gökyüzü!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Yeşil, yeşil, yemyeşil yapraklar!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Renkler, renkler, güzel renkler,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Haydi, birlikte söyleyelim!"
+  }
+ ]
+}

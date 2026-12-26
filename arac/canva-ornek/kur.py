@@ -2,7 +2,7 @@
 # Kullanım: python kur.py kur.json hareket.json   -> <ad>_k*.png, <ad>_arka.jpg, (varsa) <ad>_on.png ve hareket.json
 # kur.json: {"satir":{...}, "sahneler":{"x/a":{"arka":"turuncu/pk","on":"x/onu.png","karakter":[{"kaynak":"sahne/s3","i":0,"olcek":.7,"dx":0,"dy":0,"ayna":1, ...üstüne yazılacak ayarlar}], ...sahne ayarları}}}
 # Yeni x = olcek*x + dx (aynada olcek*(450-x) + dx), yeni y = olcek*y + dy; birim 450x800.
-import glob, json, os, shutil, sys, cv2, numpy as np
+import glob, json, math, os, shutil, sys, cv2, numpy as np
 K = 2.4; T = {}
 for p in glob.glob("*-hareket.json"):
     if p != sys.argv[2]: T.update(json.load(open(p))["sahneler"])
@@ -67,6 +67,25 @@ def gece(ad, s, n):                       # "gece":1 -> gündüz sahnesini gecey
     cv2.imwrite(p, np.clip(a, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
     for q in [f"{ad}_k{i}.png" for i in range(n)] + ([ad + "_on.png"] if "on" in s else []):
         im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], 1.22 if "_k" in q else 1).astype(np.uint8); cv2.imwrite(q, im)
+def gunduz(ad, s, n):                     # "gunduz":1 -> gün batımı tepesini mavi gökyüzlü gündüze çevirir (gok: ufuk y); bulutlar çizilir
+    ton = lambda a, c=(1.3, 1.32, 1.02): np.clip((lambda g: g + (a.astype(np.float32) - g) * .72)(a.astype(np.float32).mean(2, keepdims=True)) * np.float32(c) + 14, 0, 255)
+    p = ad + "_arka.jpg"; a = ton(cv2.resize(cv2.imread(p), (1080, 1920), interpolation=cv2.INTER_CUBIC)); y, x = np.mgrid[0:1920, 0:1080] / np.float32(K); h = s["gok"]
+    u = np.clip(y / h, 0, 1)[..., None]; g = np.float32([235, 150, 62]) * (1 - u) + np.float32([252, 226, 178]) * u; r = np.random.RandomState(3)
+    for X, Y, R in ((95, 120, 30), (330, 85, 36), (235, 235, 24), (400, 270, 26)):
+        d = np.full(x.shape, -9, np.float32)                                              # bulut: üst üste daireler, altı düz
+        for q, w, e in ((-1.15, .08, .42), (-.55, -.28, .62), (.15, -.5, .72), (.78, -.15, .55), (1.3, .12, .36)): d = np.maximum(d, e - np.sqrt(((x - X) / R - q) ** 2 + ((y - Y) / R - w) ** 2))
+        d = np.minimum(d, .45 - (y - Y) / R); b = np.clip(d * 5, 0, 1); b = (b * b * (3 - 2 * b))[..., None] * .95; t = np.clip((y - Y) / R + .5, 0, 1)[..., None]
+        g = g * (1 - b) + (np.float32([255, 254, 252]) - t * np.float32([10, 24, 36])) * b
+    m = np.clip((h - y) / 30, 0, 1)[..., None]; cv2.imwrite(p, np.clip(a * (1 - m) + g * m, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
+    for i in range(n): q = f"{ad}_k{i}.png"; im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], (1.3, 1.16, 1.14)).astype(np.uint8); cv2.imwrite(q, im)
+def gokkusagi(ad, s):                     # "gokkusagi":[x,y,dış yarıçap,kalınlık] -> karakterlerin arkasına yumuşak gökkuşağı
+    p = ad + "_arka.jpg"; a = cv2.resize(cv2.imread(p), (1080, 1920), interpolation=cv2.INTER_CUBIC).astype(np.float32); y, x = np.mgrid[0:1920, 0:1080] / np.float32(K); X, Y, R, L = s["gokkusagi"]
+    v = (R - np.sqrt((x - X) ** 2 + (y - Y) ** 2)) / L * 6; RN = np.float32([[60, 60, 240], [40, 150, 255], [70, 225, 255], [90, 205, 100], [240, 170, 70], [215, 95, 150], [215, 95, 150]])
+    i = np.clip(v, 0, 5.999); j = i.astype(int); f = np.clip((i - j - .82) / .18, 0, 1)[..., None]; c = RN[j] * (1 - f) + RN[j + 1] * f
+    al = (np.clip(v * 2, 0, 1) * np.clip((6 - v) * 2, 0, 1) * np.clip((Y + 40 - y) / 110, 0, 1) * .8)[..., None]
+    cv2.imwrite(p, np.clip(a * (1 - al) + (c * .9 + 25) * al, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
 for ad, s in kur["sahneler"].items():
+    if s.get("gunduz"): gunduz(ad, s, len(s["karakter"]))
+    if "gokkusagi" in s: gokkusagi(ad, s)
     if s.get("gece"): gece(ad, s, len(s["karakter"]))
 json.dump(cik, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)

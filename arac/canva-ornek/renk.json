@@ -1,0 +1,236 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/renk/ses.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "renk/araba.png",
+   "bitis": 4.92,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "renk/portakal.png",
+   "bitis": 9.18,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "renk/kusak.png",
+   "bitis": 13.44,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "renk/alkis.png",
+   "bitis": 17.7,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "renk/gok.png",
+   "bitis": 21.96,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "renk/yaprak.png",
+   "bitis": 26.22,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "renk/kusak.png",
+   "bitis": 30.48,
+   "zoom": [
+    1.25,
+    1.35
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "renk/son.png",
+   "bitis": 36.0,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.54,
+   3.02,
+   "Kırmızı, kırmızı,"
+  ],
+  [
+   3.02,
+   4.82,
+   "kırmızı araba!"
+  ],
+  [
+   4.82,
+   7.38,
+   "Turuncu, turuncu,"
+  ],
+  [
+   7.38,
+   9.18,
+   "turuncu portakal!"
+  ],
+  [
+   9.18,
+   11.68,
+   "Renkler, renkler,"
+  ],
+  [
+   11.68,
+   13.48,
+   "güzel renkler,"
+  ],
+  [
+   13.48,
+   15.66,
+   "Haydi, birlikte"
+  ],
+  [
+   15.66,
+   17.62,
+   "söyleyelim!"
+  ],
+  [
+   17.62,
+   20.14,
+   "Mavi, mavi,"
+  ],
+  [
+   20.14,
+   22.02,
+   "masmavi gökyüzü!"
+  ],
+  [
+   22.02,
+   24.4,
+   "Yeşil, yeşil,"
+  ],
+  [
+   24.4,
+   26.2,
+   "yemyeşil yapraklar!"
+  ],
+  [
+   26.2,
+   28.7,
+   "Renkler, renkler,"
+  ],
+  [
+   28.7,
+   30.48,
+   "güzel renkler,"
+  ],
+  [
+   30.48,
+   32.64,
+   "Haydi, birlikte"
+  ],
+  [
+   32.64,
+   34.9,
+   "söyleyelim!"
+  ]
+ ]
+}

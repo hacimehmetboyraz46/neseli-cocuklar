@@ -8,7 +8,7 @@
  "sahneler": [
   {
    "resim": "aydede/tepe.png",
-   "bitis": 7.58,
+   "bitis": 7.06,
    "zoom": [
     1.0,
     1.12
@@ -26,7 +26,7 @@
   },
   {
    "resim": "aydede/tepe.png",
-   "bitis": 10.39,
+   "bitis": 10.55,
    "zoom": [
     1.12,
     1.2000000000000002
@@ -44,7 +44,7 @@
   },
   {
    "resim": "aydede/cicek.png",
-   "bitis": 13.57,
+   "bitis": 13.68,
    "zoom": [
     1.35,
     1.2
@@ -62,7 +62,7 @@
   },
   {
    "resim": "aydede/cicek.png",
-   "bitis": 17.07,
+   "bitis": 17.43,
    "zoom": [
     1.25,
     2.1
@@ -80,7 +80,7 @@
   },
   {
    "resim": "aydede/sus.png",
-   "bitis": 19.92,
+   "bitis": 20.34,
    "zoom": [
     1.0,
     1.12
@@ -98,7 +98,7 @@
   },
   {
    "resim": "aydede/uyku.png",
-   "bitis": 23.68,
+   "bitis": 23.69,
    "zoom": [
     1.05,
     1.16
@@ -116,7 +116,7 @@
   },
   {
    "resim": "aydede/nefes.png",
-   "bitis": 29.41,
+   "bitis": 29.68,
    "zoom": [
     1.14,
     1.02
@@ -134,7 +134,7 @@
   },
   {
    "resim": "aydede/nefes.png",
-   "bitis": 36.52,
+   "bitis": 36.85,
    "zoom": [
     1.02,
     1.1
@@ -152,7 +152,7 @@
   },
   {
    "resim": "aydede/saril.png",
-   "bitis": 41.38,
+   "bitis": 41.77,
    "zoom": [
     1.0,
     1.12
@@ -170,7 +170,7 @@
   },
   {
    "resim": "aydede/son.png",
-   "bitis": 47.77,
+   "bitis": 48.16,
    "zoom": [
     1.05,
     1.16
@@ -190,72 +190,72 @@
  "altyazi": [
   [
    0.85,
-   3.48,
+   3.09,
    "Gökyüzü karardı."
   ],
   [
-   3.48,
-   7.58,
+   3.09,
+   7.06,
    "Ay Dede gülümsüyor."
   ],
   [
-   7.58,
-   10.39,
+   7.06,
+   10.55,
    "İyi geceler, Ay Dede!"
   ],
   [
-   10.39,
-   13.57,
+   10.55,
+   13.68,
    "Bahçedeki çiçekler uyudu."
   ],
   [
-   13.57,
-   17.07,
+   13.68,
+   17.43,
    "Kuşlar yuvasında uyudu."
   ],
   [
-   17.07,
-   19.92,
+   17.43,
+   20.34,
    "Artık sessiz olalım."
   ],
   [
-   19.92,
-   23.68,
+   20.34,
+   23.69,
    "Benim de uykum geldi."
   ],
   [
-   23.68,
-   29.41,
+   23.69,
+   29.68,
    "Haydi, gözlerimizi kapatalım."
   ],
   [
-   29.41,
-   32.22,
+   29.68,
+   32.5,
    "Derin bir nefes alalım."
   ],
   [
-   32.22,
-   36.52,
+   32.5,
+   36.85,
    "Yavaşça verelim."
   ],
   [
-   36.52,
-   38.3,
+   36.85,
+   38.63,
    "Pamuk ile Fıstık sarıldı,"
   ],
   [
-   38.3,
-   41.38,
+   38.63,
+   41.77,
    "tatlı bir uykuya daldı."
   ],
   [
-   41.38,
-   44.5,
+   41.77,
+   44.9,
    "İyi geceler, çocuklar."
   ],
   [
-   44.5,
-   47.54,
+   44.9,
+   47.94,
    "Tatlı rüyalar."
   ]
  ]

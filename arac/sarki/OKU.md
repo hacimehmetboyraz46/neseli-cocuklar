@@ -7,3 +7,4 @@
 - Klip: arac/canva-ornek/zipla-yap.py (vuruşa oturan zıplama, kelimeye göre altyazı ve ağız) -> kur.py -> canli.py.
 
 - 2. şarkı "Köpük Köpük": kopuk.json ile 6 tohum -> `dokum.py klasor` hepsini yazıya döker -> en iyisi (4) seçildi, bozuk tek dize kopuk2.json (repaint 7-11,4 sn, tohum 24) ile yeniden söyletildi. Klip: arac/canva-ornek/kopuk-yap.py.
+- 3. şarkı "Renkler Şarkısı": renk.json, tohum 6 (6 denemede sözleri tam olan tek kayıt), 8,3. saniyeden kesildi. `uret.py`'ye dosya yollarını TAM ver (çalışma klasörünü değiştiriyor). Klip: arac/canva-ornek/renk-yap.py.
