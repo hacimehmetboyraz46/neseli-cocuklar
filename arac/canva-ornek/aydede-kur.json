@@ -1,0 +1,140 @@
+{
+ "satir": {
+  "0": {
+   "tempo": 1.3
+  },
+  "1": {
+   "tempo": 1.3
+  },
+  "2": {
+   "tempo": 1.3
+  },
+  "3": {
+   "tempo": 1.3
+  },
+  "4": {
+   "tempo": 1.3
+  },
+  "5": {
+   "tempo": 1.3
+  },
+  "6": {
+   "tempo": 1.3
+  },
+  "7": {
+   "tempo": 1.3
+  },
+  "8": {
+   "tempo": 1.3
+  },
+  "9": {
+   "tempo": 1.3
+  }
+ },
+ "sahneler": {
+  "aydede/tepe": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0,
+     "salla": 0.015
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1,
+     "salla": 0.015
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "ay": [
+    300,
+    190,
+    62
+   ],
+   "yildiz": 330,
+   "gok": 375
+  },
+  "aydede/cicek": {
+   "arka": "el-yikama/e1",
+   "karakter": [],
+   "gece": 1,
+   "ic": 1
+  },
+  "aydede/sus": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e4",
+     "i": 0,
+     "olcek": 1,
+     "dx": 0,
+     "dy": 0
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "kenar": 1
+  },
+  "aydede/uyku": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t2",
+     "i": 0,
+     "olcek": 0.85,
+     "dx": 0,
+     "dy": 0,
+     "goz_kapali": 1,
+     "salla": 0.02
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "kenar": 1
+  },
+  "aydede/nefes": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "goz_kapali": 1
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1,
+     "goz_kapali": 1
+    }
+   ],
+   "gece": 1,
+   "ic": 1
+  },
+  "aydede/saril": {
+   "arka": "sahne/s11",
+   "karakter": [
+    {
+     "kaynak": "sahne/s11",
+     "i": 0,
+     "salla": 0.012
+    }
+   ],
+   "gece": 1,
+   "ic": 1
+  },
+  "aydede/son": {
+   "arka": "turuncu/sunset",
+   "karakter": [],
+   "gece": 1,
+   "ic": 1,
+   "ay": [
+    225,
+    235,
+    95
+   ],
+   "yildiz": 340,
+   "gok": 375
+  }
+ }
+}

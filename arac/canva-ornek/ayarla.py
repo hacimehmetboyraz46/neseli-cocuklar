@@ -28,5 +28,6 @@ for i, (s, (a, b)) in enumerate(zip(ep["satirlar"], zaman)):
         caps.append([round(t + OFF - 0.05, 2), None, x]); t += (b - a) * len(x) / tl
 for j in range(len(caps)):
     caps[j][1] = caps[j + 1][0] if j + 1 < len(caps) else round(min(toplam, zaman[-1][1] + OFF + 1.0), 2)
+for i, (z, m) in ep.get("kamera", {}).items(): sahneler[int(i)].update(zoom=z, merkez=m)      # bölüm dosyasında satıra özel kamera: {"3":[[1.2,1.8],[[.5,.5],[.9,.2]]]}
 print(json.dumps({"fontlar": ["fonts/b-latin.ttf", "fonts/b-latin-ext.ttf"], "ses": ses, "ses_bas": 0,
                   "sahneler": sahneler, "altyazi": caps}, ensure_ascii=False, indent=1))

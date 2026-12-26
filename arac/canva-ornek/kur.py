@@ -41,4 +41,32 @@ for ad, s in kur["sahneler"].items():
             else: c[a] = b
         y["karakter"].append(c)
     cik["sahneler"][ad] = y
+def gece(ad, s, n):                       # "gece":1 -> gündüz sahnesini geceye çevirir; "ay":[x,y,r], "yildiz": yıldızların inebileceği en alt y, "gunes_sil":[x,y,r]
+    def ton(a, k=1.0):
+        a = a.astype(np.float32) / 255; g = a.mean(2, keepdims=True); a = g + (a - g) * .62
+        return np.clip(a ** 1.25 * np.float32([.98, .62, .46]) * k + np.float32([.055, .025, .015]), 0, 1) * 255
+    p = ad + "_arka.jpg"; a = cv2.resize(cv2.imread(p), (1080, 1920), interpolation=cv2.INTER_CUBIC); y, x = np.mgrid[0:1920, 0:1080] / np.float32(K)
+    if s.get("gok"):                         # gökyüzünü ufka kadar düz gece rengiyle boya
+        h = s["gok"]; m = np.clip((h - y) / 45, 0, 1)[..., None]; u = np.clip(y / h, 0, 1)[..., None]; gk = np.float32([92, 48, 26]) * (1 - u) + np.float32([165, 110, 78]) * u
+        a = ton(a) * (1 - m) + gk * m
+    else: a = ton(a)
+    if "yildiz" in s:
+        r = np.random.RandomState(5)
+        for _ in range(70):
+            X, Y, R = r.rand() * 450, r.rand() ** 1.3 * s["yildiz"], .5 + 1.2 * r.rand() ** 2
+            d = (x - X) ** 2 + (y - Y) ** 2; a += (np.exp(-d / (R * R)) * 230 + np.exp(-d / (R * R * 14)) * 40)[..., None] * np.float32([1, .97, .9]) * (.5 + .5 * r.rand())
+    if "ay" in s:
+        X, Y, R = s["ay"]; d = np.sqrt((x - X) ** 2 + (y - Y) ** 2)
+        a += (np.exp(-(d / (R * 2.6)) ** 2) * 105)[..., None] * np.float32([.75, .92, 1]); ic = np.clip((R - d) * 1.6, 0, 1)[..., None]
+        yz = np.float32([178, 236, 255]) * (1 - .16 * np.clip((d / R) ** 3, 0, 1))[..., None]
+        for q, w, e in ((-.45, -.38, .17), (.52, .42, .13), (.1, -.62, .1), (-.62, .22, .1)): yz -= (np.exp(-(((x - X) / R - q) ** 2 + ((y - Y) / R - w) ** 2) / e ** 2) * 22)[..., None]
+        a = a * (1 - ic) + yz * ic; a = np.clip(a, 0, 255).astype(np.uint8); c = lambda u, v: (int((X + u * R) * K), int((Y + v * R) * K)); koy = (70, 105, 150); L = max(3, int(R * .16))
+        for u in (-.33, .33): cv2.ellipse(a, c(u, -.08), (int(R * .3), int(R * .2)), 0, 15, 165, koy, L, cv2.LINE_AA)      # uyuyan gözler
+        cv2.ellipse(a, c(0, .2), (int(R * .55), int(R * .45)), 0, 25, 155, koy, L, cv2.LINE_AA)
+        for u in (-.6, .6): a = np.clip(a.astype(np.float32) + (np.exp(-(((x - X) / R - u) ** 2 + ((y - Y) / R - .2) ** 2) / .025) * 1)[..., None] * np.float32([-40, -45, 0]), 0, 255).astype(np.uint8)
+    cv2.imwrite(p, np.clip(a, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
+    for q in [f"{ad}_k{i}.png" for i in range(n)] + ([ad + "_on.png"] if "on" in s else []):
+        im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], 1.22 if "_k" in q else 1).astype(np.uint8); cv2.imwrite(q, im)
+for ad, s in kur["sahneler"].items():
+    if s.get("gece"): gece(ad, s, len(s["karakter"]))
 json.dump(cik, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)

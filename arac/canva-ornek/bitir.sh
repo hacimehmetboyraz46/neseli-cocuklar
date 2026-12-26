@@ -4,9 +4,10 @@
 # bash bitir.sh <ad> sahne1,... ../../videolar/NN-Ad.mp4  -> tam video (~2,5 dk; arka planda çalıştır)
 set -e
 A=$1; D=$HOME/nv-cikti/$A; PY=$HOME/oyun/seg/bin/python; cd "$(dirname "$0")"
+STIL=$(python3 -c "import json;print(json.load(open('../../bolumler/$A.json')).get('stil','neseli'))")
 T=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $D/ses.wav | awk '{printf "%.2f",$1+2}')
 if [ ! -s $D/ses-muzik.wav ] || [ $D/ses.wav -nt $D/ses-muzik.wav ]; then
-  python3 ../muzik.py neseli $(awk "BEGIN{print $T+.5}") $D/m.wav >/dev/null
+  python3 ../muzik.py $STIL $(awk "BEGIN{print $T+.5}") $D/m.wav >/dev/null
   ffmpeg -nostdin -y -v error -i $D/ses.wav -i $D/m.wav -filter_complex "[0]aresample=44100,adelay=800:all=1,apad[a];[1]volume=0.12[b];[a][b]amix=inputs=2:duration=shortest:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=.89" -ar 44100 -t $T $D/ses-muzik.wav
 fi
 S=$(echo $2 | tr , '\n' | sed "s#^#$A/#" | paste -sd,)

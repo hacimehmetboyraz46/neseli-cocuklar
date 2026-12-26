@@ -1,0 +1,92 @@
+{
+ "ad": "aydede",
+ "tur": "hikaye",
+ "baslik": "Ay Dede",
+ "stil": "ninni",
+ "muzik_ses": 0.12,
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Gökyüzü karardı. Ay Dede gülümsüyor.",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "pamuk",
+   "metin": "İyi geceler, Ay Dede!",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bahçedeki çiçekler uyudu.",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kuşlar yuvasında uyudu.",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Artık sessiz olalım.",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "fistik",
+   "metin": "Benim de uykum geldi.",
+   "bosluk": 0.9
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Haydi, gözlerimizi kapatalım.",
+   "bosluk": 1.2
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Derin bir nefes alalım. Yavaşça verelim.",
+   "bosluk": 2
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Pamuk ile Fıstık sarıldı, tatlı bir uykuya daldı.",
+   "bosluk": 1.1
+  },
+  {
+   "kim": "anlatici",
+   "metin": "İyi geceler, çocuklar. Tatlı rüyalar."
+  }
+ ],
+ "kamera": {
+  "3": [
+   [
+    1.25,
+    2.1
+   ],
+   [
+    [
+     0.55,
+     0.4
+    ],
+    [
+     0.86,
+     0.16
+    ]
+   ]
+  ],
+  "2": [
+   [
+    1.35,
+    1.2
+   ],
+   [
+    [
+     0.45,
+     0.75
+    ],
+    [
+     0.5,
+     0.62
+    ]
+   ]
+  ]
+ }
+}
