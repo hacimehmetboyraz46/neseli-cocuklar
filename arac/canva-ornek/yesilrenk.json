@@ -8,7 +8,7 @@
  "sahneler": [
   {
    "resim": "yesilrenk/merhaba.png",
-   "bitis": 4.97,
+   "bitis": 5.29,
    "zoom": [
     1.0,
     1.12
@@ -26,7 +26,7 @@
   },
   {
    "resim": "yesilrenk/nerede.png",
-   "bitis": 7.41,
+   "bitis": 7.15,
    "zoom": [
     1.05,
     1.16
@@ -44,7 +44,7 @@
   },
   {
    "resim": "yesilrenk/yaprak.png",
-   "bitis": 9.72,
+   "bitis": 9.62,
    "zoom": [
     1.14,
     1.02
@@ -62,7 +62,7 @@
   },
   {
    "resim": "yesilrenk/canta.png",
-   "bitis": 12.04,
+   "bitis": 11.93,
    "zoom": [
     1.05,
     1.7
@@ -80,7 +80,7 @@
   },
   {
    "resim": "yesilrenk/cimen.png",
-   "bitis": 16.25,
+   "bitis": 16.4,
    "zoom": [
     1.0,
     1.7
@@ -98,7 +98,7 @@
   },
   {
    "resim": "yesilrenk/havlu.png",
-   "bitis": 19.8,
+   "bitis": 20.22,
    "zoom": [
     1.1,
     1.9
@@ -116,7 +116,7 @@
   },
   {
    "resim": "yesilrenk/havuc.png",
-   "bitis": 24.36,
+   "bitis": 24.83,
    "zoom": [
     1.14,
     1.02
@@ -134,7 +134,7 @@
   },
   {
    "resim": "yesilrenk/havuc.png",
-   "bitis": 28.15,
+   "bitis": 28.54,
    "zoom": [
     1.1,
     1.6
@@ -152,7 +152,7 @@
   },
   {
    "resim": "yesilrenk/sen.png",
-   "bitis": 32.3,
+   "bitis": 32.91,
    "zoom": [
     1.0,
     1.12
@@ -170,7 +170,7 @@
   },
   {
    "resim": "yesilrenk/son.png",
-   "bitis": 37.37,
+   "bitis": 37.98,
    "zoom": [
     1.05,
     1.16
@@ -195,82 +195,82 @@
   ],
   [
    1.61,
-   4.97,
+   5.29,
    "Bugün yeşil rengi arıyoruz."
   ],
   [
-   4.97,
-   7.41,
+   5.29,
+   7.15,
    "Yeşil nerede?"
   ],
   [
-   7.41,
-   9.72,
+   7.15,
+   9.62,
    "Yapraklar yeşil!"
   ],
   [
-   9.72,
-   12.04,
+   9.62,
+   11.93,
    "Benim çantam da yeşil!"
   ],
   [
-   12.04,
-   14.53,
+   11.93,
+   14.42,
    "Çimenler ne renk?"
   ],
   [
-   14.53,
-   16.25,
+   14.42,
+   16.4,
    "Yeşil!"
   ],
   [
-   16.25,
-   18.46,
+   16.4,
+   18.61,
    "Fıstık'ın havlusu ne renk?"
   ],
   [
-   18.46,
-   19.8,
+   18.61,
+   20.22,
    "Yeşil!"
   ],
   [
-   19.8,
-   22.09,
+   20.22,
+   22.36,
    "Peki, bu havuç"
   ],
   [
-   22.09,
-   24.36,
+   22.36,
+   24.83,
    "yeşil mi?"
   ],
   [
-   24.36,
-   25.67,
+   24.83,
+   26.13,
    "Havuç turuncu ama"
   ],
   [
-   25.67,
-   28.15,
+   26.13,
+   28.54,
    "yaprakları yeşil!"
   ],
   [
-   28.15,
-   29.87,
+   28.54,
+   30.26,
    "Sen de etrafına bak."
   ],
   [
-   29.87,
-   32.3,
+   30.26,
+   32.91,
    "Yeşil bir şey bul!"
   ],
   [
-   32.3,
-   33.57,
+   32.91,
+   34.18,
    "Aferin sana!"
   ],
   [
-   33.57,
-   37.16,
+   34.18,
+   37.77,
    "Yeşili çok iyi öğrendin!"
   ]
  ]
