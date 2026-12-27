@@ -113,7 +113,7 @@ def ustune(f, t, n, sh):
             a, b, c, d = r.rand(4); T_ = t * (1.3 + .5 * d) + a * 7; u = T_ % 1; k = int(T_); x = (b + k * .618) % 1 * W; y = (.72 + .27 * ((c + k * .414) % 1)) * H; R = 8 + 30 * u
             if u < .8: cv2.ellipse(q, (int(x), int(y)), (int(R), int(R * .35)), 0, 0, 360, (255, 245, 230), 2, cv2.LINE_AA)
             if u < .3: cv2.circle(q, (int(x - 14 * u * 3), int(y - 30 * u * 2)), 4, (255, 248, 236), -1, cv2.LINE_AA); cv2.circle(q, (int(x + 14 * u * 3), int(y - 34 * u * 2)), 4, (255, 248, 236), -1, cv2.LINE_AA)
-        f[:] = cv2.addWeighted(q, .6, f, .4, 0); return
+        f[:] = cv2.addWeighted(q, .78, f, .22, 0); return
     r = np.random.RandomState(7 + n); 
     for _ in range(16):                  # ışık tozları
         x, y, v, b = r.rand(4); X = (x + .03 * math.sin(t * (.5 + v) + b * 9)) * W; Y = ((y - t * (.012 + .02 * v)) % 1) * H

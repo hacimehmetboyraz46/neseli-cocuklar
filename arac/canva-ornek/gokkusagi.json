@@ -1,0 +1,290 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/gokkusagi/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "gokkusagi/oyun.png",
+   "bitis": 4.58,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/damla.png",
+   "bitis": 8.22,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/yagmur.png",
+   "bitis": 13.29,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/kos.png",
+   "bitis": 15.48,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/ev.png",
+   "bitis": 19.13,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/uzgun.png",
+   "bitis": 22.14,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/cicek.png",
+   "bitis": 25.87,
+   "zoom": [
+    1.35,
+    1.6
+   ],
+   "merkez": [
+    [
+     0.7,
+     0.85
+    ],
+    [
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/gunes.png",
+   "bitis": 29.57,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/bak.png",
+   "bitis": 32.39,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/renkler.png",
+   "bitis": 36.23,
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  {
+   "resim": "gokkusagi/son.png",
+   "bitis": 41.02,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.86,
+   2.11,
+   "Pamuk ile Fıstık"
+  ],
+  [
+   2.11,
+   4.58,
+   "bahçede oynuyordu."
+  ],
+  [
+   4.58,
+   8.22,
+   "Burnuma bir damla düştü!"
+  ],
+  [
+   8.22,
+   9.6,
+   "Şıp, şıp, şıp!"
+  ],
+  [
+   9.6,
+   13.29,
+   "Yağmur başladı."
+  ],
+  [
+   13.29,
+   15.48,
+   "Haydi, eve koşalım!"
+  ],
+  [
+   15.48,
+   19.13,
+   "Evde oturup beklediler."
+  ],
+  [
+   19.13,
+   22.14,
+   "Oyunumuz yarım kaldı."
+  ],
+  [
+   22.14,
+   22.67,
+   "Üzülme!"
+  ],
+  [
+   22.67,
+   25.87,
+   "Yağmur çiçekleri suluyor."
+  ],
+  [
+   25.87,
+   29.57,
+   "Biraz sonra güneş açtı."
+  ],
+  [
+   29.57,
+   32.39,
+   "Bak, gökkuşağı!"
+  ],
+  [
+   32.39,
+   34.11,
+   "Kırmızı, turuncu, sarı,"
+  ],
+  [
+   34.11,
+   36.23,
+   "yeşil, mavi, mor!"
+  ],
+  [
+   36.23,
+   37.5,
+   "Güneş ile yağmur"
+  ],
+  [
+   37.5,
+   40.47,
+   "buluştu, gökkuşağı oldu!"
+  ]
+ ]
+}

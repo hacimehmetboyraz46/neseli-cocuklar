@@ -1,0 +1,277 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/yesilrenk/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "yesilrenk/merhaba.png",
+   "bitis": 4.97,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/nerede.png",
+   "bitis": 7.41,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/yaprak.png",
+   "bitis": 9.72,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/canta.png",
+   "bitis": 12.04,
+   "zoom": [
+    1.05,
+    1.7
+   ],
+   "merkez": [
+    [
+     0.4,
+     0.55
+    ],
+    [
+     0.26,
+     0.62
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/cimen.png",
+   "bitis": 16.25,
+   "zoom": [
+    1.0,
+    1.7
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/havlu.png",
+   "bitis": 19.8,
+   "zoom": [
+    1.1,
+    1.9
+   ],
+   "merkez": [
+    [
+     0.6,
+     0.55
+    ],
+    [
+     0.68,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/havuc.png",
+   "bitis": 24.36,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/havuc.png",
+   "bitis": 28.15,
+   "zoom": [
+    1.1,
+    1.6
+   ],
+   "merkez": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.85,
+     0.25
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/sen.png",
+   "bitis": 32.3,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "yesilrenk/son.png",
+   "bitis": 37.37,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   1.61,
+   "Merhaba!"
+  ],
+  [
+   1.61,
+   4.97,
+   "Bugün yeşil rengi arıyoruz."
+  ],
+  [
+   4.97,
+   7.41,
+   "Yeşil nerede?"
+  ],
+  [
+   7.41,
+   9.72,
+   "Yapraklar yeşil!"
+  ],
+  [
+   9.72,
+   12.04,
+   "Benim çantam da yeşil!"
+  ],
+  [
+   12.04,
+   14.53,
+   "Çimenler ne renk?"
+  ],
+  [
+   14.53,
+   16.25,
+   "Yeşil!"
+  ],
+  [
+   16.25,
+   18.46,
+   "Fıstık'ın havlusu ne renk?"
+  ],
+  [
+   18.46,
+   19.8,
+   "Yeşil!"
+  ],
+  [
+   19.8,
+   22.09,
+   "Peki, bu havuç"
+  ],
+  [
+   22.09,
+   24.36,
+   "yeşil mi?"
+  ],
+  [
+   24.36,
+   25.67,
+   "Havuç turuncu ama"
+  ],
+  [
+   25.67,
+   28.15,
+   "yaprakları yeşil!"
+  ],
+  [
+   28.15,
+   29.87,
+   "Sen de etrafına bak."
+  ],
+  [
+   29.87,
+   32.3,
+   "Yeşil bir şey bul!"
+  ],
+  [
+   32.3,
+   33.57,
+   "Aferin sana!"
+  ],
+  [
+   33.57,
+   37.16,
+   "Yeşili çok iyi öğrendin!"
+  ]
+ ]
+}
