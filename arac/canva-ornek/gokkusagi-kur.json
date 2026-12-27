@@ -1,0 +1,210 @@
+{
+ "satir": {
+  "0": {
+   "tempo": 1.6
+  },
+  "1": {
+   "zipla": {
+    "fistik": 0.5
+   },
+   "bit": 0.9
+  },
+  "2": {},
+  "3": {
+   "zipla": {
+    "pamuk": 1
+   },
+   "tempo": 4.5
+  },
+  "4": {},
+  "5": {},
+  "6": {},
+  "7": {},
+  "8": {
+   "zipla": {
+    "fistik": 0.7
+   },
+   "bit": 1.4
+  },
+  "9": {
+   "tempo": 2.5
+  },
+  "10": {
+   "zipla": {
+    "pamuk": 0.8,
+    "fistik": 0.8
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "gokkusagi/oyun": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.25,
+    0.1
+   ]
+  },
+  "gokkusagi/damla": {
+   "arka": "el-yikama/e6",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e6",
+     "i": 0
+    }
+   ],
+   "yagmur": 0.25
+  },
+  "gokkusagi/yagmur": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ],
+   "yagmur": 1
+  },
+  "gokkusagi/kos": {
+   "arka": "turuncu/t3",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0,
+     "yukseklik": 40
+    }
+   ],
+   "yagmur": 1
+  },
+  "gokkusagi/ev": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "sahne/s9",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "bulutlu": 1
+  },
+  "gokkusagi/uzgun": {
+   "arka": "sahne/s5",
+   "karakter": [
+    {
+     "kaynak": "sahne/s5",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "bulutlu": 1
+  },
+  "gokkusagi/cicek": {
+   "arka": "el-yikama/e1",
+   "karakter": [],
+   "yagmur": 0.8
+  },
+  "gokkusagi/gunes": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0,
+     "salla": 0.015
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1,
+     "salla": 0.015
+    }
+   ],
+   "gunduz": 1,
+   "gok": 372,
+   "kelebek": [
+    0.6,
+    0.2
+   ]
+  },
+  "gokkusagi/bak": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0,
+     "salla": 0.03,
+     "yukseklik": 22
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1,
+     "salla": 0.03,
+     "yukseklik": 22
+    }
+   ],
+   "gunduz": 1,
+   "gok": 372,
+   "gokkusagi": [
+    225,
+    395,
+    222,
+    70
+   ],
+   "kelebek": [
+    0.5,
+    0.5
+   ]
+  },
+  "gokkusagi/renkler": {
+   "arka": "turuncu/sunset",
+   "karakter": [],
+   "gunduz": 1,
+   "gok": 372,
+   "gokkusagi": [
+    225,
+    395,
+    222,
+    70
+   ],
+   "kelebek": [
+    0.5,
+    0.5
+   ]
+  },
+  "gokkusagi/son": {
+   "arka": "el-yikama/e4",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ],
+   "gokkusagi": [
+    225,
+    330,
+    240,
+    80
+   ],
+   "kelebek": [
+    0.3,
+    0.08
+   ]
+  }
+ }
+}

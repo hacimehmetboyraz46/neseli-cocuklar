@@ -1,0 +1,86 @@
+{
+ "ad": "gokkusagi",
+ "tur": "masal",
+ "baslik": "Gökkuşağı",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Pamuk ile Fıstık bahçede oynuyordu."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Burnuma bir damla düştü!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şıp, şıp, şıp! Yağmur başladı."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, eve koşalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Evde oturup beklediler."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Oyunumuz yarım kaldı."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Üzülme! Yağmur çiçekleri suluyor."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Biraz sonra güneş açtı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Bak, gökkuşağı!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Kırmızı, turuncu, sarı, yeşil, mavi, mor!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Güneş ile yağmur buluştu, gökkuşağı oldu!"
+  }
+ ],
+ "kamera": {
+  "6": [
+   [
+    1.35,
+    1.6
+   ],
+   [
+    [
+     0.7,
+     0.85
+    ],
+    [
+     0.5,
+     0.95
+    ]
+   ]
+  ],
+  "9": [
+   [
+    1.0,
+    1.25
+   ],
+   [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.5,
+     0.25
+    ]
+   ]
+  ]
+ }
+}

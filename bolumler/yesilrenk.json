@@ -1,0 +1,114 @@
+{
+ "ad": "yesilrenk",
+ "tur": "renk",
+ "baslik": "Yeşil Renk",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Merhaba! Bugün yeşil rengi arıyoruz."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Yeşil nerede?"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Yapraklar yeşil!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Benim çantam da yeşil!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Çimenler ne renk? Yeşil!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Fıstık'ın havlusu ne renk? Yeşil!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Peki, bu havuç yeşil mi?"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Havuç turuncu ama yaprakları yeşil!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Sen de etrafına bak. Yeşil bir şey bul!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Aferin sana! Yeşili çok iyi öğrendin!"
+  }
+ ],
+ "kamera": {
+  "3": [
+   [
+    1.05,
+    1.7
+   ],
+   [
+    [
+     0.4,
+     0.55
+    ],
+    [
+     0.26,
+     0.62
+    ]
+   ]
+  ],
+  "4": [
+   [
+    1.0,
+    1.7
+   ],
+   [
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.5,
+     0.95
+    ]
+   ]
+  ],
+  "5": [
+   [
+    1.1,
+    1.9
+   ],
+   [
+    [
+     0.6,
+     0.55
+    ],
+    [
+     0.68,
+     0.6
+    ]
+   ]
+  ],
+  "7": [
+   [
+    1.1,
+    1.6
+   ],
+   [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.85,
+     0.25
+    ]
+   ]
+  ]
+ }
+}

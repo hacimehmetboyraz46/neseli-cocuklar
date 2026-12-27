@@ -78,6 +78,10 @@ def gunduz(ad, s, n):                     # "gunduz":1 -> gün batımı tepesini
         g = g * (1 - b) + (np.float32([255, 254, 252]) - t * np.float32([10, 24, 36])) * b
     m = np.clip((h - y) / 30, 0, 1)[..., None]; cv2.imwrite(p, np.clip(a * (1 - m) + g * m, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
     for i in range(n): q = f"{ad}_k{i}.png"; im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], (1.3, 1.16, 1.14)).astype(np.uint8); cv2.imwrite(q, im)
+def yagmurlu(ad, s, n):                   # "yagmur":1 (ya da evin içi için damlasız "bulutlu":1) -> sahneyi serin, bulutlu bir havaya çevirir (damlaları canli.py çizer)
+    def ton(a, k): a = a.astype(np.float32); g = a.mean(2, keepdims=True); return np.clip((g + (a - g) * k[0]) * np.float32(k[1]), 0, 255)
+    p = ad + "_arka.jpg"; cv2.imwrite(p, ton(cv2.imread(p), (.5, (.92, .78, .70))).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
+    for i in range(n): q = f"{ad}_k{i}.png"; im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], (.78, (.98, .88, .83))).astype(np.uint8); cv2.imwrite(q, im)
 def gokkusagi(ad, s):                     # "gokkusagi":[x,y,dış yarıçap,kalınlık] -> karakterlerin arkasına yumuşak gökkuşağı
     p = ad + "_arka.jpg"; a = cv2.resize(cv2.imread(p), (1080, 1920), interpolation=cv2.INTER_CUBIC).astype(np.float32); y, x = np.mgrid[0:1920, 0:1080] / np.float32(K); X, Y, R, L = s["gokkusagi"]
     v = (R - np.sqrt((x - X) ** 2 + (y - Y) ** 2)) / L * 6; RN = np.float32([[60, 60, 240], [40, 150, 255], [70, 225, 255], [90, 205, 100], [240, 170, 70], [215, 95, 150], [215, 95, 150]])
@@ -86,6 +90,7 @@ def gokkusagi(ad, s):                     # "gokkusagi":[x,y,dış yarıçap,kal
     cv2.imwrite(p, np.clip(a * (1 - al) + (c * .9 + 25) * al, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
 for ad, s in kur["sahneler"].items():
     if s.get("gunduz"): gunduz(ad, s, len(s["karakter"]))
+    if s.get("yagmur") or s.get("bulutlu"): yagmurlu(ad, s, len(s["karakter"]))
     if "gokkusagi" in s: gokkusagi(ad, s)
     if s.get("gece"): gece(ad, s, len(s["karakter"]))
 json.dump(cik, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)

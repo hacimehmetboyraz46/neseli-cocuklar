@@ -1,0 +1,181 @@
+{
+ "satir": {
+  "0": {
+   "zipla": {
+    "pamuk": 0.6
+   },
+   "bit": 1.5
+  },
+  "1": {},
+  "2": {},
+  "3": {
+   "zipla": {
+    "fistik": 0.5
+   },
+   "bit": 1.5
+  },
+  "4": {},
+  "5": {},
+  "6": {},
+  "7": {
+   "zipla": {
+    "pamuk": 0.4
+   },
+   "bit": 1.5
+  },
+  "8": {},
+  "9": {
+   "zipla": {
+    "pamuk": 1,
+    "fistik": 1
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "yesilrenk/merhaba": {
+   "arka": "el-yikama/e4",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e11",
+     "i": 0
+    }
+   ],
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.07
+   ]
+  },
+  "yesilrenk/nerede": {
+   "arka": "turuncu/t1",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.9,
+     "dx": 45,
+     "dy": 90
+    }
+   ],
+   "kelebek": [
+    0.3,
+    0.12
+   ],
+   "kenar": 1
+  },
+  "yesilrenk/yaprak": {
+   "arka": "turuncu/t4",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t4",
+     "i": 0,
+     "salla": 0.03
+    },
+    {
+     "kaynak": "turuncu/t4",
+     "i": 1,
+     "salla": 0.008,
+     "don": [],
+     "ses": 0
+    }
+   ],
+   "kelebek": [
+    0.35,
+    0.14
+   ]
+  },
+  "yesilrenk/canta": {
+   "arka": "el-yikama/e6",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e6",
+     "i": 0
+    }
+   ],
+   "kelebek": [
+    0.2,
+    0.1
+   ]
+  },
+  "yesilrenk/cimen": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0,
+     "salla": 0.02
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1,
+     "salla": 0.02
+    }
+   ],
+   "gunduz": 1,
+   "gok": 372,
+   "kelebek": [
+    0.6,
+    0.2
+   ]
+  },
+  "yesilrenk/havlu": {
+   "arka": "el-yikama/e10",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e10",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e10",
+     "i": 1
+    }
+   ],
+   "ic": 1
+  },
+  "yesilrenk/havuc": {
+   "arka": "turuncu/t5",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t5",
+     "i": 0
+    }
+   ],
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.08
+   ]
+  },
+  "yesilrenk/sen": {
+   "arka": "turuncu/t3",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0
+    }
+   ],
+   "kelebek": [
+    0.72,
+    0.1
+   ]
+  },
+  "yesilrenk/son": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.25,
+    0.1
+   ]
+  }
+ }
+}

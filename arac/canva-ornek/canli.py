@@ -104,6 +104,16 @@ def kare(i):
     if t < .25: f = (f * (t / .25)).astype(np.uint8)
     return f
 def ustune(f, t, n, sh):
+    if sh.get("yagmur"):                 # yağmur damlaları ve yerde halkalar ("yagmur": yoğunluk, 1 = normal)
+        r = np.random.RandomState(300 + n); q = f.copy(); m = sh["yagmur"]
+        for _ in range(int(85 * m)):
+            a, b, c, d = r.rand(4); v = 1.1 + .9 * d; T_ = t * v + a * 5; u = T_ % 1.15; x = ((b + int(T_ / 1.15) * .377) % 1.1) * W - 40 * u; y = (u - .08) * H; L_ = 34 + 46 * d
+            cv2.line(q, (int(x), int(y)), (int(x - L_ * .09), int(y + L_)), (255, 240, 222), 2 + int(3 * d), cv2.LINE_AA)
+        for _ in range(int(22 * m)):
+            a, b, c, d = r.rand(4); T_ = t * (1.3 + .5 * d) + a * 7; u = T_ % 1; k = int(T_); x = (b + k * .618) % 1 * W; y = (.72 + .27 * ((c + k * .414) % 1)) * H; R = 8 + 30 * u
+            if u < .8: cv2.ellipse(q, (int(x), int(y)), (int(R), int(R * .35)), 0, 0, 360, (255, 245, 230), 2, cv2.LINE_AA)
+            if u < .3: cv2.circle(q, (int(x - 14 * u * 3), int(y - 30 * u * 2)), 4, (255, 248, 236), -1, cv2.LINE_AA); cv2.circle(q, (int(x + 14 * u * 3), int(y - 34 * u * 2)), 4, (255, 248, 236), -1, cv2.LINE_AA)
+        f[:] = cv2.addWeighted(q, .6, f, .4, 0); return
     r = np.random.RandomState(7 + n); 
     for _ in range(16):                  # ışık tozları
         x, y, v, b = r.rand(4); X = (x + .03 * math.sin(t * (.5 + v) + b * 9)) * W; Y = ((y - t * (.012 + .02 * v)) % 1) * H
@@ -128,7 +138,7 @@ def arkada(f, t, n, sh):                 # karakterlerin arkasında: kuş, yapra
             X, Y = (.95 - (t * .035 + j * .06) % 1.2) * W, (.17 + .025 * (j % 3) + .006 * math.sin(t + j)) * H; k = 15 * math.sin(t * 7 + j * 1.3)
             cv2.polylines(f, [np.int32([[X-30, Y-k], [X-14, Y-9-k*.3], [X, Y], [X+14, Y-9-k*.3], [X+30, Y-k]])], False, (30, 35, 70), 4, cv2.LINE_AA)
         return
-    if sh.get("ic"): return
+    if sh.get("ic") or sh.get("yagmur"): return
     for j in range(5):                   # düşen yapraklar
         a, b, c = r.rand(3); u = (t * (.055 + .03 * a) + b) % 1.15 - .07; X = (c + .06 * math.sin(t * 1.1 + a * 9)) * W; Y = u * H
         cv2.ellipse(f, (int(X), int(Y)), (15, max(2, int(8 * abs(math.sin(t * 1.9 + b * 6))))), math.degrees(t * .9 + a * 7) % 360, 0, 360, [(40, 150, 240), (60, 180, 120), (30, 110, 225)][j % 3], -1, cv2.LINE_AA)
