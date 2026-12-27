@@ -8,7 +8,7 @@
  "sahneler": [
   {
    "resim": "gokkusagi/oyun.png",
-   "bitis": 4.58,
+   "bitis": 4.6,
    "zoom": [
     1.0,
     1.12
@@ -26,7 +26,7 @@
   },
   {
    "resim": "gokkusagi/damla.png",
-   "bitis": 8.22,
+   "bitis": 7.98,
    "zoom": [
     1.05,
     1.16
@@ -44,7 +44,7 @@
   },
   {
    "resim": "gokkusagi/yagmur.png",
-   "bitis": 13.29,
+   "bitis": 11.93,
    "zoom": [
     1.14,
     1.02
@@ -62,7 +62,7 @@
   },
   {
    "resim": "gokkusagi/kos.png",
-   "bitis": 15.48,
+   "bitis": 14.15,
    "zoom": [
     1.04,
     1.15
@@ -80,7 +80,7 @@
   },
   {
    "resim": "gokkusagi/ev.png",
-   "bitis": 19.13,
+   "bitis": 16.8,
    "zoom": [
     1.0,
     1.12
@@ -98,7 +98,7 @@
   },
   {
    "resim": "gokkusagi/uzgun.png",
-   "bitis": 22.14,
+   "bitis": 19.81,
    "zoom": [
     1.05,
     1.16
@@ -116,25 +116,25 @@
   },
   {
    "resim": "gokkusagi/cicek.png",
-   "bitis": 25.87,
+   "bitis": 23.35,
    "zoom": [
-    1.35,
-    1.6
+    1.5,
+    1.8
    ],
    "merkez": [
     [
-     0.7,
-     0.85
+     0.8,
+     0.2
     ],
     [
-     0.5,
-     0.95
+     0.9,
+     0.22
     ]
    ]
   },
   {
    "resim": "gokkusagi/gunes.png",
-   "bitis": 29.57,
+   "bitis": 26.14,
    "zoom": [
     1.04,
     1.15
@@ -152,7 +152,7 @@
   },
   {
    "resim": "gokkusagi/bak.png",
-   "bitis": 32.39,
+   "bitis": 30.1,
    "zoom": [
     1.0,
     1.12
@@ -170,7 +170,7 @@
   },
   {
    "resim": "gokkusagi/renkler.png",
-   "bitis": 36.23,
+   "bitis": 34.26,
    "zoom": [
     1.0,
     1.25
@@ -188,7 +188,7 @@
   },
   {
    "resim": "gokkusagi/son.png",
-   "bitis": 41.02,
+   "bitis": 38.85,
    "zoom": [
     1.14,
     1.02
@@ -207,83 +207,88 @@
  ],
  "altyazi": [
   [
-   0.86,
-   2.11,
+   0.85,
+   2.1,
    "Pamuk ile Fıstık"
   ],
   [
-   2.11,
-   4.58,
+   2.1,
+   4.6,
    "bahçede oynuyordu."
   ],
   [
-   4.58,
-   8.22,
+   4.6,
+   7.98,
    "Burnuma bir damla düştü!"
   ],
   [
-   8.22,
-   9.6,
+   7.98,
+   9.36,
    "Şıp, şıp, şıp!"
   ],
   [
-   9.6,
-   13.29,
+   9.36,
+   11.93,
    "Yağmur başladı."
   ],
   [
-   13.29,
-   15.48,
+   11.93,
+   14.15,
    "Haydi, eve koşalım!"
   ],
   [
-   15.48,
-   19.13,
+   14.15,
+   16.8,
    "Evde oturup beklediler."
   ],
   [
-   19.13,
-   22.14,
+   16.8,
+   19.81,
    "Oyunumuz yarım kaldı."
   ],
   [
-   22.14,
-   22.67,
+   19.81,
+   20.34,
    "Üzülme!"
   ],
   [
-   22.67,
-   25.87,
+   20.34,
+   23.35,
    "Yağmur çiçekleri suluyor."
   ],
   [
-   25.87,
-   29.57,
+   23.35,
+   26.14,
    "Biraz sonra güneş açtı."
   ],
   [
-   29.57,
-   32.39,
-   "Bak, gökkuşağı!"
+   26.14,
+   27.78,
+   "Bak, gökyüzünde bir"
   ],
   [
-   32.39,
-   34.11,
+   27.78,
+   30.1,
+   "gökkuşağı var!"
+  ],
+  [
+   30.1,
+   31.86,
    "Kırmızı, turuncu, sarı,"
   ],
   [
-   34.11,
-   36.23,
+   31.86,
+   34.26,
    "yeşil, mavi, mor!"
   ],
   [
-   36.23,
-   37.5,
+   34.26,
+   35.53,
    "Güneş ile yağmur"
   ],
   [
-   37.5,
-   40.47,
+   35.53,
+   38.5,
    "buluştu, gökkuşağı oldu!"
   ]
  ]
