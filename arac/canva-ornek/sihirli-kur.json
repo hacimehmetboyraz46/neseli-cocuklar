@@ -1,0 +1,154 @@
+{
+ "satir": {
+  "0": {
+   "tempo": 3
+  },
+  "1": {
+   "zipla": {
+    "pamuk": 0.5
+   },
+   "bit": 1.2
+  },
+  "2": {
+   "zipla": {
+    "fistik": 0.5
+   },
+   "bit": 1.5
+  },
+  "3": {
+   "zipla": {
+    "fistik": 0.7
+   },
+   "bit": 2
+  },
+  "4": {},
+  "5": {
+   "tempo": 1.6
+  },
+  "6": {},
+  "7": {
+   "tempo": 2
+  },
+  "8": {
+   "zipla": {
+    "pamuk": 0.8,
+    "fistik": 0.8
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "sihirli/rica": {
+   "arka": "turuncu/t1",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.9,
+     "dx": 45,
+     "dy": 90
+    }
+   ],
+   "kelebek": [
+    0.3,
+    0.12
+   ],
+   "kenar": 1
+  },
+  "sihirli/al": {
+   "arka": "turuncu/t5",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t5",
+     "i": 0
+    }
+   ],
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.08
+   ]
+  },
+  "sihirli/tesekkur": {
+   "arka": "turuncu/t2",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t2",
+     "i": 0
+    }
+   ],
+   "kelebek": [
+    0.75,
+    0.1
+   ]
+  },
+  "sihirli/izinsiz": {
+   "arka": "sahne/s8",
+   "karakter": [
+    {
+     "kaynak": "sahne/s8",
+     "i": 0
+    }
+   ],
+   "ic": 1
+  },
+  "sihirli/benim": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e4",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "sihirli/ozur": {
+   "arka": "sahne/s5",
+   "karakter": [
+    {
+     "kaynak": "sahne/s5",
+     "i": 0
+    }
+   ],
+   "ic": 1
+  },
+  "sihirli/birlikte": {
+   "arka": "sahne/s9",
+   "karakter": [
+    {
+     "kaynak": "sahne/s9",
+     "i": 0
+    }
+   ],
+   "ic": 1
+  },
+  "sihirli/saril": {
+   "arka": "sahne/s11",
+   "karakter": [
+    {
+     "kaynak": "sahne/s11",
+     "i": 0
+    }
+   ],
+   "ic": 1
+  },
+  "sihirli/son": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.3,
+    0.08
+   ]
+  }
+ }
+}

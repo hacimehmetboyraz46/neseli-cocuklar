@@ -21,6 +21,7 @@ Her gün 18.00'de bir video. Ocak ayından itibaren her günün bir dizisi var:
 
 - Sıra `yukleme-2.json` dosyasında; bu videoları kanal sahibi YouTube Studio'dan yükler. Yükleme sayfası: `python3 arac/yukleme-sayfasi.py cikti/index.html`.
 - Konu ağırlığı: mini masal, hayvan ve şarkı. 1 Ocak: Pamuk Bir Tohum Ekti. Akşam 2 Ocak: Haydi, Hareket Edelim.
+- Süre: Shorts 20-35 sn, olay ilk cümlede başlasın (57 sn'lik videolar yarıda bırakılıyor).
 - Yeni bölüm sırası: `bolumler/x.json` -> `ses_yerel.py` -> `ses_denetle.py` -> `x-kur.json` + `kur.py` -> `bitir.sh`.
 - 2 Ocak 12.00: Renkler Şarkısı. 3 Ocak 18.00: Ay Dede. `kur.py` sahne seçenekleri: `gece` (+`ay`, `yildiz`, `gok`), `gunduz` (+`gok`), `gokkusagi`; bölüm dosyasında `kamera` ile satıra özel yakınlaşma.
 - 3 Ocak 12.00: Gökkuşağı. 4 Ocak 18.00: Yeşil Renk. Yeni sahne seçenekleri: `yagmur` (yoğunluk; damla ve su halkaları), `bulutlu` (kapalı hava, damlasız).

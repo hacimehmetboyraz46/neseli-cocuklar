@@ -1,0 +1,44 @@
+{
+ "ad": "sihirli",
+ "tur": "masal",
+ "baslik": "Sihirli Sözcükler",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "fistik",
+   "metin": "Pamuk, lütfen bana havuç verir misin?"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Tabii! Al bakalım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Teşekkür ederim, Pamuk!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Ama Fıstık, Pamuk'un arabasını izinsiz aldı."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "O benim arabamdı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Özür dilerim, Pamuk."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Önemli değil, birlikte oynayalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Lütfen, teşekkür ederim, özür dilerim."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "İşte, sihirli sözcükler bunlar!"
+  }
+ ]
+}

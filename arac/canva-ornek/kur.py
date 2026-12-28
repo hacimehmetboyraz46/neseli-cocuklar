@@ -25,6 +25,7 @@ for ad, s in kur["sahneler"].items():
             if g in c: c[g] *= o
         if "agiz" in c: c["agiz"] = P(*c["agiz"][:2]) + [v * o for v in c["agiz"][2:]]
         c["goz"] = [P(*g[:2]) + [v * o for v in g[2:]] for g in c.get("goz", [])]
+        if "kanat" in c: c["kanat"] = [P(c["kanat"][0], 0)[0], c["kanat"][1], c["kanat"][2] * o]
         for d in c.get("don", []): d["m"] = P(*d["m"]); d["mil"] = P(*d["mil"]); d["r"] *= o; d["aci"] *= -1 if ay else 1
         if k.get("goz_kapali"):                 # gözleri kapat: gözü çevredeki tüyle doldur, kirpik çizgisi çek
             p = f"{ad}_k{n}.png"; q = cv2.imread(p, -1); al = q[..., 3].copy(); r = q[..., :3].copy()

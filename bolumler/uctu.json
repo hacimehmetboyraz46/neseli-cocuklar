@@ -1,0 +1,46 @@
+{
+ "ad": "uctu",
+ "tur": "oyun",
+ "baslik": "Uçtu Uçtu, Kuş Uçtu!",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Uçtu uçtu, kuş uçtu!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Evet! Kuş uçar!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Uçtu uçtu, kelebek uçtu!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Evet! Kelebek uçar!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Uçtu uçtu, havuç uçtu!",
+   "bosluk": 1.1
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Hayır! Havuç uçmaz!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Uçtu uçtu, araba uçtu!",
+   "bosluk": 1.1
+  },
+  {
+   "kim": "fistik",
+   "metin": "Hayır! Araba uçmaz!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Haydi, sen de kuş gibi kanat çırp!"
+  }
+ ]
+}
