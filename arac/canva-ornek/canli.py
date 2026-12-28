@@ -89,7 +89,7 @@ def kare(i):
             if b < 1: p = sikistir(q, p, g, b)
         ag = c.get("agizlar", {}).get(kim[n]) or c.get("agiz")
         for ag in (c["agizlar"].values() if kim[n] == "ikisi" and "agizlar" in c else [ag] if ag and konus else []): p = sikistir(q, p, ag, 1 + .9 * m if c.get("kapali") else .5 + .6 * min(1, m * 1.15))
-        k = cv2.remap(kt, cv2.resize(q.astype(np.float32), (W, H)) * K, cv2.resize(p.astype(np.float32), (W, H)) * K, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE if sh.get("kenar") else cv2.BORDER_REFLECT_101).astype(np.float32)
+        k = cv2.remap(kt, cv2.resize(q.astype(np.float32), (W, H)) * K, cv2.resize(p.astype(np.float32), (W, H)) * K, cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT if "uc" in c else cv2.BORDER_REPLICATE if sh.get("kenar") else cv2.BORDER_REFLECT_101).astype(np.float32)
         if sh.get("kenar"): k *= cv2.resize(np.clip(p + 1, 0, 1).astype(np.float32), (W, H))[..., None]      # kulak ucunun üstünde iz kalmasın
         f = f * (1 - k[..., 3:] / 255) + k[..., :3]
     if on is not None:                   # karakterlerin önündeki nesne (balkabağı gibi)
