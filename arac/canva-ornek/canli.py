@@ -79,7 +79,7 @@ def kare(i):
             a = np.exp(-(((qx - fx) / c["golge"])**2 + ((qy - fy + 2) / (c["golge"] * .16))**2) * 1.3) * .42 * (1 - min(.7, yk / 60))
             f *= 1 - cv2.resize(a, (W, H))[..., None]
         h = (fy - qy - yk); q = fx + (qx - fx) * (1 - ez * .8) - eg * h * np.clip(h / boy, 0, 1.3); p = fy - h / (1 - ez)
-        if "kanat" in c: q = c["kanat"][0] + (q - c["kanat"][0]) / np.where(np.abs(q - c["kanat"][0]) < c["kanat"][2], 1, .62 + .38 * math.cos(t * c["kanat"][1])).astype(np.float32)   # kelebek kanadı: [gövde x, hız, gövde yarı eni]
+        if "kanat" in c: q = c["kanat"][0] + (q - c["kanat"][0]) / np.where(np.abs(q - c["kanat"][0]) < c["kanat"][2], 1, .76 + .24 * math.cos(t * c["kanat"][1])).astype(np.float32)   # kelebek kanadı: [gövde x, hız, gövde yarı eni]
         for r in c.get("don", []):       # yerel dönme: el, kuyruk, kulak
             ang = math.radians(r["aci"]) * math.sin(t * r["hiz"] + r.get("faz", 0)) * (1 if not r.get("satir") or n in r["satir"] else .3)
             d2 = ((q - r["m"][0])**2 + (p - r["m"][1])**2) / r["r"]**2; wgt = np.clip(1.35 - d2, 0, 1); wgt = wgt * wgt * (3 - 2 * wgt)

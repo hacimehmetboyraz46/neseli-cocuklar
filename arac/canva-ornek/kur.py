@@ -90,7 +90,7 @@ def gokkusagi(ad, s):                     # "gokkusagi":[x,y,dış yarıçap,kal
     al = (np.clip(v * 2, 0, 1) * np.clip((6 - v) * 2, 0, 1) * np.clip((Y + 40 - y) / 110, 0, 1) * .8)[..., None]
     cv2.imwrite(p, np.clip(a * (1 - al) + (c * .9 + 25) * al, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
 for ad, s in kur["sahneler"].items():
-    if s.get("gunduz"): gunduz(ad, s, len(s["karakter"]))
+    if s.get("gunduz"): gunduz(ad, s, sum(not k["kaynak"].startswith("hayvan") for k in s["karakter"]))   # uçan hayvanlar listede sonda olmalı
     if s.get("yagmur") or s.get("bulutlu"): yagmurlu(ad, s, len(s["karakter"]))
     if "gokkusagi" in s: gokkusagi(ad, s)
     if s.get("gece"): gece(ad, s, len(s["karakter"]))
