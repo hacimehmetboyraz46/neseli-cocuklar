@@ -95,7 +95,8 @@
      ]
     }
    ],
-   "ic": 1
+   "ic": 1,
+   "kenar": 1
   },
   "uctu/kelebek": {
    "arka": "el-yikama/e1",

@@ -88,7 +88,8 @@
      "yukseklik": 40
     }
    ],
-   "yagmur": 1
+   "yagmur": 1,
+   "kenar": 1
   },
   "gokkusagi/ev": {
    "arka": "sahne/s9",
