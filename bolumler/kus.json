@@ -1,0 +1,35 @@
+{
+ "ad": "kus",
+ "tur": "sarki",
+ "baslik": "Mavi Kuş",
+ "satirlar": [
+  {
+   "kim": "ikisi",
+   "metin": "Mavi kuş, mavi kuş, cik cik cik!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Kanat çırp, kanat çırp, pır pır pır!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Uç, uç, mavi kuş, gökyüzünde uç!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Kelebek, kelebek, gel, gel, gel!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Çiçekler seni bekler!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Uç, uç, uç, mavi kuş,"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Gökyüzünde uç!"
+  }
+ ]
+}
