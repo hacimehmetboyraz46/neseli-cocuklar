@@ -1,0 +1,226 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/kelebek/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "kelebek/burun.png",
+   "bitis": 4.69,
+   "zoom": [
+    1.1,
+    1.35
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/iki.png",
+   "bitis": 7.88,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/uc.png",
+   "bitis": 13.58,
+   "zoom": [
+    1.03,
+    1.03
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/dort.png",
+   "bitis": 18.01,
+   "zoom": [
+    1.03,
+    1.03
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/bes.png",
+   "bitis": 22.31,
+   "zoom": [
+    1.03,
+    1.03
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/haydi.png",
+   "bitis": 27.35,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/say.png",
+   "bitis": 32.59,
+   "zoom": [
+    1.03,
+    1.03
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "kelebek/son.png",
+   "bitis": 35.87,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   2.44,
+   "Pamuk'un burnuna bir"
+  ],
+  [
+   2.44,
+   4.69,
+   "kelebek kondu!"
+  ],
+  [
+   4.69,
+   6.18,
+   "Bir kelebek daha geldi!"
+  ],
+  [
+   6.18,
+   7.88,
+   "İki oldu!"
+  ],
+  [
+   7.88,
+   11.52,
+   "Bir kelebek daha geldi."
+  ],
+  [
+   11.52,
+   13.58,
+   "Üç oldu!"
+  ],
+  [
+   13.58,
+   15.89,
+   "Bir kelebek daha geldi."
+  ],
+  [
+   15.89,
+   18.01,
+   "Dört oldu!"
+  ],
+  [
+   18.01,
+   20.42,
+   "Bir kelebek daha geldi."
+  ],
+  [
+   20.42,
+   22.31,
+   "Beş oldu!"
+  ],
+  [
+   22.31,
+   27.35,
+   "Haydi, kelebekleri birlikte sayalım!"
+  ],
+  [
+   27.35,
+   29.79,
+   "Bir, iki, üç,"
+  ],
+  [
+   29.79,
+   32.59,
+   "dört, beş!"
+  ],
+  [
+   32.59,
+   35.05,
+   "Hoşça kalın, kelebekler!"
+  ]
+ ]
+}
