@@ -64,9 +64,10 @@ def kare(i):
         f += (cv2.resize(g, (W, H))[..., None] * np.float32([70, 170, 255]))
     f = np.clip(f, 0, 255).astype(np.uint8); arkada(f, t, n, sh); f = f.astype(np.float32)
     for c, kt in zip(sh["karakter"], ks):
+        faz = c.get("faz", 0)
         ax, ay = 0, 0
         if "uc" in c:                    # uçma: [x0,y0,x1,y1,süre] kayma (450x800), varınca havada süzülür
-            a0, b0_, a1, b1_, us = c["uc"]; u = min(1, tl / us); u = 1 - (1 - u) ** 2.4; ax = a0 + (a1 - a0) * u + 7 * math.sin(t * 1.7); ay = b0_ + (b1_ - b0_) * u - 26 * math.sin(u * math.pi) + 11 * math.sin(t * 3.1)
+            a0, b0_, a1, b1_, us, *sz = c["uc"]; sz = sz[0] if sz else 1; u = min(1, tl / us); u = 1 - (1 - u) ** 2.4; ax = a0 + (a1 - a0) * u + 7 * sz * math.sin(t * 1.7 + faz); ay = b0_ + (b1_ - b0_) * u - 26 * math.sin(u * math.pi) + 11 * sz * math.sin(t * 3.1 + faz)
         qx, qy = qx0 - ax, qy0 - ay
         konus = kim[n] in (c["ad"], "ikisi") or kim[n] in c.get("agizlar", {}); m = ENV[i] if konus else 0; faz = c.get("faz", 0); fx, fy = c["ayak"]; boy = c["boy"]
         zip_ = ey.get("zipla", {}).get(c["ad"], 0); sonme = 1 - yum(min(1, max(0, (tl - ey.get("bit", 99)) / .4)))
@@ -79,7 +80,7 @@ def kare(i):
             a = np.exp(-(((qx - fx) / c["golge"])**2 + ((qy - fy + 2) / (c["golge"] * .16))**2) * 1.3) * .42 * (1 - min(.7, yk / 60))
             f *= 1 - cv2.resize(a, (W, H))[..., None]
         h = (fy - qy - yk); q = fx + (qx - fx) * (1 - ez * .8) - eg * h * np.clip(h / boy, 0, 1.3); p = fy - h / (1 - ez)
-        if "kanat" in c: q = c["kanat"][0] + (q - c["kanat"][0]) / np.where(np.abs(q - c["kanat"][0]) < c["kanat"][2], 1, .76 + .24 * math.cos(t * c["kanat"][1])).astype(np.float32)   # kelebek kanadı: [gövde x, hız, gövde yarı eni]
+        if "kanat" in c: q = c["kanat"][0] + (q - c["kanat"][0]) / np.where(np.abs(q - c["kanat"][0]) < c["kanat"][2], 1, .76 + .24 * math.cos(t * c["kanat"][1] + faz * 2)).astype(np.float32)   # kelebek kanadı: [gövde x, hız, gövde yarı eni]
         for r in c.get("don", []):       # yerel dönme: el, kuyruk, kulak
             ang = math.radians(r["aci"]) * math.sin(t * r["hiz"] + r.get("faz", 0)) * (1 if not r.get("satir") or n in r["satir"] else .3)
             d2 = ((q - r["m"][0])**2 + (p - r["m"][1])**2) / r["r"]**2; wgt = np.clip(1.35 - d2, 0, 1); wgt = wgt * wgt * (3 - 2 * wgt)

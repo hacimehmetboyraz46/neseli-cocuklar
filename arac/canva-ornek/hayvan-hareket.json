@@ -73,6 +73,78 @@
      ]
     }
    ]
+  },
+  "hayvan/kelebek2": {
+   "karakter": [
+    {
+     "ad": "kelebek",
+     "ayak": [
+      225,
+      480
+     ],
+     "boy": 200,
+     "salla": 0.08,
+     "kanat": [
+      225,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  "hayvan/kelebek3": {
+   "karakter": [
+    {
+     "ad": "kelebek",
+     "ayak": [
+      225,
+      480
+     ],
+     "boy": 200,
+     "salla": 0.08,
+     "kanat": [
+      225,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  "hayvan/kelebek4": {
+   "karakter": [
+    {
+     "ad": "kelebek",
+     "ayak": [
+      225,
+      480
+     ],
+     "boy": 200,
+     "salla": 0.08,
+     "kanat": [
+      225,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  "hayvan/kelebek5": {
+   "karakter": [
+    {
+     "ad": "kelebek",
+     "ayak": [
+      225,
+      480
+     ],
+     "boy": 200,
+     "salla": 0.08,
+     "kanat": [
+      225,
+      13,
+      14
+     ]
+    }
+   ]
   }
  }
 }

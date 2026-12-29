@@ -24,3 +24,9 @@ koy(np.exp(-el(20, -43, 7, 5, 0) ** 2) * .55, np.float32([135, 130, 250]))
 koy(k(el(11.5, -55, 6.8, 8.6, 0), 7), np.float32([38, 32, 45])); koy(k(np.sqrt(((x - 225 - 13.5 * np.sign(x - 225)) / 2.6) ** 2 + ((Y + 58) / 2.9) ** 2), 2.6), np.float32([255, 255, 255]))
 m = (np.abs(np.sqrt(X ** 2 + (Y + 46) ** 2) - 7.5) < 1.5) & (Y > -43); koy(cv2.GaussianBlur(m.astype(np.float32), (0, 0), .8), np.float32([45, 45, 95]))
 cv2.imwrite("hayvan/kelebek_k0.png", np.dstack([np.clip(im, 0, 255), A * 255]).astype(np.uint8))
+# renkli kelebekler: kelebek2 (pembe), 3 (mavi), 4 (sarı), 5 (mor); gövde ve yüz aynı kalır
+k0 = cv2.imread("hayvan/kelebek_k0.png", -1); govde = (np.minimum(el(0, -52, 30.5, 28.5, 0), el(0, 22, 17, 64, 0)) < 1) | (Y < -84) & (X < 36)
+for i, (ton, doy, par) in enumerate(((-18, 1.0, 1.0), (96, .85, 1.0), (16, 1.0, 1.05), (128, .7, 1.0)), 2):
+    h = cv2.cvtColor(k0[..., :3], cv2.COLOR_BGR2HSV).astype(np.float32); w = (h[..., 1] > 60) & ~govde
+    h[..., 0] = np.where(w, (h[..., 0] + ton) % 180, h[..., 0]); h[..., 1] = np.where(w, h[..., 1] * doy, h[..., 1]); h[..., 2] = np.where(w, np.minimum(255, h[..., 2] * par), h[..., 2])
+    cv2.imwrite(f"hayvan/kelebek{i}_k0.png", np.dstack([cv2.cvtColor(h.astype(np.uint8), cv2.COLOR_HSV2BGR), k0[..., 3]]))

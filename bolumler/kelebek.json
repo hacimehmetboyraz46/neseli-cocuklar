@@ -1,0 +1,122 @@
+{
+ "ad": "kelebek",
+ "tur": "sayi",
+ "baslik": "Beş Kelebek",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Pamuk'un burnuna bir kelebek kondu!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Bir kelebek daha geldi! İki oldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir kelebek daha geldi. Üç oldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir kelebek daha geldi. Dört oldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir kelebek daha geldi. Beş oldu!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, kelebekleri birlikte sayalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir, iki, üç, dört, beş!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Hoşça kalın, kelebekler!"
+  }
+ ],
+ "kamera": {
+  "0": [
+   [
+    1.1,
+    1.35
+   ],
+   [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.55,
+     0.5
+    ]
+   ]
+  ],
+  "2": [
+   [
+    1.03,
+    1.03
+   ],
+   [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  ],
+  "3": [
+   [
+    1.03,
+    1.03
+   ],
+   [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  ],
+  "4": [
+   [
+    1.03,
+    1.03
+   ],
+   [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  ],
+  "6": [
+   [
+    1.03,
+    1.03
+   ],
+   [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  ]
+ }
+}
