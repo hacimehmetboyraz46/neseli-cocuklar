@@ -1,0 +1,259 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/kusevi/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "kusevi/kayip.png",
+   "bitis": 3.85,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/yardim.png",
+   "bitis": 7.61,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/kabak.png",
+   "bitis": 11.09,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/yok.png",
+   "bitis": 14.17,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/domates.png",
+   "bitis": 19.7,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/agac.png",
+   "bitis": 23.24,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.7,
+     0.3
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/ucus.png",
+   "bitis": 27.49,
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.72,
+     0.2
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/yasasin.png",
+   "bitis": 31.06,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kusevi/son.png",
+   "bitis": 34.96,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   3.85,
+   "Mavi kuş evini kaybetti!"
+  ],
+  [
+   3.85,
+   5.03,
+   "Üzülme, küçük kuş!"
+  ],
+  [
+   5.03,
+   7.61,
+   "Evini birlikte bulalım!"
+  ],
+  [
+   7.61,
+   9.17,
+   "Bal kabağının arkasında"
+  ],
+  [
+   9.17,
+   11.09,
+   "olabilir mi?"
+  ],
+  [
+   11.09,
+   14.17,
+   "Hayır, orada yoktu."
+  ],
+  [
+   14.17,
+   17.18,
+   "Domateslerin arasına baktılar."
+  ],
+  [
+   17.18,
+   19.7,
+   "Orada da yoktu."
+  ],
+  [
+   19.7,
+   20.2,
+   "Bakın!"
+  ],
+  [
+   20.2,
+   21.53,
+   "Ağaçta küçük bir"
+  ],
+  [
+   21.53,
+   23.24,
+   "ev var!"
+  ],
+  [
+   23.24,
+   24.66,
+   "Mavi kuş sevinçle"
+  ],
+  [
+   24.66,
+   27.49,
+   "evine uçtu."
+  ],
+  [
+   27.49,
+   28.17,
+   "Yaşasın!"
+  ],
+  [
+   28.17,
+   31.06,
+   "Mavi kuş evini buldu!"
+  ],
+  [
+   31.06,
+   32.91,
+   "Arkadaşına yardım etmek"
+  ],
+  [
+   32.91,
+   34.68,
+   "ne güzel!"
+  ]
+ ]
+}

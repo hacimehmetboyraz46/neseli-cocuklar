@@ -95,7 +95,8 @@
      "i": 0
     }
    ],
-   "baloncuk": 8
+   "baloncuk": 8,
+   "ic": 1
   },
   "yemek/sofra": {
    "arka": "el-yikama/e12",
