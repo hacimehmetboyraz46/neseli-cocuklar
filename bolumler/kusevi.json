@@ -1,0 +1,78 @@
+{
+ "ad": "kusevi",
+ "tur": "masal",
+ "baslik": "Mavi Kuş Evini Arıyor",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuş evini kaybetti!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Üzülme, küçük kuş! Evini birlikte bulalım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Balkabağının arkasında olabilir mi?"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Hayır, orada yoktu."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Domateslerin arasına baktılar. Orada da yoktu."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Bakın! Ağaçta küçük bir ev var!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuş sevinçle evine uçtu."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Yaşasın! Mavi kuş evini buldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Arkadaşına yardım etmek ne güzel!"
+  }
+ ],
+ "kamera": {
+  "6": [
+   [
+    1.0,
+    1.25
+   ],
+   [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.72,
+     0.2
+    ]
+   ]
+  ],
+  "5": [
+   [
+    1.0,
+    1.08
+   ],
+   [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.7,
+     0.3
+    ]
+   ]
+  ]
+ }
+}

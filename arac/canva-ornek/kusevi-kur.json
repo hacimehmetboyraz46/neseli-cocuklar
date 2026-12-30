@@ -1,0 +1,236 @@
+{
+ "satir": {
+  "0": {},
+  "1": {},
+  "2": {},
+  "3": {},
+  "4": {},
+  "5": {
+   "zipla": {
+    "pamuk": 0.6
+   }
+  },
+  "6": {},
+  "7": {
+   "zipla": {
+    "fistik": 0.7
+   },
+   "tempo": 3
+  },
+  "8": {
+   "zipla": {
+    "pamuk": 0.7,
+    "fistik": 0.7
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "kusevi/kayip": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.7,
+     "dx": 67.5,
+     "dy": 50.0,
+     "uc": [
+      -420,
+      -60,
+      0,
+      0,
+      1.4
+     ]
+    }
+   ],
+   "ic": 1,
+   "bulutlu": 1
+  },
+  "kusevi/yardim": {
+   "arka": "el-yikama/e4",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e4",
+     "i": 0
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.34,
+     "dx": 298.5,
+     "dy": 14.0,
+     "uc": [
+      220,
+      -60,
+      0,
+      0,
+      1.0
+     ]
+    }
+   ],
+   "enaz": 1.08,
+   "ic": 1
+  },
+  "kusevi/kabak": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.8,
+     "dx": 0,
+     "dy": 160,
+     "ayna": 1
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.34,
+     "dx": 273.5,
+     "dy": -6.0,
+     "uc": [
+      240,
+      -40,
+      0,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "kusevi/yok": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "turuncu/pk",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/pk",
+     "i": 1
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.42,
+     "dx": 205.5,
+     "dy": 22.0,
+     "uc": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ],
+   "ic": 1
+  },
+  "kusevi/domates": {
+   "arka": "turuncu/t4",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t4",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/t4",
+     "i": 1
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.34,
+     "dx": 18.5,
+     "dy": -6.0,
+     "uc": [
+      -250,
+      0,
+      0,
+      0,
+      1.4
+     ]
+    }
+   ],
+   "ic": 1
+  },
+  "kusevi/agac": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0,
+     "olcek": 0.88,
+     "dx": -20,
+     "dy": 95
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "kusevi/ucus": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.5,
+     "dx": 152.5,
+     "dy": -30.0,
+     "uc": [
+      -380,
+      320,
+      0,
+      0,
+      2.2
+     ]
+    }
+   ],
+   "ic": 1
+  },
+  "kusevi/yasasin": {
+   "arka": "turuncu/t2",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t2",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "kusevi/son": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "dy": 40
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1,
+     "dy": 40
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.36,
+     "dx": 154.0,
+     "dy": -49.0,
+     "uc": [
+      130,
+      -10,
+      0,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "ic": 1
+  }
+ }
+}

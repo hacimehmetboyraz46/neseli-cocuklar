@@ -1,0 +1,142 @@
+{
+ "satir": {
+  "0": {
+   "tempo": 1.6
+  },
+  "1": {
+   "zipla": {
+    "pamuk": 0.6
+   }
+  },
+  "2": {},
+  "3": {
+   "zipla": {
+    "pamuk": 0.4
+   }
+  },
+  "4": {},
+  "5": {
+   "zipla": {
+    "pamuk": 0.4,
+    "fistik": 0.4
+   },
+   "tempo": 3
+  },
+  "6": {
+   "zipla": {
+    "fistik": 0.8
+   },
+   "bit": 2
+  },
+  "7": {
+   "zipla": {
+    "pamuk": 0.8,
+    "fistik": 0.8
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "yemek/ac": {
+   "arka": "el-yikama/e13",
+   "karakter": [
+    {
+     "kaynak": "sahne/s5",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "yemek/bahce": {
+   "arka": "turuncu/t3",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "yemek/portakal": {
+   "arka": "turuncu/t6",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t6",
+     "i": 0
+    }
+   ],
+   "enaz": 1.06,
+   "kelebek": [
+    0.3,
+    0.2
+   ]
+  },
+  "yemek/havuc": {
+   "arka": "turuncu/t5",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t5",
+     "i": 0
+    }
+   ],
+   "enaz": 1.08,
+   "kelebek": [
+    0.3,
+    0.08
+   ]
+  },
+  "yemek/yika": {
+   "arka": "el-yikama/e8",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e8",
+     "i": 0
+    }
+   ],
+   "baloncuk": 8
+  },
+  "yemek/sofra": {
+   "arka": "el-yikama/e12",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e12",
+     "i": 0
+    }
+   ],
+   "ic": 1
+  },
+  "yemek/guclu": {
+   "arka": "el-yikama/e13",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.92,
+     "dx": 36,
+     "dy": 70
+    }
+   ],
+   "ic": 1,
+   "kenar": 1
+  },
+  "yemek/son": {
+   "arka": "turuncu/t1",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t1",
+     "i": 0
+    },
+    {
+     "kaynak": "turuncu/t1",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.6,
+    0.08
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "ad": "yemek",
+ "tur": "aliskanlik",
+ "baslik": "Sağlıklı Yiyelim",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "fistik",
+   "metin": "Karnım çok acıktı, Pamuk!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, bahçemize bakalım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Bak, sulu sulu bir portakal!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Ben de çıtır çıtır bir havuç buldum!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Yemekten önce ellerimizi yıkayalım."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Renkli renkli meyveler ve sebzeler hazır!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Karnım doydu, çok güçlü oldum!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Meyve ve sebze yiyelim, sağlıkla büyüyelim!"
+  }
+ ]
+}
