@@ -1,0 +1,31 @@
+{
+ "ad": "gunaydin",
+ "tur": "sarki",
+ "baslik": "Günaydın",
+ "satirlar": [
+  {
+   "kim": "ikisi",
+   "metin": "Günaydın, günaydın, güneş doğdu!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Günaydın, günaydın, sabah oldu!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Gülümse, gülümse, haydi, haydi!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Elini yıka, yıka!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Kahvaltı hazır, sofraya koş!"
+  },
+  {
+   "kim": "ikisi",
+   "metin": "Gülümse, gülümse, haydi, haydi!"
+  }
+ ]
+}

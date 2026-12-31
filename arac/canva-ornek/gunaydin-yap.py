@@ -10,7 +10,7 @@ SH = {"dogdu": s("turuncu/sunset", k("turuncu/sunset", 0, salla=.05, faz=0, yuks
  "yika": s(e + "e9", k(e + "e9", salla=.03), baloncuk=14, ic=1),
  "sofra": s(e + "e12", k(e + "e12", salla=.02), ic=1),
  "son": s(e + "e13", k(e + "e13", 0, **IK), k(e + "e13", 1, **IK), ic=1)}
-L = [("dogdu", I, {P: .7, F: .7}, "Günaydın, günaydın,|güneş doğdu!"), ("sabah", F, {F: .6}, "Günaydın, günaydın,|sabah oldu!"), ("gul", P, {P: .8}, "Gülümse, gülümse,|haydi, gülümse!"),
+L = [("dogdu", I, {P: .7, F: .7}, "Günaydın, günaydın,|güneş doğdu!"), ("sabah", F, {F: .6}, "Günaydın, günaydın,|sabah oldu!"), ("gul", P, {P: .8}, "Gülümse, gülümse,|haydi, haydi!"),
  ("yika", F, {}, "Elini|yıka, yıka!"), ("sofra", I, {}, "Kahvaltı hazır,|sofraya koş!"), ("son", I, {P: 1, F: 1}, "Gülümse, gülümse,|haydi, haydi!")]
 vur = lambda t: P0 + B * round((t - P0) / B); KM = {}; bas, i = [], 0; sah, cap, sat = [], [], {}
 for _, _, _, y in L:

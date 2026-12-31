@@ -1,0 +1,180 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/gunaydin/ses.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "gunaydin/dogdu.png",
+   "bitis": 9.037,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "gunaydin/sabah.png",
+   "bitis": 17.454,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "gunaydin/gul.png",
+   "bitis": 25.344,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "gunaydin/yika.png",
+   "bitis": 30.078,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "gunaydin/sofra.png",
+   "bitis": 34.286,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ]
+  },
+  {
+   "resim": "gunaydin/son.png",
+   "bitis": 43.2,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.3,
+   3.9,
+   "Günaydın, günaydın,"
+  ],
+  [
+   3.9,
+   8.82,
+   "güneş doğdu!"
+  ],
+  [
+   8.82,
+   13.16,
+   "Günaydın, günaydın,"
+  ],
+  [
+   13.16,
+   17.3,
+   "sabah oldu!"
+  ],
+  [
+   17.3,
+   21.12,
+   "Gülümse, gülümse,"
+  ],
+  [
+   21.12,
+   25.6,
+   "haydi, haydi!"
+  ],
+  [
+   25.6,
+   27.08,
+   "Elini"
+  ],
+  [
+   27.08,
+   30.0,
+   "yıka, yıka!"
+  ],
+  [
+   30.0,
+   32.16,
+   "Kahvaltı hazır,"
+  ],
+  [
+   32.16,
+   34.26,
+   "sofraya koş!"
+  ],
+  [
+   34.26,
+   38.46,
+   "Gülümse, gülümse,"
+  ],
+  [
+   38.46,
+   41.8,
+   "haydi, haydi!"
+  ]
+ ]
+}
