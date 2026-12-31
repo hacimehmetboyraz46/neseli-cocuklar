@@ -134,14 +134,14 @@
    ]
   },
   "kale/eglen": {
-   "arka": "el-yikama/e3",
+   "arka": "el-yikama/e1",
    "karakter": [
     {
-     "kaynak": "el-yikama/e3",
+     "kaynak": "turuncu/t1",
      "i": 0
     },
     {
-     "kaynak": "el-yikama/e3",
+     "kaynak": "turuncu/t1",
      "i": 1
     }
    ],
