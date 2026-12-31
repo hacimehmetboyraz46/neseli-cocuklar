@@ -1,0 +1,244 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/kale/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "kale/kale.png",
+   "bitis": 4.41,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kale/yagmur.png",
+   "bitis": 8.66,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kale/yikildi.png",
+   "bitis": 11.35,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kale/uzulme.png",
+   "bitis": 15.15,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kale/is.png",
+   "bitis": 20.72,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kale/camur.png",
+   "bitis": 24.21,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kale/yeni.png",
+   "bitis": 28.25,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kale/eglen.png",
+   "bitis": 30.84,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kale/son.png",
+   "bitis": 34.48,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   2.25,
+   "Bak, çamurdan kocaman"
+  ],
+  [
+   2.25,
+   4.41,
+   "bir kale yaptım!"
+  ],
+  [
+   4.41,
+   8.66,
+   "Ama birden yağmur başladı."
+  ],
+  [
+   8.66,
+   9.14,
+   "Eyvah!"
+  ],
+  [
+   9.14,
+   11.35,
+   "Kalem yıkıldı!"
+  ],
+  [
+   11.35,
+   12.36,
+   "Üzülme, Fıstık!"
+  ],
+  [
+   12.36,
+   15.15,
+   "Birlikte yeniden yaparız!"
+  ],
+  [
+   15.15,
+   17.52,
+   "Güneş açtı, hemen"
+  ],
+  [
+   17.52,
+   20.72,
+   "işe koyuldular."
+  ],
+  [
+   20.72,
+   24.21,
+   "Bak, ellerim çamur oldu!"
+  ],
+  [
+   24.21,
+   25.68,
+   "Yeni kale daha"
+  ],
+  [
+   25.68,
+   28.25,
+   "da güzel oldu!"
+  ],
+  [
+   28.25,
+   30.84,
+   "Birlikte yapınca çok eğlendik!"
+  ],
+  [
+   30.84,
+   34.13,
+   "Pes etme, yeniden dene!"
+  ]
+ ]
+}
