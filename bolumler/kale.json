@@ -1,0 +1,44 @@
+{
+ "ad": "kale",
+ "tur": "masal",
+ "baslik": "Çamurdan Kale",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "fistik",
+   "metin": "Bak, çamurdan kocaman bir kale yaptım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Ama birden yağmur başladı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Eyvah! Kalem yıkıldı!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Üzülme, Fıstık! Birlikte yeniden yaparız!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Güneş açtı, hemen işe koyuldular."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Bak, ellerim çamur oldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Yeni kale daha da güzel oldu!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Birlikte yapınca çok eğlendik!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Pes etme, yeniden dene!"
+  }
+ ]
+}

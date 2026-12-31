@@ -1,0 +1,179 @@
+{
+ "satir": {
+  "0": {},
+  "1": {},
+  "2": {
+   "tempo": 1.6
+  },
+  "3": {
+   "zipla": {
+    "pamuk": 0.6
+   }
+  },
+  "4": {},
+  "5": {},
+  "6": {},
+  "7": {
+   "zipla": {
+    "pamuk": 0.5,
+    "fistik": 0.5
+   },
+   "tempo": 3
+  },
+  "8": {
+   "zipla": {
+    "pamuk": 0.8,
+    "fistik": 0.8
+   },
+   "tempo": 3
+  }
+ },
+ "sahneler": {
+  "kale/kale": {
+   "arka": "el-yikama/e2",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e2",
+     "i": 0
+    }
+   ],
+   "kelebek": [
+    0.25,
+    0.1
+   ]
+  },
+  "kale/yagmur": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "dy": 40
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1,
+     "dy": 40
+    }
+   ],
+   "yagmur": 1,
+   "ic": 1
+  },
+  "kale/yikildi": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "sahne/s5",
+     "i": 0,
+     "olcek": 0.85,
+     "dx": 67,
+     "dy": 100
+    }
+   ],
+   "yagmur": 0.6,
+   "ic": 1,
+   "kenar": 1
+  },
+  "kale/uzulme": {
+   "arka": "el-yikama/e4",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0
+    }
+   ],
+   "bulutlu": 1,
+   "ic": 1,
+   "kenar": 1
+  },
+  "kale/is": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e1",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e1",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.3,
+    0.1
+   ]
+  },
+  "kale/camur": {
+   "arka": "el-yikama/e5",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e5",
+     "i": 0
+    }
+   ],
+   "enaz": 1.06,
+   "ic": 1
+  },
+  "kale/yeni": {
+   "arka": "el-yikama/e2",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e2",
+     "i": 0
+    }
+   ],
+   "gokkusagi": [
+    225,
+    300,
+    250,
+    60
+   ],
+   "kelebek": [
+    0.2,
+    0.08
+   ]
+  },
+  "kale/eglen": {
+   "arka": "el-yikama/e3",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e3",
+     "i": 0
+    },
+    {
+     "kaynak": "el-yikama/e3",
+     "i": 1
+    }
+   ],
+   "kelebek": [
+    0.5,
+    0.1
+   ]
+  },
+  "kale/son": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 0,
+     "dy": 40
+    },
+    {
+     "kaynak": "el-yikama/e13",
+     "i": 1,
+     "dy": 40
+    }
+   ],
+   "gokkusagi": [
+    225,
+    330,
+    250,
+    82
+   ],
+   "kelebek": [
+    0.2,
+    0.1
+   ]
+  }
+ }
+}
