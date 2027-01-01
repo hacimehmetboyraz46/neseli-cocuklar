@@ -1,4 +1,5 @@
 # Neşeli Çocuklar yayın planı
+Yeni sohbet için özet ve devir notu: `DEVIR-NOTU.md`.
 
 Her gün 18.00'de bir video. Ocak ayından itibaren her günün bir dizisi var:
 
