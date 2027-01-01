@@ -1,0 +1,44 @@
+{
+ "ad": "portakal",
+ "tur": "masal",
+ "baslik": "Bir Portakal, Üç Arkadaş",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "fistik",
+   "metin": "Bak, kocaman bir portakal buldum!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Ben de portakalı çok severim!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuş da geldi. Onun da karnı açtı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Ama sadece bir tane portakal var!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Fıstık biraz düşündü."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Buldum! Portakalı paylaşalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir dilim Pamuk'a, bir dilim kuşa, bir dilim de Fıstık'a!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Paylaşınca daha lezzetli oldu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Paylaşmak ne güzel!"
+  }
+ ]
+}

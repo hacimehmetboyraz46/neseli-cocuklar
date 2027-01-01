@@ -145,6 +145,19 @@
      ]
     }
    ]
+  },
+  "hayvan/dilim": {
+   "karakter": [
+    {
+     "ad": "dilim",
+     "ayak": [
+      225,
+      512
+     ],
+     "boy": 275,
+     "salla": 0.06
+    }
+   ]
   }
  }
 }

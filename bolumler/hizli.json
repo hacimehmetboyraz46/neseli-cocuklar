@@ -1,0 +1,40 @@
+{
+ "ad": "hizli",
+ "tur": "hareket",
+ "baslik": "Hızlı Hızlı, Yavaş Yavaş",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, hızlı hızlı zıplayalım!"
+  },
+  {
+   "kim": "fistik",
+   "metin": "Şimdi yavaş yavaş sallanalım!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Hızlı hızlı el çırpalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuş hızlı hızlı kanat çırpıyor!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kelebek ise yavaş yavaş uçuyor."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Haydi, hep birlikte hızlı hızlı zıplayalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Şimdi yavaşla, yavaşla ve dur!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Aferin sana, çok güzel oynadın!"
+  }
+ ]
+}
