@@ -1,0 +1,221 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/hizli/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "hizli/hop.png",
+   "bitis": 4.44,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/salla.png",
+   "bitis": 7.62,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/cirp.png",
+   "bitis": 10.72,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/kus.png",
+   "bitis": 14.96,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/kelebek.png",
+   "bitis": 19.02,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/ikisi.png",
+   "bitis": 22.14,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/dur.png",
+   "bitis": 27.97,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "hizli/son.png",
+   "bitis": 32.72,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   4.44,
+   "Haydi, hızlı hızlı zıplayalım!"
+  ],
+  [
+   4.44,
+   7.62,
+   "Şimdi yavaş yavaş sallanalım!"
+  ],
+  [
+   7.62,
+   10.72,
+   "Hızlı hızlı el çırpalım!"
+  ],
+  [
+   10.72,
+   11.96,
+   "Mavi kuş hızlı"
+  ],
+  [
+   11.96,
+   14.96,
+   "hızlı kanat çırpıyor!"
+  ],
+  [
+   14.96,
+   16.48,
+   "Kelebek ise yavaş"
+  ],
+  [
+   16.48,
+   19.02,
+   "yavaş uçuyor."
+  ],
+  [
+   19.02,
+   19.93,
+   "Haydi, hep birlikte"
+  ],
+  [
+   19.93,
+   22.14,
+   "hızlı hızlı zıplayalım!"
+  ],
+  [
+   22.14,
+   25.92,
+   "Şimdi yavaşla, yavaşla"
+  ],
+  [
+   25.92,
+   27.97,
+   "ve dur!"
+  ],
+  [
+   27.97,
+   29.73,
+   "Aferin sana, çok"
+  ],
+  [
+   29.73,
+   32.32,
+   "güzel oynadın!"
+  ]
+ ]
+}

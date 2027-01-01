@@ -1,0 +1,254 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/portakal/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "portakal/buldu.png",
+   "bitis": 4.11,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/pamuk.png",
+   "bitis": 8.02,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/kus.png",
+   "bitis": 13.27,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/tek.png",
+   "bitis": 16.77,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/dusun.png",
+   "bitis": 21.02,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/fikir.png",
+   "bitis": 23.9,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/dilim.png",
+   "bitis": 29.68,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/leziz.png",
+   "bitis": 32.96,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "portakal/son.png",
+   "bitis": 36.18,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.83,
+   1.93,
+   "Bak, kocaman bir"
+  ],
+  [
+   1.93,
+   4.11,
+   "portakal buldum!"
+  ],
+  [
+   4.11,
+   5.16,
+   "Ben de portakalı"
+  ],
+  [
+   5.16,
+   8.02,
+   "çok severim!"
+  ],
+  [
+   8.02,
+   10.17,
+   "Mavi kuş da geldi."
+  ],
+  [
+   10.17,
+   13.27,
+   "Onun da karnı açtı."
+  ],
+  [
+   13.27,
+   14.27,
+   "Ama sadece bir"
+  ],
+  [
+   14.27,
+   16.77,
+   "tane portakal var!"
+  ],
+  [
+   16.77,
+   21.02,
+   "Fıstık biraz düşündü."
+  ],
+  [
+   21.02,
+   21.47,
+   "Buldum!"
+  ],
+  [
+   21.47,
+   23.9,
+   "Portakalı paylaşalım!"
+  ],
+  [
+   23.9,
+   25.66,
+   "Bir dilim Pamuk'a, bir"
+  ],
+  [
+   25.66,
+   27.34,
+   "dilim kuşa, bir dilim"
+  ],
+  [
+   27.34,
+   29.68,
+   "de Fıstık'a!"
+  ],
+  [
+   29.68,
+   32.96,
+   "Paylaşınca daha lezzetli oldu!"
+  ],
+  [
+   32.96,
+   35.43,
+   "Paylaşmak ne güzel!"
+  ]
+ ]
+}
