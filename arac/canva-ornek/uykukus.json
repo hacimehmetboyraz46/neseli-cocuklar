@@ -1,0 +1,231 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/uykukus/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "uykukus/ay.png",
+   "bitis": 5.25,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/neden.png",
+   "bitis": 8.72,
+   "zoom": [
+    1,
+    1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/yok.png",
+   "bitis": 12.43,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/sayalim.png",
+   "bitis": 17.23,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/yildiz.png",
+   "bitis": 21.64,
+   "zoom": [
+    1,
+    1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/kapandi.png",
+   "bitis": 26.09,
+   "zoom": [
+    1.1,
+    1.4
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/sessiz.png",
+   "bitis": 29.69,
+   "zoom": [
+    1,
+    1
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "resim": "uykukus/son.png",
+   "bitis": 35.59,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.85,
+   2.5,
+   "Ay çıktı ama mavi"
+  ],
+  [
+   2.5,
+   5.25,
+   "kuş hâlâ uyumadı."
+  ],
+  [
+   5.25,
+   6.3,
+   "Mavi kuş, sen"
+  ],
+  [
+   6.3,
+   8.72,
+   "neden uyumuyorsun?"
+  ],
+  [
+   8.72,
+   9.84,
+   "Mavi kuşun hiç"
+  ],
+  [
+   9.84,
+   12.43,
+   "uykusu yoktu."
+  ],
+  [
+   12.43,
+   17.23,
+   "Haydi, birlikte yıldızları sayalım!"
+  ],
+  [
+   17.23,
+   18.72,
+   "Bir yıldız, iki"
+  ],
+  [
+   18.72,
+   21.64,
+   "yıldız, üç yıldız."
+  ],
+  [
+   21.64,
+   22.98,
+   "Mavi kuşun gözleri"
+  ],
+  [
+   22.98,
+   26.09,
+   "yavaş yavaş kapandı."
+  ],
+  [
+   26.09,
+   27.52,
+   "Sessiz olalım, mavi"
+  ],
+  [
+   27.52,
+   29.69,
+   "kuş uyudu."
+  ],
+  [
+   29.69,
+   32.32,
+   "İyi geceler, mavi kuş."
+  ],
+  [
+   32.32,
+   35.04,
+   "Tatlı rüyalar."
+  ]
+ ]
+}

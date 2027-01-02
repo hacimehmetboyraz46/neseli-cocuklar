@@ -81,23 +81,23 @@
    "ic": 1
   },
   "kondu/cicek": {
-   "arka": "turuncu/t2",
+   "arka": "turuncu/t1",
    "karakter": [
     {
      "kaynak": "hayvan/kelebek2",
      "i": 0,
-     "olcek": 0.28,
-     "dx": 315.0,
-     "dy": -66.0,
-     "salla": 0.02,
+     "olcek": 0.3,
+     "dx": 294.5,
+     "dy": -8,
      "uc": [
-      -330,
-      160,
+      -250,
+      120,
       0,
       0,
       1.8,
       0.08
-     ]
+     ],
+     "salla": 0.02
     }
    ],
    "ic": 1
@@ -166,7 +166,7 @@
     {
      "kaynak": "el-yikama/e11",
      "i": 0,
-     "goz_kapali": 1
+     "goz_kapali": 1.2
     },
     {
      "kaynak": "hayvan/kelebek2",

@@ -1,0 +1,259 @@
+{
+ "fontlar": [
+  "fonts/b-latin.ttf",
+  "fonts/b-latin-ext.ttf"
+ ],
+ "ses": "/root/nv-cikti/kondu/ses-muzik.wav",
+ "ses_bas": 0,
+ "sahneler": [
+  {
+   "resim": "kondu/geldi.png",
+   "bitis": 4.29,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/kabak.png",
+   "bitis": 8.28,
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "merkez": [
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.7,
+     0.35
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/cicek.png",
+   "bitis": 11.71,
+   "zoom": [
+    1.3,
+    2.1
+   ],
+   "merkez": [
+    [
+     0.6,
+     0.3
+    ],
+    [
+     0.8,
+     0.18
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/kuyruk.png",
+   "bitis": 14.81,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/burun.png",
+   "bitis": 19.33,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/hapsu.png",
+   "bitis": 23.31,
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.52,
+     0.42
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/uctu.png",
+   "bitis": 28.11,
+   "zoom": [
+    1.14,
+    1.02
+   ],
+   "merkez": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/gel.png",
+   "bitis": 30.99,
+   "zoom": [
+    1.04,
+    1.15
+   ],
+   "merkez": [
+    [
+     0.45,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "resim": "kondu/son.png",
+   "bitis": 35.15,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "merkez": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "altyazi": [
+  [
+   0.83,
+   1.83,
+   "Bak, pembe bir"
+  ],
+  [
+   1.83,
+   4.29,
+   "kelebek geldi!"
+  ],
+  [
+   4.29,
+   5.75,
+   "Kelebek önce bal"
+  ],
+  [
+   5.75,
+   8.28,
+   "kabağına kondu."
+  ],
+  [
+   8.28,
+   9.43,
+   "Sonra da sarı"
+  ],
+  [
+   9.43,
+   11.71,
+   "çiçeğe kondu."
+  ],
+  [
+   11.71,
+   12.64,
+   "Şimdi de benim"
+  ],
+  [
+   12.64,
+   14.81,
+   "kuyruğuma kondu!"
+  ],
+  [
+   14.81,
+   16.32,
+   "Kelebek en sonunda"
+  ],
+  [
+   16.32,
+   19.33,
+   "Pamuk'un burnuna kondu!"
+  ],
+  [
+   19.33,
+   21.72,
+   "Burnum çok gıdıklandı!"
+  ],
+  [
+   21.72,
+   23.31,
+   "Hapşu!"
+  ],
+  [
+   23.31,
+   25.07,
+   "Kelebek uçtu, uçtu"
+  ],
+  [
+   25.07,
+   28.11,
+   "ve havaya yükseldi."
+  ],
+  [
+   28.11,
+   30.99,
+   "Yine gel, güzel kelebek!"
+  ],
+  [
+   30.99,
+   32.57,
+   "Sence kelebek şimdi"
+  ],
+  [
+   32.57,
+   34.87,
+   "nereye konacak?"
+  ]
+ ]
+}
