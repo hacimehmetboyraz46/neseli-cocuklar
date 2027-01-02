@@ -1,0 +1,44 @@
+{
+ "ad": "kondu",
+ "tur": "hayvan",
+ "baslik": "Kelebek Nereye Kondu?",
+ "stil": "neseli",
+ "satirlar": [
+  {
+   "kim": "pamuk",
+   "metin": "Bak, pembe bir kelebek geldi!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kelebek önce bal kabağına kondu."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Sonra da sarı çiçeğe kondu."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Şimdi de benim kuyruğuma kondu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kelebek en sonunda Pamuk'un burnuna kondu!"
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Burnum çok gıdıklandı! Hapşu!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Kelebek uçtu, uçtu ve havaya yükseldi."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Yine gel, güzel kelebek!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Sence kelebek şimdi nereye konacak?"
+  }
+ ]
+}

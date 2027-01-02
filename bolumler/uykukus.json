@@ -1,0 +1,40 @@
+{
+ "ad": "uykukus",
+ "tur": "hikaye",
+ "baslik": "Mavi Kuşun Uykusu",
+ "stil": "ninni",
+ "satirlar": [
+  {
+   "kim": "anlatici",
+   "metin": "Ay çıktı ama mavi kuş hâlâ uyumadı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Mavi kuş, sen neden uyumuyorsun?"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuşun hiç uykusu yoktu."
+  },
+  {
+   "kim": "pamuk",
+   "metin": "Haydi, birlikte yıldızları sayalım!"
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Bir yıldız, iki yıldız, üç yıldız."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "Mavi kuşun gözleri yavaş yavaş kapandı."
+  },
+  {
+   "kim": "fistik",
+   "metin": "Sessiz olalım, mavi kuş uyudu."
+  },
+  {
+   "kim": "anlatici",
+   "metin": "İyi geceler, mavi kuş. Tatlı rüyalar."
+  }
+ ]
+}
