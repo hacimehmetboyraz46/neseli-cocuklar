@@ -27,10 +27,11 @@ for ad, s in kur["sahneler"].items():
         c["goz"] = [P(*g[:2]) + [v * o for v in g[2:]] for g in c.get("goz", [])]
         if "kanat" in c: c["kanat"] = [P(c["kanat"][0], 0)[0], c["kanat"][1], c["kanat"][2] * o]
         for d in c.get("don", []): d["m"] = P(*d["m"]); d["mil"] = P(*d["mil"]); d["r"] *= o; d["aci"] *= -1 if ay else 1
-        if k.get("goz_kapali"):                 # gözleri kapat (1; 1.2 gibi bir sayı silinen alanı büyütür): gözü çevredeki tüyle doldur, kirpik çizgisi çek
+        if k.get("goz_kapali"):                 # gözleri kapat (1; 1.2 gibi bir sayı ya da göz başına [1.2, 1] silinen alanı büyütür): gözü çevredeki tüyle doldur, kirpik çizgisi çek
             p = f"{ad}_k{n}.png"; q = cv2.imread(p, -1); al = q[..., 3].copy(); r = q[..., :3].copy()
-            for x, yy, rx, ry in c["goz"]:
-                X, Y, RX, RY = (v * K for v in (x, yy, rx, ry)); m = np.zeros(al.shape, np.uint8); cv2.ellipse(m, (int(X), int(Y)), (int(RX * 1.28 * k["goz_kapali"]), int(RY * 1.42 * k["goz_kapali"])), 0, 0, 360, 255, -1)
+            for gi, (x, yy, rx, ry) in enumerate(c["goz"]):
+                gk = k["goz_kapali"]; gk = gk[gi] if isinstance(gk, list) else gk
+                X, Y, RX, RY = (v * K for v in (x, yy, rx, ry)); m = np.zeros(al.shape, np.uint8); cv2.ellipse(m, (int(X), int(Y)), (int(RX * 1.28 * gk), int(RY * 1.42 * gk)), 0, 0, 360, 255, -1)
                 mm = m | (((al < 235) & (cv2.dilate(m, np.ones((81, 81), np.uint8)) > 0)) * np.uint8(255))      # saydam kenarın koyu rengi göze sızmasın
                 d = cv2.inpaint(cv2.resize(r, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), (cv2.resize(mm, None, fx=.25, fy=.25) > 0).astype(np.uint8), 5, cv2.INPAINT_TELEA); d = cv2.resize(cv2.GaussianBlur(d, (0, 0), 3), (1080, 1920), interpolation=cv2.INTER_CUBIC).astype(np.float32)
                 g = np.random.RandomState(1).randn(1920, 1080).astype(np.float32); d += (cv2.GaussianBlur(g, (0, 0), 1.6, sigmaY=4) * 14)[..., None]

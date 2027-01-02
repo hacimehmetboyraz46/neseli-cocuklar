@@ -166,7 +166,7 @@
     {
      "kaynak": "el-yikama/e11",
      "i": 0,
-     "goz_kapali": 1.2
+     "goz_kapali": [1.2, 1]
     },
     {
      "kaynak": "hayvan/kelebek2",
