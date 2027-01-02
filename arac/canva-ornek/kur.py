@@ -31,7 +31,8 @@ for ad, s in kur["sahneler"].items():
             p = f"{ad}_k{n}.png"; q = cv2.imread(p, -1); al = q[..., 3].copy(); r = q[..., :3].copy()
             for x, yy, rx, ry in c["goz"]:
                 X, Y, RX, RY = (v * K for v in (x, yy, rx, ry)); m = np.zeros(al.shape, np.uint8); cv2.ellipse(m, (int(X), int(Y)), (int(RX * 1.28), int(RY * 1.42)), 0, 0, 360, 255, -1)
-                d = cv2.inpaint(cv2.resize(r, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), cv2.resize(m, None, fx=.25, fy=.25), 5, cv2.INPAINT_TELEA); d = cv2.resize(cv2.GaussianBlur(d, (0, 0), 3), (1080, 1920), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+                mm = m | (((al < 235) & (cv2.dilate(m, np.ones((81, 81), np.uint8)) > 0)) * np.uint8(255))      # saydam kenarın koyu rengi göze sızmasın
+                d = cv2.inpaint(cv2.resize(r, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), (cv2.resize(mm, None, fx=.25, fy=.25) > 0).astype(np.uint8), 5, cv2.INPAINT_TELEA); d = cv2.resize(cv2.GaussianBlur(d, (0, 0), 3), (1080, 1920), interpolation=cv2.INTER_CUBIC).astype(np.float32)
                 g = np.random.RandomState(1).randn(1920, 1080).astype(np.float32); d += (cv2.GaussianBlur(g, (0, 0), 1.6, sigmaY=4) * 14)[..., None]
                 a = cv2.GaussianBlur(m, (0, 0), 4 * k.get("olcek", 1) + 1)[..., None].astype(np.float32) / 255; r = np.clip(r * (1 - a) + d * a, 0, 255).astype(np.uint8)
                 cv2.ellipse(r, (int(X), int(Y - RY * .15)), (int(RX * .95), int(RY * .55)), 0, 15, 165, (38, 42, 62), max(3, int(RX * .13)), cv2.LINE_AA)
@@ -66,7 +67,7 @@ def gece(ad, s, n):                       # "gece":1 -> gündüz sahnesini gecey
         cv2.ellipse(a, c(0, .2), (int(R * .55), int(R * .45)), 0, 25, 155, koy, L, cv2.LINE_AA)
         for u in (-.6, .6): a = np.clip(a.astype(np.float32) + (np.exp(-(((x - X) / R - u) ** 2 + ((y - Y) / R - .2) ** 2) / .025) * 1)[..., None] * np.float32([-40, -45, 0]), 0, 255).astype(np.uint8)
     cv2.imwrite(p, np.clip(a, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 94])
-    for q in [f"{ad}_k{i}.png" for i in range(n)] + ([ad + "_on.png"] if "on" in s else []):
+    for q in [f"{ad}_k{i}.png" for i in range(n) if not s["karakter"][i].get("isik")] + ([ad + "_on.png"] if "on" in s else []):
         im = cv2.imread(q, -1); im[..., :3] = ton(im[..., :3], 1.22 if "_k" in q else 1).astype(np.uint8); cv2.imwrite(q, im)
 def gunduz(ad, s, n):                     # "gunduz":1 -> gün batımı tepesini mavi gökyüzlü gündüze çevirir (gok: ufuk y); bulutlar çizilir
     ton = lambda a, c=(1.3, 1.32, 1.02): np.clip((lambda g: g + (a.astype(np.float32) - g) * .72)(a.astype(np.float32).mean(2, keepdims=True)) * np.float32(c) + 14, 0, 255)

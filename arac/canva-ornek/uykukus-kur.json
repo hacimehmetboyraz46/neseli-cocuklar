@@ -1,0 +1,289 @@
+{
+ "satir": {
+  "0": {
+   "tempo": 1.3
+  },
+  "1": {
+   "tempo": 1.3
+  },
+  "2": {
+   "tempo": 1.3
+  },
+  "3": {
+   "tempo": 1.3
+  },
+  "4": {
+   "tempo": 1.3
+  },
+  "5": {
+   "tempo": 1.3
+  },
+  "6": {
+   "tempo": 1.3
+  },
+  "7": {
+   "tempo": 1.3
+  }
+ },
+ "sahneler": {
+  "uykukus/ay": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 0,
+     "salla": 0.015
+    },
+    {
+     "kaynak": "turuncu/sunset",
+     "i": 1,
+     "salla": 0.015
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.42,
+     "dx": 5.5,
+     "dy": 72,
+     "uc": [
+      -250,
+      40,
+      0,
+      0,
+      2.5
+     ]
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "gok": 375,
+   "yildiz": 340,
+   "ay": [
+    310,
+    170,
+    62
+   ]
+  },
+  "uykukus/neden": {
+   "arka": "turuncu/t2",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.85,
+     "dx": 67,
+     "dy": 130
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.4,
+     "dx": 5.0,
+     "dy": 40.0,
+     "uc": [
+      -10,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "kenar": 1
+  },
+  "uykukus/yok": {
+   "arka": "turuncu/pk",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.75,
+     "dx": 46.2,
+     "dy": 40.0,
+     "uc": [
+      -40,
+      20,
+      0,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "gece": 1,
+   "ic": 1
+  },
+  "uykukus/sayalim": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "turuncu/t3",
+     "i": 0,
+     "olcek": 0.8,
+     "dx": 10,
+     "dy": 130
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "gok": 375,
+   "yildiz": 340,
+   "kenar": 1
+  },
+  "uykukus/yildiz": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.5,
+     "dx": 112.5,
+     "dy": 250.0
+    },
+    {
+     "kaynak": "hayvan/yildiz",
+     "i": 0,
+     "olcek": 0.36,
+     "dx": 14.0,
+     "dy": 46.0,
+     "isik": 1,
+     "uc": [
+      -60,
+      -260,
+      0,
+      0,
+      0.9,
+      0.4
+     ]
+    },
+    {
+     "kaynak": "hayvan/yildiz",
+     "i": 0,
+     "olcek": 0.36,
+     "dx": 144.0,
+     "dy": -14.0,
+     "isik": 1,
+     "uc": [
+      0,
+      -330,
+      0,
+      0,
+      2.4,
+      0.4
+     ]
+    },
+    {
+     "kaynak": "hayvan/yildiz",
+     "i": 0,
+     "olcek": 0.36,
+     "dx": 274.0,
+     "dy": 46.0,
+     "isik": 1,
+     "uc": [
+      60,
+      -420,
+      0,
+      0,
+      4.2,
+      0.4
+     ]
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "gok": 375,
+   "yildiz": 340
+  },
+  "uykukus/kapandi": {
+   "arka": "el-yikama/e1",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.72,
+     "dx": 63.0,
+     "dy": 152.0,
+     "goz_kapali": 1,
+     "don": [],
+     "salla": 0.012
+    },
+    {
+     "kaynak": "hayvan/yuva",
+     "i": 0,
+     "olcek": 0.648,
+     "dx": 79.2,
+     "dy": 225.4,
+     "salla": 0
+    }
+   ],
+   "gece": 1,
+   "ic": 1
+  },
+  "uykukus/sessiz": {
+   "arka": "turuncu/t1",
+   "karakter": [
+    {
+     "kaynak": "sahne/s3",
+     "i": 0,
+     "olcek": 0.72,
+     "dx": 120,
+     "dy": 150
+    },
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.42,
+     "dx": 3.5,
+     "dy": 347.0,
+     "goz_kapali": 1,
+     "don": [],
+     "salla": 0.012
+    },
+    {
+     "kaynak": "hayvan/yuva",
+     "i": 0,
+     "olcek": 0.378,
+     "dx": 13.0,
+     "dy": 389.8,
+     "salla": 0
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "kenar": 1
+  },
+  "uykukus/son": {
+   "arka": "turuncu/sunset",
+   "karakter": [
+    {
+     "kaynak": "hayvan/kus",
+     "i": 0,
+     "olcek": 0.55,
+     "dx": 101.2,
+     "dy": 305.0,
+     "goz_kapali": 1,
+     "don": [],
+     "salla": 0.012
+    },
+    {
+     "kaynak": "hayvan/yuva",
+     "i": 0,
+     "olcek": 0.49500000000000005,
+     "dx": 113.6,
+     "dy": 361.1,
+     "salla": 0
+    }
+   ],
+   "gece": 1,
+   "ic": 1,
+   "gok": 375,
+   "yildiz": 340,
+   "ay": [
+    225,
+    200,
+    85
+   ]
+  }
+ }
+}

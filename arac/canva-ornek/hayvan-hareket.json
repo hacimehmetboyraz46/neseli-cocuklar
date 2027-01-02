@@ -158,6 +158,32 @@
      "salla": 0.06
     }
    ]
+  },
+  "hayvan/yildiz": {
+   "karakter": [
+    {
+     "ad": "yildiz",
+     "ayak": [
+      225,
+      520
+     ],
+     "boy": 250,
+     "salla": 0.06
+    }
+   ]
+  },
+  "hayvan/yuva": {
+   "karakter": [
+    {
+     "ad": "yuva",
+     "ayak": [
+      225,
+      530
+     ],
+     "boy": 140,
+     "salla": 0
+    }
+   ]
   }
  }
 }
